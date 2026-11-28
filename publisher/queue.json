@@ -16594,10 +16594,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-1748-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-1748-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-28T20:53:07+01:00",
     "titel": "كسر مزدوج يبعد حارس أولمبيك آسفي عن الملاعب",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/ODYBLOZM3FDV5CBVS2BTP7J7TA/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/ODYBLOZM3FDV5CBVS2BTP7J7TA/",
+    "meta_id": "1887556719094884",
+    "published_at": "2026-11-28T20:11:26.205310+00:00"
   },
   {
     "id": "20261128-1748-1-ig-reel",
@@ -16606,10 +16608,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-1748-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-1748-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-28T20:53:07+01:00",
     "titel": "كسر مزدوج يبعد حارس أولمبيك آسفي عن الملاعب",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/ODYBLOZM3FDV5CBVS2BTP7J7TA/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/ODYBLOZM3FDV5CBVS2BTP7J7TA/",
+    "meta_id": "18138113209674712",
+    "published_at": "2026-11-28T20:11:26.205310+00:00"
   },
   {
     "id": "20261128-1748-1-ig-story",
@@ -16654,10 +16658,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-1748-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-1748-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-28T20:53:07+01:00",
     "titel": "عقوبة إيقاف للكرتي قبل مواجهة المغرب الفاسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/NTUYC2KHGFH4FHDM6VATGIMSNM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/NTUYC2KHGFH4FHDM6VATGIMSNM/",
+    "meta_id": "1063569010084820",
+    "published_at": "2026-11-28T20:11:26.205310+00:00"
   },
   {
     "id": "20261128-1748-2-ig-reel",
@@ -16666,10 +16672,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-1748-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-1748-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-28T20:53:07+01:00",
     "titel": "عقوبة إيقاف للكرتي قبل مواجهة المغرب الفاسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/NTUYC2KHGFH4FHDM6VATGIMSNM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/NTUYC2KHGFH4FHDM6VATGIMSNM/",
+    "meta_id": "18171805120487712",
+    "published_at": "2026-11-28T20:11:26.205310+00:00"
   },
   {
     "id": "20261128-1748-2-ig-story",
