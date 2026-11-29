@@ -16850,10 +16850,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2345-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2345-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T02:55:21+01:00",
     "titel": "هاتريك لمليوي يمنح بركان فوزا كبيرا",
-    "quelle_url": "https://ar.sport.le360.ma/football/5E6WWHYIDJCNFNAZ35HIRRTDRM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/5E6WWHYIDJCNFNAZ35HIRRTDRM/",
+    "meta_id": "1462175312048581",
+    "published_at": "2026-11-29T02:10:52.797778+00:00"
   },
   {
     "id": "20261128-2345-1-ig-reel",
@@ -16862,10 +16864,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2345-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2345-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T02:55:21+01:00",
     "titel": "هاتريك لمليوي يمنح بركان فوزا كبيرا",
-    "quelle_url": "https://ar.sport.le360.ma/football/5E6WWHYIDJCNFNAZ35HIRRTDRM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/5E6WWHYIDJCNFNAZ35HIRRTDRM/",
+    "meta_id": "17888711388512054",
+    "published_at": "2026-11-29T02:10:52.797778+00:00"
   },
   {
     "id": "20261128-2345-1-ig-story",
@@ -16910,10 +16914,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2345-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2345-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T02:55:21+01:00",
     "titel": "الجيش الملكي يتغلب على ديربان سيتي",
-    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/7NCJ4NFTMJEDLG7LTJQ5OHBXVQ/"
+    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/7NCJ4NFTMJEDLG7LTJQ5OHBXVQ/",
+    "meta_id": "1564388532162202",
+    "published_at": "2026-11-29T02:10:52.797778+00:00"
   },
   {
     "id": "20261128-2345-2-ig-reel",
@@ -16922,10 +16928,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2345-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2345-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T02:55:21+01:00",
     "titel": "الجيش الملكي يتغلب على ديربان سيتي",
-    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/7NCJ4NFTMJEDLG7LTJQ5OHBXVQ/"
+    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/7NCJ4NFTMJEDLG7LTJQ5OHBXVQ/",
+    "meta_id": "18026842952710720",
+    "published_at": "2026-11-29T02:10:52.797778+00:00"
   },
   {
     "id": "20261128-2345-2-ig-story",
