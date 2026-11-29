@@ -17106,10 +17106,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-0945-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-0945-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T12:51:19+01:00",
     "titel": "لبؤات الأطلس تغادرن نحو فرنسا لمباراتين وديتين",
-    "quelle_url": "https://barlamane.com/%D9%84%D8%A8%D8%A4%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D9%8A%D8%AA%D9%88%D8%AC%D9%87%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87/"
+    "quelle_url": "https://barlamane.com/%D9%84%D8%A8%D8%A4%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D9%8A%D8%AA%D9%88%D8%AC%D9%87%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87/",
+    "meta_id": "1934702607911460",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-0945-1-ig-reel",
@@ -17118,10 +17120,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-0945-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-0945-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T12:51:19+01:00",
     "titel": "لبؤات الأطلس تغادرن نحو فرنسا لمباراتين وديتين",
-    "quelle_url": "https://barlamane.com/%D9%84%D8%A8%D8%A4%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D9%8A%D8%AA%D9%88%D8%AC%D9%87%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87/"
+    "quelle_url": "https://barlamane.com/%D9%84%D8%A8%D8%A4%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3-%D9%8A%D8%AA%D9%88%D8%AC%D9%87%D9%86-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87/",
+    "meta_id": "18141187666721955",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-0945-1-ig-story",
@@ -17166,10 +17170,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-0945-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-0945-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T12:51:19+01:00",
     "titel": "الدكيك يحتفل بعيد الوحدة مع الجالية بألمانيا",
-    "quelle_url": "https://ar.sport.le360.ma/football/SIH4RMJPZBDXTKGZBKGN7E4K6M/"
+    "quelle_url": "https://ar.sport.le360.ma/football/SIH4RMJPZBDXTKGZBKGN7E4K6M/",
+    "meta_id": "1893138208804130",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-0945-2-ig-reel",
@@ -17178,10 +17184,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-0945-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-0945-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T12:51:19+01:00",
     "titel": "الدكيك يحتفل بعيد الوحدة مع الجالية بألمانيا",
-    "quelle_url": "https://ar.sport.le360.ma/football/SIH4RMJPZBDXTKGZBKGN7E4K6M/"
+    "quelle_url": "https://ar.sport.le360.ma/football/SIH4RMJPZBDXTKGZBKGN7E4K6M/",
+    "meta_id": "18183236221445515",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-0945-2-ig-story",
@@ -17201,9 +17209,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261129-1150-1-fb.jpg",
     "caption": "رفيق العركيوي يواصل تألقه في الدوري الهولندي.\n\nسجل اللاعب المغربي هدفا برأسية في تعادل كامبور مع سبارتا روتردام بهدفين لمثلهما، ليرفع رصيده إلى ستة أهداف هذا الموسم.\n\nبهذا التعادل بلغ كامبور 19 نقطة واحتل المركز الثامن، بينما بقي سبارتا في المركز الرابع عشر مؤقتا برصيد 13 نقطة.\n\nكيف تقيمون مستوى العركيوي هذا الموسم؟\n\n#العركيوي #كامبور #الدوري_الهولندي",
-    "status": "now",
+    "status": "published",
     "titel": "العركيوي يهز الشباك ويقود كامبور للتعادل أمام سبارتا",
-    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html"
+    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html",
+    "meta_id": "122226616346577271",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-1150-1-ig-feed",
@@ -17211,9 +17221,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261129-1150-1-ig.jpg",
     "caption": "رأسية العركيوي تعيد الأمل لكامبور ⚽🔥\n\nاللاعب المغربي رفيق العركيوي سجل هدفه السادس هذا الموسم في الدوري الهولندي، بعد رأسية أعادت التقدم لفريقه أمام سبارتا روتردام قبل أن ينتهي اللقاء 2-2 👏\n\nكامبور يحتل الآن المركز الثامن بـ19 نقطة 📈\n\n#العركيوي #كامبور #الدوري_الهولندي #المغاربة_في_أوروبا #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "العركيوي يهز الشباك ويقود كامبور للتعادل أمام سبارتا",
-    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html"
+    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html",
+    "meta_id": "18044991671640742",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-1150-1-fb-reel",
@@ -17245,9 +17257,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1150-1-reel-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "العركيوي يهز الشباك ويقود كامبور للتعادل أمام سبارتا",
-    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html"
+    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d8%b9%d8%b1%d9%83%d9%8a%d9%88%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d9%85%d8%b9-%d9%83%d8%a7%d9%85%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d9%87%d9%88%d9%84%d9%86%d8%af%d9%8a-1847603.html",
+    "meta_id": "18118055450275164",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-1150-2-fb-feed",
@@ -17255,9 +17269,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261129-1150-2-fb.jpg",
     "caption": "المرابط وجسيم يساهمان في فوز ستراسبورغ على لوهافر في الدوري الفرنسي.\n\nانتصر ستراسبورغ بثلاثة أهداف مقابل هدف، وسجل سمير المرابط الهدف الثالث بتسديدة بالقدم اليسرى في الدقيقة 88.\n\nوصنع ياسين جسيم الهدف الثاني للسويدي ناناسي.\n\nبهذا الفوز رفع ستراسبورغ رصيده إلى 13 نقطة في المركز الرابع عشر، وبقي لوهافر في المركز الأخير بنقطتين.\n\nما رأيكم في مستوى اللاعبين المغربيين في هذه المباراة؟\n\n#المرابط #جسيم #ستراسبورغ",
-    "status": "now",
+    "status": "published",
     "titel": "المرابط يسجل وجسيم يصنع في فوز ستراسبورغ على لوهافر",
-    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/",
+    "meta_id": "122226616484577271",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-1150-2-ig-feed",
@@ -17265,9 +17281,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261129-1150-2-ig.jpg",
     "caption": "لمسة مغربية في فوز ستراسبورغ ⚽✨\n\nسمير المرابط سجل الهدف الثالث بتسديدة يسارية في الدقيقة 88، وياسين جسيم صنع هدف ناناسي، ليفوز ستراسبورغ 3-1 على لوهافر في الدوري الفرنسي 🔥👏\n\nستراسبورغ يرتقي إلى 13 نقطة 📈\n\n#المرابط #جسيم #ستراسبورغ #الدوري_الفرنسي #المغاربة_في_أوروبا",
-    "status": "now",
+    "status": "published",
     "titel": "المرابط يسجل وجسيم يصنع في فوز ستراسبورغ على لوهافر",
-    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/",
+    "meta_id": "18040727252884226",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   },
   {
     "id": "20261129-1150-2-fb-reel",
@@ -17299,8 +17317,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1150-2-reel-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "المرابط يسجل وجسيم يصنع في فوز ستراسبورغ على لوهافر",
-    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/O62NLXMHONDKJOF2OSKAH7DYCY/",
+    "meta_id": "18210847798331490",
+    "published_at": "2026-11-29T12:11:34.059815+00:00"
   }
 ]
