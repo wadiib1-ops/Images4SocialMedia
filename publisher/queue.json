@@ -16722,10 +16722,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2147-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2147-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T00:56:10+01:00",
     "titel": "المغرب الفاسي يستهل دوري الأبطال بالسقوط أمام بيراميدز",
-    "quelle_url": "https://ar.sport.le360.ma/football/HZIVJCGJJJDNDHD73DNOFLF46E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/HZIVJCGJJJDNDHD73DNOFLF46E/",
+    "meta_id": "2365869477566978",
+    "published_at": "2026-11-29T00:11:15.141649+00:00"
   },
   {
     "id": "20261128-2147-1-ig-reel",
@@ -16734,10 +16736,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2147-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2147-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T00:56:10+01:00",
     "titel": "المغرب الفاسي يستهل دوري الأبطال بالسقوط أمام بيراميدز",
-    "quelle_url": "https://ar.sport.le360.ma/football/HZIVJCGJJJDNDHD73DNOFLF46E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/HZIVJCGJJJDNDHD73DNOFLF46E/",
+    "meta_id": "17878983180587132",
+    "published_at": "2026-11-29T00:11:15.141649+00:00"
   },
   {
     "id": "20261128-2147-1-ig-story",
@@ -16782,10 +16786,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2147-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2147-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T00:56:10+01:00",
     "titel": "أولمبيك الدشيرة ينفرد بصدارة القسم الثاني",
-    "quelle_url": "https://ar.sport.le360.ma/football/CYIB2U42AJBD7I7KKYYZKT5D2E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CYIB2U42AJBD7I7KKYYZKT5D2E/",
+    "meta_id": "1467968918831540",
+    "published_at": "2026-11-29T00:11:15.141649+00:00"
   },
   {
     "id": "20261128-2147-2-ig-reel",
@@ -16794,10 +16800,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261128-2147-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261128-2147-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T00:56:10+01:00",
     "titel": "أولمبيك الدشيرة ينفرد بصدارة القسم الثاني",
-    "quelle_url": "https://ar.sport.le360.ma/football/CYIB2U42AJBD7I7KKYYZKT5D2E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CYIB2U42AJBD7I7KKYYZKT5D2E/",
+    "meta_id": "18129505933929089",
+    "published_at": "2026-11-29T00:11:15.141649+00:00"
   },
   {
     "id": "20261128-2147-2-ig-story",
