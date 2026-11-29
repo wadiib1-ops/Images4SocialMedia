@@ -17490,10 +17490,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1750-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-1750-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T20:56:27+01:00",
     "titel": "أمرابط يسجل في فوز أوتريخت على أدو دن هاغ",
-    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/XO3NM5EBAFCGFEERVO42TDF4AY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/XO3NM5EBAFCGFEERVO42TDF4AY/",
+    "meta_id": "2133924433930982",
+    "published_at": "2026-11-29T20:11:50.979484+00:00"
   },
   {
     "id": "20261129-1750-1-ig-reel",
@@ -17502,10 +17504,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-1750-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T20:56:27+01:00",
     "titel": "أمرابط يسجل في فوز أوتريخت على أدو دن هاغ",
-    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/XO3NM5EBAFCGFEERVO42TDF4AY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/XO3NM5EBAFCGFEERVO42TDF4AY/",
+    "meta_id": "18118607654175880",
+    "published_at": "2026-11-29T20:11:50.979484+00:00"
   },
   {
     "id": "20261129-1750-1-ig-story",
@@ -17550,10 +17554,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1750-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-1750-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T20:56:27+01:00",
     "titel": "ميندي يحرم حمد الله من معادلة رقم الهداف التاريخي",
-    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/TNO73ZSHIFAWHHTHY5LH32PNAM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/TNO73ZSHIFAWHHTHY5LH32PNAM/",
+    "meta_id": "1151504497254628",
+    "published_at": "2026-11-29T20:11:50.979484+00:00"
   },
   {
     "id": "20261129-1750-2-ig-reel",
@@ -17562,10 +17568,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261129-1750-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261129-1750-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-29T20:56:27+01:00",
     "titel": "ميندي يحرم حمد الله من معادلة رقم الهداف التاريخي",
-    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/TNO73ZSHIFAWHHTHY5LH32PNAM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/TNO73ZSHIFAWHHTHY5LH32PNAM/",
+    "meta_id": "18164219125508137",
+    "published_at": "2026-11-29T20:11:50.979484+00:00"
   },
   {
     "id": "20261129-1750-2-ig-story",
