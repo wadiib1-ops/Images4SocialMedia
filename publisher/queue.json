@@ -18425,10 +18425,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1548-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1548-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "ويسترلو البلجيكي يقيل المدرب المغربي عصام الشرعي",
     "quelle_url": "https://ar.sport.le360.ma/football/NJONEEHW6BBQ3IHMT4DYZXO47U/",
-    "publish_at": "2026-11-30T18:53:58+01:00"
+    "publish_at": "2026-11-30T18:53:58+01:00",
+    "meta_id": "2814513282277677",
+    "published_at": "2026-11-30T18:11:51.109917+00:00"
   },
   {
     "id": "20261130-1548-1-ig-reel",
@@ -18437,10 +18439,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1548-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1548-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "ويسترلو البلجيكي يقيل المدرب المغربي عصام الشرعي",
     "quelle_url": "https://ar.sport.le360.ma/football/NJONEEHW6BBQ3IHMT4DYZXO47U/",
-    "publish_at": "2026-11-30T18:53:58+01:00"
+    "publish_at": "2026-11-30T18:53:58+01:00",
+    "meta_id": "18003144909042568",
+    "published_at": "2026-11-30T18:11:51.109917+00:00"
   },
   {
     "id": "20261130-1548-1-ig-story",
@@ -18485,10 +18489,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1548-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1548-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "بن شرقي يسجل برأسية ويقود الأهلي لرباعية في الكونفدرالية",
     "quelle_url": "https://ysscores.com/ar/news/14109979",
-    "publish_at": "2026-11-30T18:53:58+01:00"
+    "publish_at": "2026-11-30T18:53:58+01:00",
+    "meta_id": "4844555559111869",
+    "published_at": "2026-11-30T18:11:51.109917+00:00"
   },
   {
     "id": "20261130-1548-2-ig-reel",
@@ -18497,10 +18503,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1548-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1548-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "بن شرقي يسجل برأسية ويقود الأهلي لرباعية في الكونفدرالية",
     "quelle_url": "https://ysscores.com/ar/news/14109979",
-    "publish_at": "2026-11-30T18:53:58+01:00"
+    "publish_at": "2026-11-30T18:53:58+01:00",
+    "meta_id": "17987260398123317",
+    "published_at": "2026-11-30T18:11:51.109917+00:00"
   },
   {
     "id": "20261130-1548-2-ig-story",
