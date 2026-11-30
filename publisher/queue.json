@@ -18204,9 +18204,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261130-0950-1-fb.jpg",
     "caption": "نتائج مثيرة في الجولة العاشرة من بطولة القسم الثاني.\n\nشباب المسيرة يتغلب على شباب بنجرير بثلاثة أهداف مقابل هدفين.\n\nشباب المحمدية يحقق فوزه الأول على أرض شباب السوالم بنتيجة 2-1.\n\nاتحاد الزموري للخميسات يفوز على يعقوب المنصور في الرباط بنتيجة 2-1.\n\nأولمبيك آسفي يعود بالنقاط الثلاث من وجدة بعد الفوز على المولودية بنتيجة 2-1.\n\nما رأيكم في مستوى المنافسة في القسم الثاني هذا الموسم؟\n\n#القسم_الثاني #كرة_القدم_المغربية #المغرب",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10 من القسم الثاني: المسيرة والمحمدية والزموري وآسفي تفوز",
-    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/",
+    "meta_id": "122226727694577271",
+    "published_at": "2026-11-30T08:53:34.667710+00:00"
   },
   {
     "id": "20261130-0950-1-ig-feed",
@@ -18214,9 +18216,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261130-0950-1-ig.jpg",
     "caption": "⚽ جولة جديدة وعشر مباريات من الإثارة في القسم الثاني!\n\n🔥 المسيرة يفوز على بنجرير 3-2 في مواجهة مفتوحة.\n🙌 المحمدية يسجل فوزه الأول بعد تغلبه على السوالم 2-1.\n💪 الزموري للخميسات يقلب الطاولة أمام يعقوب المنصور بنتيجة 2-1.\n🎯 آسفي يخطف النقاط الثلاث من وجدة بعد الفوز على المولودية 2-1.\n\nمن تتوقعون أن ينافس على الصعود هذا الموسم؟\n\n#القسم_الثاني #كرة_القدم_المغربية #المغرب #الجولة_10 #الصعود",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10 من القسم الثاني: المسيرة والمحمدية والزموري وآسفي تفوز",
-    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/",
+    "meta_id": "18105040733379335",
+    "published_at": "2026-11-30T08:53:34.667710+00:00"
   },
   {
     "id": "20261130-0950-1-fb-reel",
@@ -18248,8 +18252,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0950-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10 من القسم الثاني: المسيرة والمحمدية والزموري وآسفي تفوز",
-    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/",
+    "meta_id": "18149031169586762",
+    "published_at": "2026-11-30T08:53:34.667710+00:00"
   }
 ]
