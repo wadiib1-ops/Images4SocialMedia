@@ -18233,10 +18233,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0950-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0950-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T12:52:29+01:00",
     "titel": "نتائج الجولة 10 من القسم الثاني: المسيرة والمحمدية والزموري وآسفي تفوز",
-    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/",
+    "meta_id": "30536766512578509",
+    "published_at": "2026-11-30T12:11:19.464109+00:00"
   },
   {
     "id": "20261130-0950-1-ig-reel",
@@ -18245,10 +18247,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0950-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0950-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T12:52:29+01:00",
     "titel": "نتائج الجولة 10 من القسم الثاني: المسيرة والمحمدية والزموري وآسفي تفوز",
-    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/CSJP5JMAPBGK7NDYZKI7VPOL4Y/",
+    "meta_id": "18190493623423010",
+    "published_at": "2026-11-30T12:11:19.464109+00:00"
   },
   {
     "id": "20261130-0950-1-ig-story",
