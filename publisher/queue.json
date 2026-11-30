@@ -18098,5 +18098,38 @@
     "quelle_url": "https://ar.sport.le360.ma/football/GWBYACNF5VGHFN2ZV76HFCM3GI/",
     "meta_id": "18021294029957592",
     "published_at": "2026-11-29T22:53:27.681187+00:00"
+  },
+  {
+    "id": "2026-11-30-botola-fb-feed",
+    "platform": "facebook",
+    "type": "video",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-11-30.mp4",
+    "caption": "🏆 نتائج الجولة 8 من البطولة الاحترافية إنوي\n📅 الأحد 29 نونبر 2026\n\n⚽ اتحاد تواركة 2 - 0 الكوكب المراكشي\n\n🕒 اتحاد طنجة × حسنية أكادير: لم تُلعب بعد\n⏸️ الوداد الرياضي × الجيش الملكي: مؤجلة\n⏸️ الدفاع الحسني الجديدي × المغرب الفاسي: مؤجلة\n⏸️ وداد تمارة × الرجاء الرياضي: مؤجلة\n⏸️ نهضة بركان × الفتح الرباطي: مؤجلة\n\n📊 الترتيب العام بعد الجولة 8 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "نتائج الجولة 8 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.sport7.ma/",
+    "runde": 8
+  },
+  {
+    "id": "2026-11-30-botola-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-11-30.mp4",
+    "caption": "🏆 نتائج الجولة 8 من البطولة الاحترافية إنوي\n📅 الأحد 29 نونبر 2026\n\n⚽ اتحاد تواركة 2 - 0 الكوكب المراكشي\n\n🕒 اتحاد طنجة × حسنية أكادير: لم تُلعب بعد\n⏸️ الوداد الرياضي × الجيش الملكي: مؤجلة\n⏸️ الدفاع الحسني الجديدي × المغرب الفاسي: مؤجلة\n⏸️ وداد تمارة × الرجاء الرياضي: مؤجلة\n⏸️ نهضة بركان × الفتح الرباطي: مؤجلة\n\n📊 الترتيب العام بعد الجولة 8 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية #الدوري_المغربي #Botola",
+    "status": "now",
+    "titel": "نتائج الجولة 8 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.sport7.ma/",
+    "runde": 8
+  },
+  {
+    "id": "2026-11-30-botola-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-11-30-story.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "نتائج الجولة 8 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.sport7.ma/",
+    "runde": 8
   }
 ]
