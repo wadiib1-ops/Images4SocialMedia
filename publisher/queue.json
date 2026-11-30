@@ -18167,24 +18167,28 @@
     "platform": "facebook",
     "type": "reel",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
     "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0750-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0750-1-fb.jpg",
-    "publish_at": "2026-11-30T10:50:30+01:00"
+    "publish_at": "2026-11-30T10:50:30+01:00",
+    "meta_id": "3647204558797087",
+    "published_at": "2026-11-30T10:11:39.923128+00:00"
   },
   {
     "id": "20261130-0750-1-ig-reel",
     "platform": "instagram",
     "type": "reel",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
     "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0750-1.jpg",
-    "publish_at": "2026-11-30T10:50:30+01:00"
+    "publish_at": "2026-11-30T10:50:30+01:00",
+    "meta_id": "17972825628213822",
+    "published_at": "2026-11-30T10:11:39.923128+00:00"
   },
   {
     "id": "20261130-0750-1-ig-story",
