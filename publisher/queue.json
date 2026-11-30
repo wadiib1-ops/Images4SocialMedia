@@ -18553,10 +18553,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1750-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1750-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T20:48:47+01:00",
     "titel": "زياش يستحضر الوداد في مشروعه التجاري بالدار البيضاء",
-    "quelle_url": "https://ar.sport.le360.ma/football/NBAQCN6XINGQHAVZKWB6TKFQ4M/"
+    "quelle_url": "https://ar.sport.le360.ma/football/NBAQCN6XINGQHAVZKWB6TKFQ4M/",
+    "meta_id": "1112624181610542",
+    "published_at": "2026-11-30T20:11:48.212650+00:00"
   },
   {
     "id": "20261130-1750-1-ig-reel",
@@ -18565,10 +18567,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1750-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T20:48:47+01:00",
     "titel": "زياش يستحضر الوداد في مشروعه التجاري بالدار البيضاء",
-    "quelle_url": "https://ar.sport.le360.ma/football/NBAQCN6XINGQHAVZKWB6TKFQ4M/"
+    "quelle_url": "https://ar.sport.le360.ma/football/NBAQCN6XINGQHAVZKWB6TKFQ4M/",
+    "meta_id": "17979692342934324",
+    "published_at": "2026-11-30T20:11:48.212650+00:00"
   },
   {
     "id": "20261130-1750-1-ig-story",
@@ -18613,10 +18617,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1750-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1750-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T20:48:47+01:00",
     "titel": "مدرب الأهلي المؤقت يشكر عموتة بعد إقالته",
-    "quelle_url": "https://ar.sport.le360.ma/football/5RH7SDCBRZDVRFTFBWA2PX7V4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/5RH7SDCBRZDVRFTFBWA2PX7V4Y/",
+    "meta_id": "1029262896928273",
+    "published_at": "2026-11-30T20:11:48.212650+00:00"
   },
   {
     "id": "20261130-1750-2-ig-reel",
@@ -18625,10 +18631,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-1750-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-1750-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-11-30T20:48:47+01:00",
     "titel": "مدرب الأهلي المؤقت يشكر عموتة بعد إقالته",
-    "quelle_url": "https://ar.sport.le360.ma/football/5RH7SDCBRZDVRFTFBWA2PX7V4Y/"
+    "quelle_url": "https://ar.sport.le360.ma/football/5RH7SDCBRZDVRFTFBWA2PX7V4Y/",
+    "meta_id": "18138374470680200",
+    "published_at": "2026-11-30T20:11:48.212650+00:00"
   },
   {
     "id": "20261130-1750-2-ig-story",
