@@ -18137,5 +18137,59 @@
     "runde": 8,
     "meta_id": "18110177321630441",
     "published_at": "2026-11-30T03:15:09.850111+00:00"
+  },
+  {
+    "id": "20261130-0750-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "caption": "نادي الرياض السعودي ينفي التعاقد مع المدرب المغربي الحسين عموتة.\n\nانتشرت الشائعات لساعات مع صورة لعموتة وهو يحمل قميص النادي، وأعاد رئيس النادي نشر الخبر على منصة إكس مع تعليق يعتبره غير صحيح.\n\nويأتي ذلك بعد انتهاء تجربة عموتة مع الأهلي المصري قبل أيام، ومستقبله التدريبي ما زال مفتوحا.\n\nما هي في رأيكم الوجهة الأنسب لمسيرة عموتة التدريبية؟\n\n#عموتة #الرياض #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261130-0750-1-fb.jpg"
+  },
+  {
+    "id": "20261130-0750-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "caption": "🚨 الشائعة انتهت قبل أن تبدأ!\n\nالرياض السعودي ينفي أي اتفاق مع الحسين عموتة، بعد صورة انتشرت بقميص النادي 👕\n\nالخبر المتداول وُصف بأنه غير صحيح، وعموتة يبقى بلا وجهة معلنة بعد رحيله عن الأهلي ⚽\n\nهل ترونه مدربا لنادٍ في الخليج؟ 🤔\n\n#عموتة #الرياض_السعودي #المدرب_المغربي #كرة_القدم #المغرب",
+    "status": "now",
+    "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261130-0750-1-ig.jpg"
+  },
+  {
+    "id": "20261130-0750-1-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "caption": "",
+    "status": "scheduled",
+    "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0750-1-fbstory-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0750-1-fb.jpg",
+    "publish_at": "2026-11-30T10:50:30+01:00"
+  },
+  {
+    "id": "20261130-0750-1-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "caption": "",
+    "status": "scheduled",
+    "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0750-1-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-0750-1.jpg",
+    "publish_at": "2026-11-30T10:50:30+01:00"
+  },
+  {
+    "id": "20261130-0750-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "caption": "",
+    "status": "now",
+    "titel": "الرياض السعودي ينفي التعاقد مع عموتة",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GPMNQXQQTVAVVHOP7OIYNPQF6I/",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-0750-1-story-text.mp4"
   }
 ]
