@@ -19315,10 +19315,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-0747-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "failed",
     "titel": "لبؤات U23 يخسرن ودياً أمام بوركينافاسو",
     "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html",
-    "publish_at": "2026-12-01T13:20:46+01:00"
+    "publish_at": "2026-12-01T13:20:46+01:00",
+    "error": "Quelle bereits am 2026-12-01T12:11:58.970311+00:00 veröffentlicht"
   },
   {
     "id": "20261201-0747-1-ig-reel",
@@ -19327,10 +19328,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-0747-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "failed",
     "titel": "لبؤات U23 يخسرن ودياً أمام بوركينافاسو",
     "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html",
-    "publish_at": "2026-12-01T13:20:46+01:00"
+    "publish_at": "2026-12-01T13:20:46+01:00",
+    "error": "Quelle bereits am 2026-12-01T12:11:58.970311+00:00 veröffentlicht"
   },
   {
     "id": "20261201-0747-1-ig-story",
@@ -19374,10 +19376,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-0747-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "خلافات اتحاد طنجة قبل الجمعية العامة",
     "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html",
-    "publish_at": "2026-12-01T13:20:46+01:00"
+    "publish_at": "2026-12-01T13:20:46+01:00",
+    "meta_id": "1180791357660476",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-0747-2-ig-reel",
@@ -19386,10 +19390,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-0747-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "titel": "خلافات اتحاد طنجة قبل الجمعية العامة",
     "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html",
-    "publish_at": "2026-12-01T13:20:46+01:00"
+    "publish_at": "2026-12-01T13:20:46+01:00",
+    "meta_id": "18118163626844605",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-0747-2-ig-story",
@@ -19529,9 +19535,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-1355-1-fb.jpg",
     "caption": "يغيب ياسين بونو عن صفوف الهلال السعودي في مباراة الدرعية المقررة يوم الخميس 3 دجنبر ضمن الجولة الرابعة عشرة من دوري روشن.\n\nالسبب أن حارس المنتخب المغربي سيتوجه إلى لاغوس النيجيرية يوم الأربعاء لحضور حفل جوائز الكاف لعام 2026، وتقارب الموعدين يصعّب عودته في الوقت المناسب. ويتصدر الهلال الترتيب بـ33 نقطة بعد 12 مباراة.\n\nوبونو واحد من ثلاثة مرشحين لجائزة أفضل حارس في إفريقيا، إلى جانب السنغالي إدوارد ميندي وحارس الرأس الأخضر فوزينيا، ويطمح إلى اللقب للمرة الثالثة بعد 2023 و2025.\n\nكيف تتوقعون نتيجة التصويت على جائزة أفضل حارس في إفريقيا؟\n\n#بونو #الكاف #الهلال",
-    "status": "now",
+    "status": "published",
     "titel": "حفل «الكاف» يبعد بونو عن مباراة الهلال والدرعية",
-    "quelle_url": "https://www.almountakhab.com/node/16233527"
+    "quelle_url": "https://www.almountakhab.com/node/16233527",
+    "meta_id": "122226875300577271",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-1355-1-ig-feed",
@@ -19539,9 +19547,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-1355-1-ig.jpg",
     "caption": "🧤 بونو يسافر إلى لاغوس وهذا ما سيخسره الهلال!\n\nالحارس المغربي سيغيب عن مباراة الدرعية يوم الخميس بسبب حفل جوائز الكاف 2026 👀\n\nوهو بين المرشحين الثلاثة لجائزة أفضل حارس إفريقي، ويبحث عن لقب ثالث بعد 2023 و2025 🏆\n\nالهلال يتصدر دوري روشن بـ33 نقطة ⚽\n\n#بونو #الكاف #الهلال #الحارس_المغربي #أسود_الأطلس",
-    "status": "now",
+    "status": "published",
     "titel": "حفل «الكاف» يبعد بونو عن مباراة الهلال والدرعية",
-    "quelle_url": "https://www.almountakhab.com/node/16233527"
+    "quelle_url": "https://www.almountakhab.com/node/16233527",
+    "meta_id": "18016764635995300",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-1355-1-fb-reel",
@@ -19573,9 +19583,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "حفل «الكاف» يبعد بونو عن مباراة الهلال والدرعية",
-    "quelle_url": "https://www.almountakhab.com/node/16233527"
+    "quelle_url": "https://www.almountakhab.com/node/16233527",
+    "meta_id": "17916409602563946",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-1355-2-fb-feed",
@@ -19583,9 +19595,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-1355-2-fb.jpg",
     "caption": "تلقى أندرلخت البلجيكي ضربة موجعة بعد تأكد إصابة مهاجمه المغربي توفيق بنطيب في أربطة الكاحل الأيمن، ما سيبعده عن الملاعب لفترة لم تحدد مدتها بعد.\n\nوقعت الإصابة في الدقيقة 36 من فوز الفريق خارج أرضه على رويال أنتويرب (1-0) يوم الأحد، إذ غادر اللاعب الملعب متكئا على عكازين، بينما لم يحتسب الحكم أي خطأ على التدخل.\n\nوسجل بنطيب هذا الموسم 4 أهداف وصنع هدفا واحدا في 625 دقيقة، منها 3 أهداف في الدوري جعلته أحد هدافي الفريق.\n\nما هي أولويات أندرلخت لتعويض غياب بنطيب في الفترة المقبلة؟\n\n#بنطيب #أندرلخت #الاحتراف_المغربي",
-    "status": "now",
+    "status": "published",
     "titel": "إصابة قوية لبنطيب تضرب أندرلخت",
-    "quelle_url": "https://www.almountakhab.com/node/16233522"
+    "quelle_url": "https://www.almountakhab.com/node/16233522",
+    "meta_id": "122226875414577271",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-1355-2-ig-feed",
@@ -19593,9 +19607,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-1355-2-ig.jpg",
     "caption": "🚨 إصابة قوية لبنطيب مع أندرلخت!\n\nالكاحل الأيمن تضرر في الدقيقة 36 أمام أنتويرب، والمهاجم المغربي غادر الملعب على عكازين 😔\n\nمدة الغياب لم تحدد بعد، وهو الذي سجل 4 أهداف هذا الموسم ⚽\n\nنتمنى له الشفاء العاجل 🙏\n\n#بنطيب #أندرلخت #الدوري_البلجيكي #اللاعب_المغربي #الاحتراف_المغربي",
-    "status": "now",
+    "status": "published",
     "titel": "إصابة قوية لبنطيب تضرب أندرلخت",
-    "quelle_url": "https://www.almountakhab.com/node/16233522"
+    "quelle_url": "https://www.almountakhab.com/node/16233522",
+    "meta_id": "18061352555571581",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   },
   {
     "id": "20261201-1355-2-fb-reel",
@@ -19627,8 +19643,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "إصابة قوية لبنطيب تضرب أندرلخت",
-    "quelle_url": "https://www.almountakhab.com/node/16233522"
+    "quelle_url": "https://www.almountakhab.com/node/16233522",
+    "meta_id": "18100329569537566",
+    "published_at": "2026-12-01T13:02:00.075557+00:00"
   }
 ]
