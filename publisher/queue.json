@@ -19284,9 +19284,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-0747-1-fb.jpg",
     "caption": "انهزم المنتخب المغربي النسوي لأقل من 23 سنة أمام بوركينافاسو بهدفين مقابل هدف، في مباراة ودية احتضنها ملعب 4 غشت بواغادوغو.\n\nافتتحت سكينة المديوني التسجيل في الدقيقة السابعة، قبل أن يعادل المنتخب البوركينابي النتيجة ويضيف هدفا ثانيا.\n\nوتجرى مباراة الإياب يوم الخميس 3 دجنبر على الملعب نفسه.\n\nهل يتدارك المنتخب النتيجة في مباراة الإياب؟\n\n#لبؤات_الأطلس #المنتخب_النسوي #المغرب",
-    "status": "now",
+    "status": "failed",
     "titel": "لبؤات U23 يخسرن ودياً أمام بوركينافاسو",
-    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html"
+    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html",
+    "error": "Quelle bereits am 2026-12-01T08:51:11.096704+00:00 veröffentlicht"
   },
   {
     "id": "20261201-0747-1-ig-feed",
@@ -19294,9 +19295,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-0747-1-ig.jpg",
     "caption": "🦁 سقوط ودي للمنتخب النسوي U23 في واغادوغو\n\nخسر لبؤات الأطلس أمام بوركينافاسو 1-2، رغم هدف سكينة المديوني المبكر في الدقيقة 7 ⚽\n\nالإياب يوم الخميس 3 دجنبر على الملعب نفسه، والفرصة قائمة لرد الاعتبار 💪\n\n#لبؤات_الأطلس #كرة_القدم_النسوية #المنتخب_المغربي #بوركينافاسو #المغرب",
-    "status": "now",
+    "status": "failed",
     "titel": "لبؤات U23 يخسرن ودياً أمام بوركينافاسو",
-    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html"
+    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html",
+    "error": "Quelle bereits am 2026-12-01T08:51:11.096704+00:00 veröffentlicht"
   },
   {
     "id": "20261201-0747-1-fb-reel",
@@ -19328,9 +19330,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "titel": "لبؤات U23 يخسرن ودياً أمام بوركينافاسو",
-    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html"
+    "quelle_url": "https://www.hespress.com/%d9%84%d8%a8%d8%a4%d8%a7%d8%aa-u23-%d9%8a%d8%ae%d8%b3%d8%b1%d9%86-%d9%81%d9%8a-%d9%88%d8%a7%d8%ba%d8%a7%d8%af%d9%88%d8%ba%d9%88-1848645.html",
+    "error": "Quelle bereits am 2026-12-01T08:51:11.096704+00:00 veröffentlicht"
   },
   {
     "id": "20261201-0747-2-fb-feed",
@@ -19338,9 +19341,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-0747-2-fb.jpg",
     "caption": "تشهد أروقة اتحاد طنجة خلافات داخل المكتب المسير قبل الجمعية العامة العادية المقررة يوم الأربعاء 2 دجنبر.\n\nوأثار قرار الرئيس نصر الله كارتيت السماح للأعضاء غير المتواجدين بطنجة بالمشاركة عن بعد انتقادات، إذ عبر عصام الطالبي عن رفضه اتخاذ القرار دون تشاور.\n\nمن جهتها، طالبت جمعية المشجعين بالهدوء داخل النادي قبل فترة الانتقالات الشتوية، بينما اعتبر الرئيس أن الخلاف يخص عضوا واحدا وأن الجمعية العامة ستضع حدا للإشاعات.\n\nهل ستعيد الجمعية العامة الاستقرار إلى النادي؟\n\n#اتحاد_طنجة #البطولة_الاحترافية #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "خلافات اتحاد طنجة قبل الجمعية العامة",
-    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html"
+    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html",
+    "meta_id": "122226859502577271",
+    "published_at": "2026-12-01T09:21:32.330814+00:00"
   },
   {
     "id": "20261201-0747-2-ig-feed",
@@ -19348,9 +19353,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261201-0747-2-ig.jpg",
     "caption": "🔥 الأجواء مشتعلة داخل اتحاد طنجة قبل الجمعية العامة!\n\nخلاف داخل المكتب المسير حول مشاركة الأعضاء عن بعد، والمشجعون يطالبون بالهدوء قبل الميركاتو الشتوي 👀\n\nالرئيس كارتيت يؤكد أن الأمر عادي ويخص عضوا واحدا، والكلمة الأخيرة للجمعية العامة يوم الأربعاء 🏟️\n\n#اتحاد_طنجة #البطولة_برو #الميركاتو #طنجة #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "خلافات اتحاد طنجة قبل الجمعية العامة",
-    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html"
+    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html",
+    "meta_id": "17992276176082149",
+    "published_at": "2026-12-01T09:21:32.330814+00:00"
   },
   {
     "id": "20261201-0747-2-fb-reel",
@@ -19382,8 +19389,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-0747-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "خلافات اتحاد طنجة قبل الجمعية العامة",
-    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html"
+    "quelle_url": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%b7%d9%86%d8%ac%d8%a9-%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-1848364.html",
+    "meta_id": "17983936878130500",
+    "published_at": "2026-12-01T09:21:32.330814+00:00"
   }
 ]
