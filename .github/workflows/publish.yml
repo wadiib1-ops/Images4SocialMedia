@@ -1,8 +1,12 @@
 name: Veröffentlichung Facebook und Instagram
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'publisher/queue.json' # sofort starten, sobald neue Einträge abgelegt werden
   schedule:
-    - cron: '*/15 * * * *' # alle 15 Minuten
+    - cron: '*/30 * * * *' # alle 30 Minuten (Reserve)
   workflow_dispatch: # manueller Start möglich
 
 concurrency:
