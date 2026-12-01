@@ -131,7 +131,8 @@ def video(photo, track, start, sections, page, date, out, tag=None):
     fc.append(f"[{prev}][3:v]overlay=x='-1080+1080*t/{D}':y=1896,rgbashift=rh=-14:bh=14:enable='between(t,0.16,0.5)',"
               f"format=yuv420p[v]")
     fc.append(f"[2:a]atrim=0:{D},afade=t=in:d=0.8,afade=t=out:st={D-2}:d=2,loudnorm=I=-14:TP=-1.5:LRA=7[a]")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-t", str(D), "-i", photo,
+    pin = ["-i", photo] if photo.lower().endswith(".mp4") else ["-loop", "1", "-framerate", "25", "-t", str(D), "-i", photo]  # Slideshow-Video (mehrere Fotos) oder Einzelfoto
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"] + pin + [
            "-f", "lavfi", "-i", f"color=c=0x0B3D2E:s=1080x1920:r=25:d={D}",
            "-ss", str(start), "-i", track,
            "-f", "lavfi", "-i", f"color=c=0xC1272D:s=1080x24:r=25:d={D}"] + ins + \

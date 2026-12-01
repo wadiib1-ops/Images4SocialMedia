@@ -81,7 +81,8 @@ def main():
      (mid if Q else "[p4]null[p9];") +
      "[p9]format=yuv420p[v0];[v0][7:v]overlay=x='-1080+1080*t/%d':y=1896:shortest=1[vv];[vv]format=yuv420p[v];" % D +
      "[2:a]atrim=0:%d,afade=t=in:d=0.6,afade=t=out:st=%d:d=2,loudnorm=I=-14:TP=-1.5:LRA=7[a]" % (D, D - 2))
-    cmd = (["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-t", str(D), "-i", r.photo, "-i", LOGO,
+    pin0 = ["-i", r.photo] if r.photo.lower().endswith(".mp4") else ["-loop", "1", "-framerate", "25", "-t", str(D), "-i", r.photo]  # Slideshow-Video oder Einzelfoto
+    cmd = (["ffmpeg", "-y", "-loglevel", "error"] + pin0 + ["-i", LOGO,
             "-ss", str(r.start), "-i", r.track] + pin + lav("0xC1272D", "1080x24") + lav("0x1E8C50", "540x1920") +
            lav("0xC1272D", "540x1920") + lav("white", "6x1920") + fin +
            ["-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", str(D), "-c:v", "libx264", "-preset", "veryfast",
