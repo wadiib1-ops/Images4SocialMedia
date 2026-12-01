@@ -19568,10 +19568,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-1355-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T17:03:00+01:00",
     "titel": "حفل «الكاف» يبعد بونو عن مباراة الهلال والدرعية",
-    "quelle_url": "https://www.almountakhab.com/node/16233527"
+    "quelle_url": "https://www.almountakhab.com/node/16233527",
+    "meta_id": "2206575700244768",
+    "published_at": "2026-12-01T16:11:52.345414+00:00"
   },
   {
     "id": "20261201-1355-1-ig-reel",
@@ -19580,10 +19582,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-1355-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T17:03:00+01:00",
     "titel": "حفل «الكاف» يبعد بونو عن مباراة الهلال والدرعية",
-    "quelle_url": "https://www.almountakhab.com/node/16233527"
+    "quelle_url": "https://www.almountakhab.com/node/16233527",
+    "meta_id": "17938129770147675",
+    "published_at": "2026-12-01T16:11:52.345414+00:00"
   },
   {
     "id": "20261201-1355-1-ig-story",
@@ -19628,10 +19632,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-1355-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T17:03:00+01:00",
     "titel": "إصابة قوية لبنطيب تضرب أندرلخت",
-    "quelle_url": "https://www.almountakhab.com/node/16233522"
+    "quelle_url": "https://www.almountakhab.com/node/16233522",
+    "meta_id": "1124803497119139",
+    "published_at": "2026-12-01T16:11:52.345414+00:00"
   },
   {
     "id": "20261201-1355-2-ig-reel",
@@ -19640,10 +19646,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-1355-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-1355-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T17:03:00+01:00",
     "titel": "إصابة قوية لبنطيب تضرب أندرلخت",
-    "quelle_url": "https://www.almountakhab.com/node/16233522"
+    "quelle_url": "https://www.almountakhab.com/node/16233522",
+    "meta_id": "17996609058060975",
+    "published_at": "2026-12-01T16:11:52.345414+00:00"
   },
   {
     "id": "20261201-1355-2-ig-story",
