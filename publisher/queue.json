@@ -18809,10 +18809,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-2147-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-2147-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T00:51:56+01:00",
     "titel": "الجامعة تدرس إعادة سعيد شيبا إلى الطاقم التقني للمنتخب الأولمبي",
-    "quelle_url": "https://ar.sport.le360.ma/football/KWKQL3XBFFGSFFXZK5ZMVZ5RPU/"
+    "quelle_url": "https://ar.sport.le360.ma/football/KWKQL3XBFFGSFFXZK5ZMVZ5RPU/",
+    "meta_id": "1646868262949374",
+    "published_at": "2026-12-01T00:11:12.133774+00:00"
   },
   {
     "id": "20261130-2147-1-ig-reel",
@@ -18821,10 +18823,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-2147-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-2147-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T00:51:56+01:00",
     "titel": "الجامعة تدرس إعادة سعيد شيبا إلى الطاقم التقني للمنتخب الأولمبي",
-    "quelle_url": "https://ar.sport.le360.ma/football/KWKQL3XBFFGSFFXZK5ZMVZ5RPU/"
+    "quelle_url": "https://ar.sport.le360.ma/football/KWKQL3XBFFGSFFXZK5ZMVZ5RPU/",
+    "meta_id": "18150526456583596",
+    "published_at": "2026-12-01T00:11:12.133774+00:00"
   },
   {
     "id": "20261130-2147-1-ig-story",
@@ -18869,10 +18873,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-2147-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-2147-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T00:51:56+01:00",
     "titel": "الركراكي يقترب من تدريب رين الفرنسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/IRKQFAPT3JCVHCNUYT6GKYPHPM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/IRKQFAPT3JCVHCNUYT6GKYPHPM/",
+    "meta_id": "1124476973528585",
+    "published_at": "2026-12-01T00:11:12.133774+00:00"
   },
   {
     "id": "20261130-2147-2-ig-reel",
@@ -18881,10 +18887,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261130-2147-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261130-2147-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-01T00:51:56+01:00",
     "titel": "الركراكي يقترب من تدريب رين الفرنسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/IRKQFAPT3JCVHCNUYT6GKYPHPM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/IRKQFAPT3JCVHCNUYT6GKYPHPM/",
+    "meta_id": "18124935191057070",
+    "published_at": "2026-12-01T00:11:12.133774+00:00"
   },
   {
     "id": "20261130-2147-2-ig-story",
