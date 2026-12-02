@@ -1,16 +1,14 @@
 {
-  "updated_at": "2026-12-02T22:11:57+01:00",
+  "updated_at": "2026-12-03T00:11:57+01:00",
   "facebook": {
-    "followers": 3164,
-    "likes": 3164,
-    "at": "2026-12-02T12:11:19+01:00"
+    "followers": 3213,
+    "likes": 3213,
+    "at": "2026-12-03T00:11:57+01:00"
   },
   "instagram": {
     "followers": 76,
     "username": "moroccanfootballandfutsal",
-    "at": "2026-12-02T12:11:19+01:00"
+    "at": "2026-12-03T00:11:57+01:00"
   },
-  "errors": {
-    "token": "Meta HTTP 400: (#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the ' (Code 100)"
-  }
+  "errors": {}
 }
