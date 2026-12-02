@@ -4032,3 +4032,10 @@
 {"zeit": "02.12.2026 04:13:02", "aktion": "veröffentlicht", "beitrag": "20261202-0055-2-fb-reel", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 1176622381685207"}
 {"zeit": "02.12.2026 04:13:39", "aktion": "veröffentlicht", "beitrag": "20261202-0055-2-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18195473365407675"}
 {"zeit": "02.12.2026 04:13:39", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1609 Einträge geprüft"}
+{"zeit": "02.12.2026 08:02:27", "aktion": "veröffentlicht", "beitrag": "20261202-0752-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122226957584577271"}
+{"zeit": "02.12.2026 08:02:35", "aktion": "veröffentlicht", "beitrag": "20261202-0752-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18062758733802069"}
+{"zeit": "02.12.2026 08:03:10", "aktion": "veröffentlicht", "beitrag": "20261202-0752-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18143976019618795"}
+{"zeit": "02.12.2026 08:03:13", "aktion": "veröffentlicht", "beitrag": "20261202-0752-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122226957788577271"}
+{"zeit": "02.12.2026 08:03:22", "aktion": "veröffentlicht", "beitrag": "20261202-0752-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18106763855558632"}
+{"zeit": "02.12.2026 08:04:28", "aktion": "fehlgeschlagen", "beitrag": "20261202-0752-2-ig-story", "plattform": "instagram", "ergebnis": "fehler", "details": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"Du hast die maximal zulässige Anzahl an durch die Content Publishing API veröffentlichten Beiträgen erreicht.\",\"error_user_title\":\"Limit für die Veröffentlichung von Medien überschritten\",\"fbtrace_id\":\"A3NooJ94Q6hAJcSIsn-3G6N\"}}"}
+{"zeit": "02.12.2026 08:04:28", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1619 Einträge geprüft"}
