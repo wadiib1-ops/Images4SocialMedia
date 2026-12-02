@@ -20679,5 +20679,113 @@
     "titel": "بوطيب يكشف سهرة البلايستيشن قبل مباراة البرتغال",
     "quelle_url": "https://www.elbotola.com/article/2026-12-02-00-04-597.html",
     "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"Du hast die maximal zulässige Anzahl an durch die Content Publishing API veröffentlichten Beiträgen erreicht.\",\"error_user_title\":\"Limit für die Veröffentlichung von Medien überschritten\",\"fbtrace_id\":\"A3NooJ94Q6hAJcSIsn-3G6N\"}}"
+  },
+  {
+    "id": "20261202-0950-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261202-0950-1-fb.jpg",
+    "caption": "تنتظر بعثة الرجاء الرياضي رحلة طويلة نحو أنغولا قبل مواجهة بريميرو دي أغوستو يوم السبت، ضمن الجولة الثانية من دور مجموعات كأس الكونفدرالية الإفريقية.\n\nتعذر على مسؤولي النادي حجز مقاعد على الرحلات المباشرة بين الدار البيضاء ولواندا بسبب امتلائها، فتقرر السفر عبر الخطوط الإماراتية مرورا بدبي، على أن تنطلق الرحلة زوال الأربعاء وتستغرق نحو 24 ساعة.\n\nويبحث الفريق عن أول فوز في دور المجموعات بعد تعادله سلبا أمام أسكو كارا الطوغولي في الجولة الأولى، بينما يتطلع المدرب عبد الكريم الجيناني إلى نتيجة تخفف الضغط الجماهيري.\n\nهل تعتقدون أن الرحلة الطويلة ستؤثر على جاهزية الرجاء؟\n\n#الرجاء_الرياضي #كأس_الكونفدرالية #أنغولا",
+    "status": "now",
+    "titel": "رحلة شاقة للرجاء إلى أنغولا عبر دبي قبل مواجهة بريميرو دي أغوستو",
+    "quelle_url": "https://www.hesport.com/%d8%b1%d8%ad%d9%84%d8%a9-%d8%b4%d8%a7%d9%82%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a3%d9%86%d8%ba%d9%88%d9%84%d8%a7-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-462522.html"
+  },
+  {
+    "id": "20261202-0950-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261202-0950-1-ig.jpg",
+    "caption": "✈️ الرجاء أمام رحلة شاقة نحو أنغولا!\n\nبعثة الفريق الأخضر ستسافر عبر دبي لأن مقاعد الرحلات المباشرة إلى لواندا ممتلئة ⏳\nمدة الرحلة تقارب 24 ساعة قبل مواجهة السبت أمام بريميرو دي أغوستو 🏟️\nالهدف: أول انتصار في مجموعات الكونفدرالية بعد التعادل أمام أسكو كارا 💪\n\n#الرجاء #الكونفدرالية #بريميرو_دي_أغوستو #الجيناني #الرجاء_الرياضي",
+    "status": "now",
+    "titel": "رحلة شاقة للرجاء إلى أنغولا عبر دبي قبل مواجهة بريميرو دي أغوستو",
+    "quelle_url": "https://www.hesport.com/%d8%b1%d8%ad%d9%84%d8%a9-%d8%b4%d8%a7%d9%82%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a3%d9%86%d8%ba%d9%88%d9%84%d8%a7-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-462522.html"
+  },
+  {
+    "id": "20261202-0950-1-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-1-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0950-1-fb.jpg",
+    "caption": "",
+    "status": "scheduled",
+    "publish_at": "2026-12-02T12:58:00+01:00",
+    "titel": "رحلة شاقة للرجاء إلى أنغولا عبر دبي قبل مواجهة بريميرو دي أغوستو",
+    "quelle_url": "https://www.hesport.com/%d8%b1%d8%ad%d9%84%d8%a9-%d8%b4%d8%a7%d9%82%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a3%d9%86%d8%ba%d9%88%d9%84%d8%a7-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-462522.html"
+  },
+  {
+    "id": "20261202-0950-1-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-1-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0950-1.jpg",
+    "caption": "",
+    "status": "scheduled",
+    "publish_at": "2026-12-02T12:58:00+01:00",
+    "titel": "رحلة شاقة للرجاء إلى أنغولا عبر دبي قبل مواجهة بريميرو دي أغوستو",
+    "quelle_url": "https://www.hesport.com/%d8%b1%d8%ad%d9%84%d8%a9-%d8%b4%d8%a7%d9%82%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a3%d9%86%d8%ba%d9%88%d9%84%d8%a7-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-462522.html"
+  },
+  {
+    "id": "20261202-0950-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "رحلة شاقة للرجاء إلى أنغولا عبر دبي قبل مواجهة بريميرو دي أغوستو",
+    "quelle_url": "https://www.hesport.com/%d8%b1%d8%ad%d9%84%d8%a9-%d8%b4%d8%a7%d9%82%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a3%d9%86%d8%ba%d9%88%d9%84%d8%a7-%d9%88%d8%a7%d9%84%d8%ac%d9%8a%d9%86%d8%a7%d9%86%d9%8a-462522.html"
+  },
+  {
+    "id": "20261202-0950-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261202-0950-2-fb.jpg",
+    "caption": "يحل وفد الاتحاد الدولي لكرة القدم «فيفا» بمدينة أكادير يوم الأربعاء، في إطار جولته التفقدية للمدن المستضيفة لنهائيات كأس العالم 2030.\n\nيتضمن برنامج الفترة الصباحية زيارة الملعب الكبير لأكادير وملاعب التدريب بتغازوت، إضافة إلى ورش مشروع Moudanib. وقبل الغداء سيطلع الوفد على الموقع المخصص لمنطقة المشجعين بكورنيش أكادير، مع جولة ميدانية على الواجهة البحرية.\n\nكما ستعقد ورشات عمل تجمع ممثلي الفيفا بأعضاء اللجنة المحلية المنظمة، قبل أن يتوجه الوفد إلى الدار البيضاء لمواصلة الجولة.\n\nكيف تقيمون جاهزية المدن المغربية لاستضافة مونديال 2030؟\n\n#مونديال_2030 #أكادير #المغرب",
+    "status": "now",
+    "titel": "وفد الفيفا يزور أكادير لتفقد منشآت مونديال 2030",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-34-241.html"
+  },
+  {
+    "id": "20261202-0950-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261202-0950-2-ig.jpg",
+    "caption": "🌍 الفيفا في أكادير!\n\nوفد الاتحاد الدولي يتفقد الملعب الكبير وملاعب التدريب بتغازوت 🏟️\nمحطة أساسية في منطقة المشجعين بكورنيش أكادير وجولة على الواجهة البحرية 🌊\nثم ورشات مع اللجنة المحلية المنظمة قبل التوجه إلى الدار البيضاء ✈️\n\nمونديال 2030 يقترب! 🔥\n\n#مونديال_2030 #أكادير #الفيفا #المغرب #الملعب_الكبير_لأكادير",
+    "status": "now",
+    "titel": "وفد الفيفا يزور أكادير لتفقد منشآت مونديال 2030",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-34-241.html"
+  },
+  {
+    "id": "20261202-0950-2-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-2-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0950-2-fb.jpg",
+    "caption": "",
+    "status": "scheduled",
+    "publish_at": "2026-12-02T12:58:00+01:00",
+    "titel": "وفد الفيفا يزور أكادير لتفقد منشآت مونديال 2030",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-34-241.html"
+  },
+  {
+    "id": "20261202-0950-2-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-2-reel-text.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0950-2.jpg",
+    "caption": "",
+    "status": "scheduled",
+    "publish_at": "2026-12-02T12:58:00+01:00",
+    "titel": "وفد الفيفا يزور أكادير لتفقد منشآت مونديال 2030",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-34-241.html"
+  },
+  {
+    "id": "20261202-0950-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0950-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "وفد الفيفا يزور أكادير لتفقد منشآت مونديال 2030",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-34-241.html"
   }
 ]
