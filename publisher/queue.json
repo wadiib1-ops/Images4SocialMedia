@@ -20592,10 +20592,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0752-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0752-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T11:01:55+01:00",
     "titel": "مونتيرو: خسارتنا أمام المغرب تبقى حزينة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-00-950.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-00-950.html",
+    "meta_id": "990069520459736",
+    "published_at": "2026-12-02T10:11:44.080527+00:00"
   },
   {
     "id": "20261202-0752-1-ig-reel",
@@ -20604,10 +20606,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0752-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0752-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "failed",
     "publish_at": "2026-12-02T11:01:55+01:00",
     "titel": "مونتيرو: خسارتنا أمام المغرب تبقى حزينة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-00-950.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-18-00-950.html",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"Du hast die maximal zulässige Anzahl an durch die Content Publishing API veröffentlichten Beiträgen erreicht.\",\"error_user_title\":\"Limit für die Veröffentlichung von Medien überschritten\",\"fbtrace_id\":\"ATGeZlX5HDYeh9_sL5gSM4t\"}}"
   },
   {
     "id": "20261202-0752-1-ig-story",
@@ -20652,10 +20655,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0752-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0752-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T11:01:55+01:00",
     "titel": "بوطيب يكشف سهرة البلايستيشن قبل مباراة البرتغال",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-00-04-597.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-00-04-597.html",
+    "meta_id": "1346281334244964",
+    "published_at": "2026-12-02T10:11:44.080527+00:00"
   },
   {
     "id": "20261202-0752-2-ig-reel",
@@ -20664,10 +20669,11 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0752-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0752-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "failed",
     "publish_at": "2026-12-02T11:01:55+01:00",
     "titel": "بوطيب يكشف سهرة البلايستيشن قبل مباراة البرتغال",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-00-04-597.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-00-04-597.html",
+    "error": "Meta-Fehler HTTP 400: {\"error\":{\"message\":\"User is performing too many actions\",\"code\":9,\"type\":\"OAuthException\",\"error_subcode\":2207042,\"is_transient\":false,\"error_user_msg\":\"Du hast die maximal zulässige Anzahl an durch die Content Publishing API veröffentlichten Beiträgen erreicht.\",\"error_user_title\":\"Limit für die Veröffentlichung von Medien überschritten\",\"fbtrace_id\":\"ANsEcwVO5-Gb3qfdX6LXgCZ\"}}"
   },
   {
     "id": "20261202-0752-2-ig-story",
