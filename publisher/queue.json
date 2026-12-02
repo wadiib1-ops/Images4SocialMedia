@@ -20464,10 +20464,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0055-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0055-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T03:57:51+01:00",
     "titel": "نابي يصرف النظر عن التعاقد مع لامين ممادو غاي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-01-16-20-918.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-16-20-918.html",
+    "meta_id": "1135035052574101",
+    "published_at": "2026-12-02T03:11:12.693602+00:00"
   },
   {
     "id": "20261202-0055-1-ig-reel",
@@ -20476,10 +20478,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0055-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0055-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T03:57:51+01:00",
     "titel": "نابي يصرف النظر عن التعاقد مع لامين ممادو غاي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-01-16-20-918.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-01-16-20-918.html",
+    "meta_id": "18124195298586067",
+    "published_at": "2026-12-02T03:11:12.693602+00:00"
   },
   {
     "id": "20261202-0055-1-ig-story",
@@ -20524,10 +20528,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0055-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0055-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T03:57:51+01:00",
     "titel": "محمد مديحي مديرا تقنيا لجمعية الشباب الرياضي",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/JOVDBR7IR5AS5I53GLN6EN7KFM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/JOVDBR7IR5AS5I53GLN6EN7KFM/",
+    "meta_id": "1176622381685207",
+    "published_at": "2026-12-02T03:11:12.693602+00:00"
   },
   {
     "id": "20261202-0055-2-ig-reel",
@@ -20536,10 +20542,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261202-0055-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261202-0055-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T03:57:51+01:00",
     "titel": "محمد مديحي مديرا تقنيا لجمعية الشباب الرياضي",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/JOVDBR7IR5AS5I53GLN6EN7KFM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/JOVDBR7IR5AS5I53GLN6EN7KFM/",
+    "meta_id": "18195473365407675",
+    "published_at": "2026-12-02T03:11:12.693602+00:00"
   },
   {
     "id": "20261202-0055-2-ig-story",
