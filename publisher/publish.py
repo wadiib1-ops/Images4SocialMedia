@@ -90,6 +90,14 @@ def publish_instagram(entry, token):
             params["video_url"] = entry["video_url"]
         else:
             params["image_url"] = entry["image_url"]
+    elif kind == "photo" and len(entry.get("image_urls") or []) >= 2:
+        # Karussell (Nutzerwunsch 02.12.2026): 2 bis 5 Bilder
+        kids = []
+        for u in entry["image_urls"][:5]:
+            cid = call("POST", f"{IG_ID}/media", token, image_url=u, is_carousel_item="true")["id"]
+            wait_for_container(cid, token)
+            kids.append(cid)
+        params = {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": entry.get("caption", "")}
     elif kind == "photo":
         params = {"image_url": entry["image_url"], "caption": entry.get("caption", "")}
     elif kind in ("feed", "reel"):
@@ -185,6 +193,13 @@ def publish_facebook(entry, token):
     if entry["type"] == "video":
         res = call("POST", f"{PAGE_ID}/videos", token,
                    file_url=entry["video_url"], description=entry.get("caption", ""))
+    elif len(entry.get("image_urls") or []) >= 2:
+        # Karussell (Nutzerwunsch 02.12.2026): unveroeffentlichte Fotos, dann ein Feed-Beitrag
+        fb = {}
+        for i, u in enumerate(entry["image_urls"][:5]):
+            pid = call("POST", f"{PAGE_ID}/photos", token, url=u, published="false")["id"]
+            fb[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
+        res = call("POST", f"{PAGE_ID}/feed", token, message=entry.get("caption", ""), **fb)
     else:
         res = call("POST", f"{PAGE_ID}/photos", token,
                    url=entry["image_url"], message=entry.get("caption", ""))
