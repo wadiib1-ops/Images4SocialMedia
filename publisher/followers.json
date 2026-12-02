@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:33:36+01:00",
+  "updated_at": "2026-12-02T20:11:46+01:00",
   "facebook": {
     "followers": 3164,
     "likes": 3164,
@@ -11,6 +11,6 @@
     "at": "2026-12-02T12:11:19+01:00"
   },
   "errors": {
-    "token": "Meta HTTP 400: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons (Code 190)"
+    "token": "Meta HTTP 400: (#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the ' (Code 100)"
   }
 }
