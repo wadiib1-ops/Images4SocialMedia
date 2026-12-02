@@ -20336,10 +20336,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-2348-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-2348-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T02:57:48+01:00",
     "titel": "لبؤات الأطلس يتغلبن على فنزويلا بثلاثية",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/GALCIFDEBBB5LOE2O77NK6C654/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GALCIFDEBBB5LOE2O77NK6C654/",
+    "meta_id": "2192169544740671",
+    "published_at": "2026-12-02T02:11:44.105180+00:00"
   },
   {
     "id": "20261201-2348-1-ig-reel",
@@ -20348,10 +20350,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-2348-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-2348-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T02:57:48+01:00",
     "titel": "لبؤات الأطلس يتغلبن على فنزويلا بثلاثية",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/GALCIFDEBBB5LOE2O77NK6C654/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/GALCIFDEBBB5LOE2O77NK6C654/",
+    "meta_id": "17987304471125713",
+    "published_at": "2026-12-02T02:11:44.105180+00:00"
   },
   {
     "id": "20261201-2348-1-ig-story",
@@ -20396,10 +20400,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-2348-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-2348-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T02:57:48+01:00",
     "titel": "زينباور يتوعد بتصحيح الأخطاء قبل مواجهة المغرب الفاسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/I74WGABWW5HL7DSYAZ2DWZM7OI/"
+    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/I74WGABWW5HL7DSYAZ2DWZM7OI/",
+    "meta_id": "1212876307741281",
+    "published_at": "2026-12-02T02:11:44.105180+00:00"
   },
   {
     "id": "20261201-2348-2-ig-reel",
@@ -20408,10 +20414,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261201-2348-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261201-2348-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-02T02:57:48+01:00",
     "titel": "زينباور يتوعد بتصحيح الأخطاء قبل مواجهة المغرب الفاسي",
-    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/I74WGABWW5HL7DSYAZ2DWZM7OI/"
+    "quelle_url": "https://ar.sport.le360.ma/football/ligue-des-champions-caf/I74WGABWW5HL7DSYAZ2DWZM7OI/",
+    "meta_id": "18120295256118797",
+    "published_at": "2026-12-02T02:11:44.105180+00:00"
   },
   {
     "id": "20261201-2348-2-ig-story",
