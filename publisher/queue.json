@@ -21621,10 +21621,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1145-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1145-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T14:58:42+01:00",
     "titel": "زياش يرافق بوتافوغو في الهبوط إلى الدرجة الثانية البرازيلية",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-10-40-251.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-10-40-251.html",
+    "meta_id": "1616916286786557",
+    "published_at": "2026-12-03T14:11:32.841554+00:00"
   },
   {
     "id": "20261203-1145-1-ig-reel",
@@ -21633,10 +21635,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1145-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1145-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T14:58:42+01:00",
     "titel": "زياش يرافق بوتافوغو في الهبوط إلى الدرجة الثانية البرازيلية",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-10-40-251.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-10-40-251.html",
+    "meta_id": "18049772837838646",
+    "published_at": "2026-12-03T14:11:32.841554+00:00"
   },
   {
     "id": "20261203-1145-1-ig-story",
@@ -21681,10 +21685,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1145-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1145-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T14:58:42+01:00",
     "titel": "زابيري يتعرض لضربة في الكاحل خلال تداريب راسينغ سانتاندير",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-14-18-610.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-14-18-610.html",
+    "meta_id": "1649992219702372",
+    "published_at": "2026-12-03T14:11:32.841554+00:00"
   },
   {
     "id": "20261203-1145-2-ig-reel",
@@ -21693,10 +21699,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1145-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1145-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T14:58:42+01:00",
     "titel": "زابيري يتعرض لضربة في الكاحل خلال تداريب راسينغ سانتاندير",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-14-18-610.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-14-18-610.html",
+    "meta_id": "17884205820543372",
+    "published_at": "2026-12-03T14:11:32.841554+00:00"
   },
   {
     "id": "20261203-1145-2-ig-story",
