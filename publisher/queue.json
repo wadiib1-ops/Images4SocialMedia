@@ -21493,10 +21493,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-0750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-0750-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T10:53:36+01:00",
     "titel": "إيتو: المنتخب المغربي الأقرب إلى لقب كأس العالم",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-22-00-931.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-22-00-931.html",
+    "meta_id": "1148360731120605",
+    "published_at": "2026-12-03T10:11:48.156518+00:00"
   },
   {
     "id": "20261203-0750-1-ig-reel",
@@ -21505,10 +21507,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-0750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-0750-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T10:53:36+01:00",
     "titel": "إيتو: المنتخب المغربي الأقرب إلى لقب كأس العالم",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-22-00-931.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-22-00-931.html",
+    "meta_id": "18113380355224291",
+    "published_at": "2026-12-03T10:11:48.156518+00:00"
   },
   {
     "id": "20261203-0750-1-ig-story",
@@ -21553,10 +21557,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-0750-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-0750-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T10:53:36+01:00",
     "titel": "جلال جيد أفضل حكم في إفريقيا لسنة 2026",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-19-38-967.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-19-38-967.html",
+    "meta_id": "3571168173063395",
+    "published_at": "2026-12-03T10:11:48.156518+00:00"
   },
   {
     "id": "20261203-0750-2-ig-reel",
@@ -21565,10 +21571,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-0750-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-0750-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T10:53:36+01:00",
     "titel": "جلال جيد أفضل حكم في إفريقيا لسنة 2026",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-02-19-38-967.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-02-19-38-967.html",
+    "meta_id": "18390069076235315",
+    "published_at": "2026-12-03T10:11:48.156518+00:00"
   },
   {
     "id": "20261203-0750-2-ig-story",
