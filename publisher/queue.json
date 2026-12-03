@@ -22019,10 +22019,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1950-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1950-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T22:53:42+01:00",
     "titel": "فنربخشة يتقدم في سباق التعاقد مع مزراوي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-18-01-1.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-18-01-1.html",
+    "meta_id": "4713871568934723",
+    "published_at": "2026-12-03T22:11:04.114967+00:00"
   },
   {
     "id": "20261203-1950-1-ig-reel",
@@ -22031,10 +22033,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1950-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1950-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T22:53:42+01:00",
     "titel": "فنربخشة يتقدم في سباق التعاقد مع مزراوي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-18-01-1.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-18-01-1.html",
+    "meta_id": "17932110504184864",
+    "published_at": "2026-12-03T22:11:04.114967+00:00"
   },
   {
     "id": "20261203-1950-1-ig-story",
@@ -22079,10 +22083,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1950-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1950-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T22:53:42+01:00",
     "titel": "حمد الله يعادل رقم السومة القياسي في الدوري السعودي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-16-27-549.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-16-27-549.html",
+    "meta_id": "1678854263781353",
+    "published_at": "2026-12-03T22:11:04.114967+00:00"
   },
   {
     "id": "20261203-1950-2-ig-reel",
@@ -22091,10 +22097,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1950-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1950-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T22:53:42+01:00",
     "titel": "حمد الله يعادل رقم السومة القياسي في الدوري السعودي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-16-27-549.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-16-27-549.html",
+    "meta_id": "18082526903408808",
+    "published_at": "2026-12-03T22:11:04.114967+00:00"
   },
   {
     "id": "20261203-1950-2-ig-story",
