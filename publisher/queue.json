@@ -21763,10 +21763,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1600-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1600-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T18:55:17+01:00",
     "titel": "المغرب الفاسي مهدد بغياب أسامة نور الدين أمام حوريا",
-    "quelle_url": "https://ar.sport.le360.ma/football/TV6Y5KLFC5B25DEPSNHTIBRKOY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/TV6Y5KLFC5B25DEPSNHTIBRKOY/",
+    "meta_id": "1709164287454498",
+    "published_at": "2026-12-03T18:11:12.597972+00:00"
   },
   {
     "id": "20261203-1600-1-ig-reel",
@@ -21775,10 +21777,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1600-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1600-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T18:55:17+01:00",
     "titel": "المغرب الفاسي مهدد بغياب أسامة نور الدين أمام حوريا",
-    "quelle_url": "https://ar.sport.le360.ma/football/TV6Y5KLFC5B25DEPSNHTIBRKOY/"
+    "quelle_url": "https://ar.sport.le360.ma/football/TV6Y5KLFC5B25DEPSNHTIBRKOY/",
+    "meta_id": "18134758319036676",
+    "published_at": "2026-12-03T18:11:12.597972+00:00"
   },
   {
     "id": "20261203-1600-1-ig-story",
@@ -21823,10 +21827,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1600-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1600-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T18:55:17+01:00",
     "titel": "قناة الأهلي تعتذر للجيناني على الهواء",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/I2AXUPHZ2BF43P3QJ457VNII5E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/I2AXUPHZ2BF43P3QJ457VNII5E/",
+    "meta_id": "1168941145885434",
+    "published_at": "2026-12-03T18:11:12.597972+00:00"
   },
   {
     "id": "20261203-1600-2-ig-reel",
@@ -21835,10 +21841,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1600-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1600-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T18:55:17+01:00",
     "titel": "قناة الأهلي تعتذر للجيناني على الهواء",
-    "quelle_url": "https://ar.sport.le360.ma/football/botola/I2AXUPHZ2BF43P3QJ457VNII5E/"
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/I2AXUPHZ2BF43P3QJ457VNII5E/",
+    "meta_id": "18106741475042429",
+    "published_at": "2026-12-03T18:11:12.597972+00:00"
   },
   {
     "id": "20261203-1600-2-ig-story",
