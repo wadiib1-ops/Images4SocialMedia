@@ -21891,10 +21891,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1750-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1750-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T20:59:17+01:00",
     "titel": "البرازيل تقصي المغرب من مونديال الناشئين",
-    "quelle_url": "https://www.kooora.com/كرة-قدم/مباراة/البرازيل-الناشئين-ضد-المغرب-الناشئين/58CaV3Ub7bpNomzYiBDXe"
+    "quelle_url": "https://www.kooora.com/كرة-قدم/مباراة/البرازيل-الناشئين-ضد-المغرب-الناشئين/58CaV3Ub7bpNomzYiBDXe",
+    "meta_id": "2292999348224754",
+    "published_at": "2026-12-03T20:11:20.014372+00:00"
   },
   {
     "id": "20261203-1750-1-ig-reel",
@@ -21903,10 +21905,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1750-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1750-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T20:59:17+01:00",
     "titel": "البرازيل تقصي المغرب من مونديال الناشئين",
-    "quelle_url": "https://www.kooora.com/كرة-قدم/مباراة/البرازيل-الناشئين-ضد-المغرب-الناشئين/58CaV3Ub7bpNomzYiBDXe"
+    "quelle_url": "https://www.kooora.com/كرة-قدم/مباراة/البرازيل-الناشئين-ضد-المغرب-الناشئين/58CaV3Ub7bpNomzYiBDXe",
+    "meta_id": "17921639040521751",
+    "published_at": "2026-12-03T20:11:20.014372+00:00"
   },
   {
     "id": "20261203-1750-1-ig-story",
@@ -21951,10 +21955,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1750-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1750-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T20:59:17+01:00",
     "titel": "سان سيباستيان تنسحب من استضافة مونديال 2030",
-    "quelle_url": "https://ar.sport.le360.ma/coupe-du-monde/N6NDJJ6SM5B2XN2D5NPSZBLHM4/"
+    "quelle_url": "https://ar.sport.le360.ma/coupe-du-monde/N6NDJJ6SM5B2XN2D5NPSZBLHM4/",
+    "meta_id": "2776041636189658",
+    "published_at": "2026-12-03T20:11:20.014372+00:00"
   },
   {
     "id": "20261203-1750-2-ig-reel",
@@ -21963,10 +21969,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261203-1750-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261203-1750-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-03T20:59:17+01:00",
     "titel": "سان سيباستيان تنسحب من استضافة مونديال 2030",
-    "quelle_url": "https://ar.sport.le360.ma/coupe-du-monde/N6NDJJ6SM5B2XN2D5NPSZBLHM4/"
+    "quelle_url": "https://ar.sport.le360.ma/coupe-du-monde/N6NDJJ6SM5B2XN2D5NPSZBLHM4/",
+    "meta_id": "18133453618868649",
+    "published_at": "2026-12-03T20:11:20.014372+00:00"
   },
   {
     "id": "20261203-1750-2-ig-story",
