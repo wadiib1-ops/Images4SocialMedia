@@ -256,6 +256,51 @@ def bereits_verwendet(entry, queue, now):
     return None
 
 
+# Ähnlichkeitssperre (04.12.2026): Dieselbe Geschichte mit anderem Wortlaut (z. B. Vertragsverlängerung
+# erst "nähert sich", dann "unterschrieben") wurde mehrfach veröffentlicht, weil nur exakte Titel/Quellen
+# geprüft wurden. Gewichtetes Wortüberlappungsmaß (seltene Wörter zählen mehr), gleiche Plattform und Typ.
+AEHNLICH_SCHWELLE = 0.80
+AEHNLICH_TAGE = 7
+
+
+def _norm_woerter(t):
+    import re
+    t = re.sub("[\u064b-\u0652\u0640]", "", t or "")
+    t = re.sub("[إأآ]", "ا", t).replace("ى", "ي").replace("ة", "ه")
+    return {re.sub("^(ال|وال|بال|لل)", "", w) for w in re.findall(r"\w+", t.lower()) if len(w) > 2}
+
+
+def aehnlicher_titel(entry, queue, now):
+    """Grund zurückgeben, wenn ein sehr ähnlicher Titel (gleiche Plattform/Typ) in den letzten 7 Tagen
+    veröffentlicht wurde, sonst None."""
+    import math
+    from collections import Counter
+    titel = entry.get("titel")
+    if not titel:
+        return None
+    alle = {e.get("titel") for e in queue if e.get("titel")}
+    df = Counter(w for t in alle for w in _norm_woerter(t))
+    n = max(len(alle), 2)
+    gew = lambda w: math.log(n / df.get(w, 1))
+    A = _norm_woerter(titel)
+    sa = sum(gew(w) for w in A)
+    for e in queue:
+        if e is entry or e.get("status") != "published":
+            continue
+        if (e.get("platform"), e.get("type")) != (entry.get("platform"), entry.get("type")):
+            continue
+        z = e.get("published_at")
+        if not z or (now - datetime.fromisoformat(z)).total_seconds() > AEHNLICH_TAGE * 86400:
+            continue
+        B = _norm_woerter(e.get("titel"))
+        sb = sum(gew(w) for w in B)
+        if min(sa, sb) <= 0:
+            continue
+        if sum(gew(w) for w in A & B) / min(sa, sb) >= AEHNLICH_SCHWELLE:
+            return f"Sehr ähnliche Meldung bereits veröffentlicht ({e.get('id')}: {e.get('titel')})"
+    return None
+
+
 def run(token):
     queue = load_queue()
     now = now_utc()
@@ -286,6 +331,8 @@ def run(token):
             continue
 
         grund = bereits_verwendet(entry, queue, now)
+        if not grund and not entry.get("runde"):
+            grund = aehnlicher_titel(entry, queue, now)
         if grund:
             entry["status"] = "failed"
             entry["error"] = grund
