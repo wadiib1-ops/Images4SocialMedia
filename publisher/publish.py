@@ -358,11 +358,12 @@ def run(token):
             entry["published_at"] = now.isoformat()
             entry.pop("error", None)
             log("veröffentlicht", eid, platform, "erfolg", f"Meta-ID {meta_id}")
-        except RuntimeError as e:
+        except Exception as e:  # auch Zeitüberschreitung/Netzwerkfehler: Eintrag nie erneut senden (Post könnte existieren)
             entry["status"] = "failed"
-            entry["error"] = str(e)
-            log("fehlgeschlagen", eid, platform, "fehler", str(e))
+            entry["error"] = f"{type(e).__name__}: {e}"[:500]
+            log("fehlgeschlagen", eid, platform, "fehler", entry["error"])
         changed = True
+        save_queue(queue)  # nach jedem Eintrag sichern, damit ein Absturz keinen Post doppelt auslöst
 
     if changed:
         save_queue(queue)

@@ -22,6 +22,11 @@ jobs:
     steps:
       - name: Code auschecken
         uses: actions/checkout@v4
+        with:
+          # Immer den aktuellen Stand von main holen, nicht den Commit, der den Lauf ausgelöst hat.
+          # Sonst veröffentlicht ein wartender Lauf (Push + manueller Start + Zeitplan) bereits
+          # gepostete Einträge ein zweites Mal (Ursache der Doppelposts, 04.12.2026).
+          ref: main
 
       - name: Python einrichten
         uses: actions/setup-python@v5
