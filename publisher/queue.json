@@ -22659,10 +22659,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1155-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1155-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T14:54:11+01:00",
     "titel": "زابيري يستأنف التداريب ويصبح جاهزا لمواجهة ديبورتيفو لاكورونيا",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-21-53-983.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-21-53-983.html",
+    "meta_id": "1190437200071686",
+    "published_at": "2026-12-04T14:11:12.124044+00:00"
   },
   {
     "id": "20261204-1155-1-ig-reel",
@@ -22671,10 +22673,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1155-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1155-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T14:54:11+01:00",
     "titel": "زابيري يستأنف التداريب ويصبح جاهزا لمواجهة ديبورتيفو لاكورونيا",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-21-53-983.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-21-53-983.html",
+    "meta_id": "17897538777432993",
+    "published_at": "2026-12-04T14:11:12.124044+00:00"
   },
   {
     "id": "20261204-1155-1-ig-story",
@@ -22719,10 +22723,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1155-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1155-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T14:54:11+01:00",
     "titel": "آدم السودي يجذب اهتمام أربعة أندية فرنسية وهولندية",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-23-42-826.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-23-42-826.html",
+    "meta_id": "1769712314665388",
+    "published_at": "2026-12-04T14:11:12.124044+00:00"
   },
   {
     "id": "20261204-1155-2-ig-reel",
@@ -22731,10 +22737,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1155-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1155-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T14:54:11+01:00",
     "titel": "آدم السودي يجذب اهتمام أربعة أندية فرنسية وهولندية",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-23-42-826.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-23-42-826.html",
+    "meta_id": "18234576826331975",
+    "published_at": "2026-12-04T14:11:12.124044+00:00"
   },
   {
     "id": "20261204-1155-2-ig-story",
