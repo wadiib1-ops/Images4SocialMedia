@@ -10,6 +10,21 @@ Stimme: ar-SA-HamedNeural ohne Vokalzeichen. Musik leise, unter der Stimme abges
 import sys, os, re, json, asyncio, subprocess, argparse, urllib.request
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+
+# Fehlen Pakete im System-Python (z. B. edge_tts), baut sich das Skript eine eigene
+# Umgebung unter /tmp/venv und startet sich darin neu. So genügt "python3 -I reelkit/make_reel.py ...".
+VENV = "/tmp/venv"; PKGS = ["edge-tts", "opencv-python-headless", "numpy", "pillow", "certifi", "arabic-reshaper", "python-bidi"]
+try:
+    import certifi, edge_tts, cv2, numpy, PIL
+except ImportError:
+    vpy = os.path.join(VENV, "bin", "python")
+    if sys.prefix != sys.base_prefix or os.environ.get("REELKIT_VENV"):
+        raise
+    if not os.path.exists(vpy):
+        subprocess.run([sys.executable, "-m", "venv", VENV], check=True)
+    subprocess.run([vpy, "-m", "pip", "install", "-q", "--disable-pip-version-check"] + PKGS, check=True, stdout=sys.stderr)
+    os.environ["REELKIT_VENV"] = "1"
+    os.execv(vpy, [vpy, "-I", os.path.abspath(__file__)] + sys.argv[1:])
 import certifi
 certifi.where = lambda: "/root/.ccr/ca-bundle.crt"   # Proxy-Zertifikat (Prüfung bleibt aktiv)
 import edge_tts, cv2, numpy as np
