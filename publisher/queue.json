@@ -23386,10 +23386,12 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-sammel-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-04T23:13:55+00:00",
     "titel": "أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا)",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html",
+    "meta_id": "1626606722001762",
+    "published_at": "2026-12-04T23:14:10.827484+00:00"
   },
   {
     "id": "20261204-sammel-ig-reel",
@@ -23397,9 +23399,11 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-sammel-reel-ig.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-04T23:13:55+00:00",
     "titel": "أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا)",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html",
+    "meta_id": "18009499013793240",
+    "published_at": "2026-12-04T23:14:10.827484+00:00"
   }
 ]
