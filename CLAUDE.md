@@ -13,3 +13,5 @@
 - Keine Facebook-Stories (Nutzerwunsch, dauerhaft, ab 13.11.2026): Facebook-Stories werden nicht mehr erstellt und nicht gepostet; Beitragsumfang pro Meldung laut CLAUDE-Routine.md.
 
 - Keine Facebook-Stories (Nutzerwunsch, dauerhaft, ab 13.11.2026, alle Jobs und Sitzungen): weder erstellen noch in die Queue legen noch posten. `publisher/publish.py` blockiert sie zusätzlich.
+
+- Keine Reels mehr (Nutzerwunsch, dauerhaft, ab 04.12.2026, alle Jobs und Sitzungen): weder Facebook-Reels noch Instagram-Reels erstellen, in die Queue legen oder posten. Beitragsumfang pro Meldung: Facebook-Feed, Instagram-Feed, Instagram-Story. Ersetzt alle Reel-Angaben in CLAUDE-Routine.md und PROMPT.md.
