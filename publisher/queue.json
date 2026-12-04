@@ -23379,5 +23379,27 @@
     "titel": "الفيفا تشيد بجاهزية المدن المغربية الست لمونديال 2030",
     "quelle_url": "https://www.elbotola.com/article/2026-12-04-11-50-408.html",
     "error": "Quelle bereits am 2026-12-04T18:11:22.216923+00:00 veröffentlicht"
+  },
+  {
+    "id": "20261204-sammel-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-sammel-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-04T23:13:55+00:00",
+    "titel": "أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا)",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html"
+  },
+  {
+    "id": "20261204-sammel-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-sammel-reel-ig.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-04T23:13:55+00:00",
+    "titel": "أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا)",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-21-22-968.html"
   }
 ]
