@@ -22531,10 +22531,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0956-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0956-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T12:54:06+01:00",
     "titel": "أسود الشاطئية يواجهون موزمبيق في نصف النهائي",
-    "quelle_url": "https://frmf.ma/articles/can-beach-soccer-lequipe-nationale-a-peaufine-sa-preparation-avant-la-demi-finale"
+    "quelle_url": "https://frmf.ma/articles/can-beach-soccer-lequipe-nationale-a-peaufine-sa-preparation-avant-la-demi-finale",
+    "meta_id": "2574670483036662",
+    "published_at": "2026-12-04T12:11:07.152728+00:00"
   },
   {
     "id": "20261204-0956-1-ig-reel",
@@ -22543,10 +22545,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0956-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0956-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T12:54:06+01:00",
     "titel": "أسود الشاطئية يواجهون موزمبيق في نصف النهائي",
-    "quelle_url": "https://frmf.ma/articles/can-beach-soccer-lequipe-nationale-a-peaufine-sa-preparation-avant-la-demi-finale"
+    "quelle_url": "https://frmf.ma/articles/can-beach-soccer-lequipe-nationale-a-peaufine-sa-preparation-avant-la-demi-finale",
+    "meta_id": "17964378381011602",
+    "published_at": "2026-12-04T12:11:07.152728+00:00"
   },
   {
     "id": "20261204-0956-1-ig-story",
@@ -22591,10 +22595,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0956-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0956-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T12:54:06+01:00",
     "titel": "بونو يوضح سبب غيابه عن حفل جوائز الكاف",
-    "quelle_url": "https://www.almountakhab.com/node/16233651"
+    "quelle_url": "https://www.almountakhab.com/node/16233651",
+    "meta_id": "2370239157101517",
+    "published_at": "2026-12-04T12:11:07.152728+00:00"
   },
   {
     "id": "20261204-0956-2-ig-reel",
@@ -22603,10 +22609,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0956-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0956-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T12:54:06+01:00",
     "titel": "بونو يوضح سبب غيابه عن حفل جوائز الكاف",
-    "quelle_url": "https://www.almountakhab.com/node/16233651"
+    "quelle_url": "https://www.almountakhab.com/node/16233651",
+    "meta_id": "18649243078051069",
+    "published_at": "2026-12-04T12:11:07.152728+00:00"
   },
   {
     "id": "20261204-0956-2-ig-story",
