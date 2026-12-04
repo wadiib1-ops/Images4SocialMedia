@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Ein Reel aus einer Feed-Meldung (Facebook-Feed der Routine FB+Insta).
-Aufruf: python3 reelkit/make_reel.py --id <FEED-ID> --tag "<Thema>" --out <Ordner>
-Ausgabe: <Ordner>/<Name>.mp4 und eine JSON-Zeile auf stdout (id, out, dauer, abschnitte, bilder).
+Aufruf: python3 reelkit/make_reel.py --id <FEED-ID> [--id <FEED-ID> ...] --tag "<Thema>" [--tag ...] --out <Ordner> [--name <Name>]
+Mehrere Meldungen: nacheinander in einem Reel; bei vielen Meldungen wird der Text automatisch gekuerzt
+(bis 3 Meldungen ganzer Text, ab 4 Meldungen Titel + 1. Absatz); keine Hoechstdauer.
+Am Ende ein Abspann (reelkit/outro.py) mit Seitenlogo, Facebook- bzw. Instagram-Abzeichen, Aufruf zum Folgen und Kommentieren.
+Ausgabe: <Ordner>/<Name>-reel.mp4 (Facebook-Abspann), <Ordner>/<Name>-reel-ig.mp4 (Instagram-Abspann) und eine JSON-Zeile auf stdout.
 Stimme: ar-SA-HamedNeural ohne Vokalzeichen. Musik leise, unter der Stimme abgesenkt. Bilder mit Zoom rein/raus.
 """
 import sys, os, re, json, asyncio, subprocess, argparse, urllib.request
@@ -11,10 +14,11 @@ import certifi
 certifi.where = lambda: "/root/.ccr/ca-bundle.crt"   # Proxy-Zertifikat (Prüfung bleibt aktiv)
 import edge_tts, cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-import mkn_template as mt, feed_template as ft
+import mkn_template as mt, feed_template as ft, outro
 
 VOICE = "ar-SA-HamedNeural"; MUSIC = os.path.join(HERE, "music.mp3")
-MUSIC_VOL = 0.15; ZOOM = 0.12; XF = 0.5
+MUSIC_VOL = 0.15; RATE = "-2%";  # Sprechtempo minimal schneller (vorher -5%, Nutzerwunsch 04.12.2026)
+ZOOM = 0.12; XF = 0.5
 RAW = "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/"
 
 def run(*a):
@@ -76,33 +80,83 @@ def animate(photos, out, D_n, W):
         fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration={XF}:offset={i*seg - i*XF:.3f}[{o}]"); prev = o
     run("ffmpeg","-y",*ins,"-filter_complex",";".join(fc),"-map","[v]","-r","25","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p",out)
     return out
+QUESTION = re.compile(r"[؟?]\s*$")
+def clean_text(e):
+    t = re.sub(r"(?<!\S)#\S+", "", e["caption"]).strip()
+    paras = [p.strip() for p in t.split("\n") if p.strip()]
+    return [p for p in paras if not QUESTION.search(p)]  # Leserfragen ("كيف تتوقعون ...؟") nicht vorlesen
+def text_for(e, level):
+    """Kuerzung je nach Anzahl der Meldungen (Nutzerwunsch 04.12.2026):
+    0 = ganzer Text, 1 = Titel + erster Absatz, 2 = Titel + erster Satz, 3 = nur Titel."""
+    paras = clean_text(e); title = e.get("titel", "").strip()
+    if level == 0: return "\n".join(paras)
+    if level == 1: return "\n".join([title] + paras[:1])
+    if level == 2:
+        first = re.split(r"(?<=[.!])\s+", paras[0])[0] if paras else ""
+        return "\n".join([title, first])
+    return title
+def est(text):  # geschaetzte Sprechdauer in s
+    return len(text) / 13.0 + 0.6 * len(chunks(text))
+OUTRO_TXT = {"fb": "تابعوا صفحتنا، وشاركونا رأيكم في التعليقات", "ig": "تابعوا حسابنا، وشاركونا رأيكم في التعليقات"}
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--id", required=True); ap.add_argument("--tag", required=True)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--id", required=True, action="append", help="Feed-ID, mehrfach moeglich (Reihenfolge = Reihenfolge im Reel)")
+    ap.add_argument("--tag", required=True, action="append", help="Thema je Meldung (ein Wert gilt fuer alle)")
     ap.add_argument("--out", required=True); ap.add_argument("--queue", default="publisher/queue.json")
+    ap.add_argument("--name", default=None, help="Dateiname ohne Endung (Standard: letzte ID)")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True); W = os.path.join(a.out, "work"); os.makedirs(W, exist_ok=True)
     Q = json.load(open(a.queue)) if os.path.exists(a.queue) else json.loads(urllib.request.urlopen(RAW+"publisher/queue.json", timeout=60).read())
-    e = [x for x in Q if x.get("id") == a.id][0]
-    text = re.sub(r"(?<!\S)#\S+", "", e["caption"]).strip(); text = re.sub(r"\n\s*\n+", "\n", text)
-    # Bilder: Feed-Bild bereinigt, weitere Bilder ohne Text
-    feed = download(e["image_url"], os.path.join(W, "feed.jpg"))
-    photos = [clean_feed_photo(feed, os.path.join(W, "photo0.jpg"))]
-    for i, u in enumerate(e.get("image_urls") or [], 1):
-        if u == e["image_url"] or len(photos) >= 5: continue
-        try: photos.append(download(u, os.path.join(W, f"photo{i}.jpg")))
-        except Exception: pass
-    chs = chunks(text)
-    items = [(c, os.path.join(W, f"c{i}.mp3")) for i, c in enumerate(chs, 1)]
-    async def tts():
-        for c, p in items: await edge_tts.Communicate(c, VOICE, rate="-5%").save(p)
-    asyncio.run(tts())
-    files, secs = [], []
+    byid = {x.get("id"): x for x in Q}
+    tags = a.tag if len(a.tag) == len(a.id) else [a.tag[0]] * len(a.id)
+    # Nur Foto-Meldungen (z. B. Video-Vorschauen anderer Routinen ohne image_url werden uebersprungen)
+    skip = [i for i in a.id if not byid[i].get("image_url")]
+    for i in skip: print(f"uebersprungen (kein Bild): {i}", file=sys.stderr)
+    tags = [t for i, t in zip(a.id, tags) if i not in skip]
+    E = [byid[i] for i in a.id if i not in skip]
+    if not E: sys.exit("keine Foto-Meldung")
+    OUT_D = 5.5
+    # Keine Hoechstdauer (Nutzerwunsch 04.12.2026): nur leicht kuerzen, wenn es viele Meldungen sind
+    level = 0 if len(E) <= 3 else 1
+    async def say(items):
+        for c, p in items: await edge_tts.Communicate(c, VOICE, rate=RATE).save(p)
     def sil(sec, name):
         p = os.path.join(W, name); run("ffmpeg","-y","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-t",f"{sec:.3f}",p); return p
-    files.append(sil(0.5, "lead.wav"))
-    for i, (c, p) in enumerate(items, 1):
-        wav = os.path.join(W, f"c{i}.wav"); run("ffmpeg","-y","-i",p,"-ar","44100","-ac","2",wav)
-        files.append(wav); secs.append([c, round(dur(wav) + 0.3, 3)]); files.append(sil(0.3, f"g{i}.wav"))
-    lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in files))
+    if True:
+        news = []
+        for k, e in enumerate(E):
+            chs = chunks(text_for(e, level))
+            items = [(c, os.path.join(W, f"n{k}c{i}.mp3")) for i, c in enumerate(chs, 1)]
+            asyncio.run(say(items))
+            files, secs = [sil(0.5, f"n{k}lead.wav")], []
+            for i, (c, p) in enumerate(items, 1):
+                wav = os.path.join(W, f"n{k}c{i}.wav"); run("ffmpeg","-y","-i",p,"-ar","44100","-ac","2",wav)
+                files.append(wav); secs.append([c, round(dur(wav) + 0.3, 3)]); files.append(sil(0.3, f"n{k}g{i}.wav"))
+            news.append((files, secs))
+    # Abspann-Stimme
+    op = os.path.join(W, "outro.mp3"); asyncio.run(say([(OUTRO_TXT["fb"], op)]))
+    ow = os.path.join(W, "outro_v.wav"); run("ffmpeg","-y","-i",op,"-ar","44100","-ac","2",ow)
+    OUT_D = max(OUT_D, round(dur(ow) + 1.6, 3))
+    outro_voice = os.path.join(W, "outro_voice.wav")
+    run("ffmpeg","-y","-i",ow,"-af",f"adelay=900|900,apad","-t",f"{OUT_D:.3f}","-ar","44100","-ac","2",outro_voice)
+    # Segmente je Meldung
+    segs, all_files, nb = [], [], 0
+    for k, (e, (files, secs)) in enumerate(zip(E, news)):
+        feed = download(e["image_url"], os.path.join(W, f"n{k}feed.jpg"))
+        photos = [clean_feed_photo(feed, os.path.join(W, f"n{k}photo0.jpg"))]
+        maxp = 5 if len(E) == 1 else 2
+        for i, u in enumerate(e.get("image_urls") or [], 1):
+            if u == e["image_url"] or len(photos) >= maxp: continue
+            try: photos.append(download(u, os.path.join(W, f"n{k}photo{i}.jpg")))
+            except Exception: pass
+        nb += len(photos)
+        lst = os.path.join(W, f"n{k}list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in files))
+        voice = os.path.join(W, f"n{k}voice.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",lst,"-ar","44100","-ac","2",voice)
+        D_n = 0.5 + sum(s[1] for s in secs)
+        anim = animate(photos, os.path.join(W, f"n{k}anim.mp4"), D_n, W)
+        segp = os.path.join(W, f"n{k}seg.mp4")
+        mt.video(anim, voice, 0, secs, "fb", mt.today(), segp, tags[k])
+        segs.append(segp); all_files.append(voice)
+    lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in all_files + [outro_voice]))
     voice = os.path.join(W, "voice.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",lst,"-ar","44100","-ac","2",voice)
     total = dur(voice); mix = os.path.join(W, "mix.wav")
     run("ffmpeg","-y","-stream_loop","-1","-i",MUSIC,"-i",voice,"-filter_complex",
@@ -110,11 +164,30 @@ def main():
         f"[1:a]asplit=2[v1][v2];[m0][v1]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=350[m];"
         f"[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]",
         "-map","[a]","-ar","44100","-ac","2",mix)
-    D_n = 0.5 + sum(s[1] for s in secs)
-    anim = animate(photos, os.path.join(W, "anim.mp4"), D_n, W)
-    segp = os.path.join(W, "seg.mp4")
-    mt.video(anim, voice, 0, secs, "fb", mt.today(), segp, a.tag)
-    name = f"{a.id}-reel.mp4"; final = os.path.join(a.out, name)
-    run("ffmpeg","-y","-i",segp,"-i",mix,"-map","0:v","-map","1:a","-shortest","-c:v","copy","-c:a","aac","-b:a","192k","-movflags","+faststart",final)
-    print(json.dumps({"id": a.id, "out": final, "dauer": round(dur(final),2), "abschnitte": len(secs), "bilder": len(photos), "titel": e.get("titel","")}, ensure_ascii=False))
+    base = a.name or a.id[-1]; res = {}
+    # Zwei Fassungen: Facebook-Abspann (<name>-reel.mp4) und Instagram-Abspann (<name>-reel-ig.mp4)
+    for page, fname in (("fb", f"{base}-reel.mp4"), ("ig", f"{base}-reel-ig.mp4")):
+        ov = outro.render(page, OUT_D, os.path.join(W, f"outro-{page}.mp4"))
+        if page == "ig":  # Instagram-Abspann mit eigener Ansage
+            p2 = os.path.join(W, "outro_ig.mp3"); asyncio.run(say([(OUTRO_TXT["ig"], p2)]))
+            w2 = os.path.join(W, "outro_ig.wav"); run("ffmpeg","-y","-i",p2,"-af","adelay=900|900,apad","-t",f"{OUT_D:.3f}","-ar","44100","-ac","2",w2)
+            l2 = os.path.join(W, "list_ig.txt"); open(l2,"w").write("".join(f"file '{f}'\n" for f in all_files + [w2]))
+            v2 = os.path.join(W, "voice_ig.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",l2,"-ar","44100","-ac","2",v2)
+            mix_p = os.path.join(W, "mix_ig.wav")
+            run("ffmpeg","-y","-stream_loop","-1","-i",MUSIC,"-i",v2,"-filter_complex",
+                f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=1,volume={MUSIC_VOL},afade=t=out:st={total-2:.3f}:d=2[m0];"
+                f"[1:a]asplit=2[v1][v2];[m0][v1]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=350[m];"
+                f"[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]",
+                "-map","[a]","-ar","44100","-ac","2",mix_p)
+        else: mix_p = mix
+        ins = []
+        for f in segs + [ov]: ins += ["-i", f]
+        n = len(segs) + 1
+        fc = "".join(f"[{i}:v]fps=25,format=yuv420p,setsar=1[v{i}];" for i in range(n)) + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
+        final = os.path.join(a.out, fname)
+        run("ffmpeg","-y",*ins,"-i",mix_p,"-filter_complex",fc,"-map","[v]","-map",f"{n}:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","22",
+            "-c:a","aac","-b:a","192k","-movflags","+faststart",final)
+        res[page] = final
+    print(json.dumps({"ids": [e["id"] for e in E], "uebersprungen": skip, "out": res["fb"], "out_ig": res["ig"], "dauer": round(dur(res["fb"]),2), "meldungen": len(E),
+                      "kuerzung": level, "bilder": nb, "titel": [e.get("titel","") for e in E]}, ensure_ascii=False))
 main()
