@@ -22998,9 +22998,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261204-1745-1-fb.jpg",
     "caption": "أنهى المغرب الفاسي استعداداته بمدينة فاس لمواجهة الهلال السوداني ضمن الجولة الثانية من دور المجموعات في دوري أبطال إفريقيا.\n\nينتقل الفريق إلى مكناس لإجراء الحصة التدريبية الأخيرة يوم الجمعة على أرضية الملعب الشرفي.\n\nيدخل الماص اللقاء بحثا عن تدارك خسارته أمام بيراميدز بهدفين دون رد في الجولة الأولى، بينما تعادل الهلال السوداني سلبا مع حوريا كوناكري.\n\nتنطلق المباراة مساء السبت على الساعة السابعة بالملعب الشرفي بمكناس.\n\nهل يحقق المغرب الفاسي أول فوز له في المجموعة؟\n\n#المغرب_الفاسي #دوري_أبطال_إفريقيا #الماص",
-    "status": "now",
+    "status": "published",
     "titel": "الماص يختتم استعداداته لمواجهة الهلال السوداني",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html",
+    "meta_id": "122227251296577271",
+    "published_at": "2026-12-04T16:52:53.195938+00:00"
   },
   {
     "id": "20261204-1745-1-ig-feed",
@@ -23008,9 +23010,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261204-1745-1-ig.jpg",
     "caption": "⚽ الماص يطوي آخر حصة بفاس ويتجه إلى مكناس\n\nبعد خسارة الجولة الأولى أمام بيراميدز (0-2)، يريد المغرب الفاسي ردا قويا أمام الهلال السوداني الذي خرج بتعادل سلبي من مواجهة حوريا كوناكري 🔥\n\nآخر حصة تدريبية يوم الجمعة بالملعب الشرفي، والصافرة مساء السبت على الساعة السابعة 🏟️\n\n#المغرب_الفاسي #الماص #دوري_أبطال_إفريقيا #الكرة_المغربية #مكناس",
-    "status": "now",
+    "status": "published",
     "titel": "الماص يختتم استعداداته لمواجهة الهلال السوداني",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html",
+    "meta_id": "18180126313452951",
+    "published_at": "2026-12-04T16:52:53.195938+00:00"
   },
   {
     "id": "20261204-1745-1-fb-reel",
@@ -23042,8 +23046,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1745-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الماص يختتم استعداداته لمواجهة الهلال السوداني",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html",
+    "meta_id": "18104041013544858",
+    "published_at": "2026-12-04T16:52:53.195938+00:00"
   }
 ]
