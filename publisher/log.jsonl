@@ -4286,3 +4286,10 @@
 {"zeit": "04.12.2026 23:09:18", "aktion": "übersprungen", "beitrag": "20261204-1405-2-fb-feed-fb-reel", "plattform": "facebook", "ergebnis": "fehler", "details": "Quelle bereits am 2026-12-04T16:11:12.070934+00:00 veröffentlicht"}
 {"zeit": "04.12.2026 23:09:18", "aktion": "übersprungen", "beitrag": "20261204-1405-2-fb-feed-ig-reel", "plattform": "instagram", "ergebnis": "fehler", "details": "Quelle bereits am 2026-12-04T16:11:12.070934+00:00 veröffentlicht"}
 {"zeit": "04.12.2026 23:09:18", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1820 Einträge geprüft"}
+{"zeit": "04.12.2026 23:52:00", "aktion": "veröffentlicht", "beitrag": "20261204-2347-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122227279832577271"}
+{"zeit": "04.12.2026 23:52:09", "aktion": "veröffentlicht", "beitrag": "20261204-2347-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18155021845545783"}
+{"zeit": "04.12.2026 23:52:45", "aktion": "veröffentlicht", "beitrag": "20261204-2347-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18130316707898717"}
+{"zeit": "04.12.2026 23:52:50", "aktion": "veröffentlicht", "beitrag": "20261204-2347-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122227280078577271"}
+{"zeit": "04.12.2026 23:52:57", "aktion": "veröffentlicht", "beitrag": "20261204-2347-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18166006129509856"}
+{"zeit": "04.12.2026 23:53:33", "aktion": "veröffentlicht", "beitrag": "20261204-2347-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17999125596100618"}
+{"zeit": "04.12.2026 23:53:33", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "1826 Einträge geprüft"}
