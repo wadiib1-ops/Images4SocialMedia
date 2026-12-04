@@ -3,8 +3,8 @@
 Aufruf: python3 reelkit/make_reel.py --id <FEED-ID> [--id <FEED-ID> ...] --tag "<Thema>" [--tag ...] --out <Ordner> [--name <Name>]
 Mehrere Meldungen: nacheinander in einem Reel; bei vielen Meldungen wird der Text automatisch gekuerzt
 (bis 3 Meldungen ganzer Text, ab 4 Meldungen Titel + 1. Absatz); keine Hoechstdauer.
-Am Ende ein Abspann (reelkit/outro.py) mit Seitenlogo, Facebook- bzw. Instagram-Abzeichen, Aufruf zum Folgen und Kommentieren.
-Ausgabe: <Ordner>/<Name>-reel.mp4 (Facebook-Abspann), <Ordner>/<Name>-reel-ig.mp4 (Instagram-Abspann) und eine JSON-Zeile auf stdout.
+Am Ende ein Abspann (reelkit/outro.py) mit Seitenlogo, Facebook- und Instagram-Logo gleichzeitig, Aufruf zum Folgen und Kommentieren.
+Ausgabe: <Ordner>/<Name>-reel.mp4 (ein Video fuer Facebook und Instagram) und eine JSON-Zeile auf stdout.
 Stimme: ar-SA-HamedNeural ohne Vokalzeichen. Musik leise, unter der Stimme abgesenkt. Bilder mit Zoom rein/raus.
 """
 import sys, os, re, json, asyncio, subprocess, argparse, urllib.request
@@ -15,7 +15,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 # Umgebung unter /tmp/venv und startet sich darin neu. So genügt "python3 -I reelkit/make_reel.py ...".
 VENV = "/tmp/venv"; PKGS = ["edge-tts", "opencv-python-headless", "numpy", "pillow", "certifi", "arabic-reshaper", "python-bidi"]
 try:
-    import certifi, edge_tts, cv2, numpy, PIL
+    import certifi; certifi.where = lambda: "/root/.ccr/ca-bundle.crt"  # vor edge_tts setzen (liest das Zertifikat beim Import)
+    import edge_tts, cv2, numpy, PIL
 except ImportError:
     vpy = os.path.join(VENV, "bin", "python")
     if sys.prefix != sys.base_prefix or os.environ.get("REELKIT_VENV"):
@@ -112,7 +113,7 @@ def text_for(e, level):
     return title
 def est(text):  # geschaetzte Sprechdauer in s
     return len(text) / 13.0 + 0.6 * len(chunks(text))
-OUTRO_TXT = {"fb": "تابعوا صفحتنا، وشاركونا رأيكم في التعليقات", "ig": "تابعوا حسابنا، وشاركونا رأيكم في التعليقات"}
+OUTRO_TXT = "تابعونا على فيسبوك وإنستغرام، وشاركونا رأيكم في التعليقات"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--id", required=True, action="append", help="Feed-ID, mehrfach moeglich (Reihenfolge = Reihenfolge im Reel)")
@@ -148,7 +149,7 @@ def main():
                 files.append(wav); secs.append([c, round(dur(wav) + 0.3, 3)]); files.append(sil(0.3, f"n{k}g{i}.wav"))
             news.append((files, secs))
     # Abspann-Stimme
-    op = os.path.join(W, "outro.mp3"); asyncio.run(say([(OUTRO_TXT["fb"], op)]))
+    op = os.path.join(W, "outro.mp3"); asyncio.run(say([(OUTRO_TXT, op)]))
     ow = os.path.join(W, "outro_v.wav"); run("ffmpeg","-y","-i",op,"-ar","44100","-ac","2",ow)
     OUT_D = max(OUT_D, round(dur(ow) + 1.6, 3))
     outro_voice = os.path.join(W, "outro_voice.wav")
@@ -179,30 +180,16 @@ def main():
         f"[1:a]asplit=2[v1][v2];[m0][v1]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=350[m];"
         f"[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]",
         "-map","[a]","-ar","44100","-ac","2",mix)
-    base = a.name or a.id[-1]; res = {}
-    # Zwei Fassungen: Facebook-Abspann (<name>-reel.mp4) und Instagram-Abspann (<name>-reel-ig.mp4)
-    for page, fname in (("fb", f"{base}-reel.mp4"), ("ig", f"{base}-reel-ig.mp4")):
-        ov = outro.render(page, OUT_D, os.path.join(W, f"outro-{page}.mp4"))
-        if page == "ig":  # Instagram-Abspann mit eigener Ansage
-            p2 = os.path.join(W, "outro_ig.mp3"); asyncio.run(say([(OUTRO_TXT["ig"], p2)]))
-            w2 = os.path.join(W, "outro_ig.wav"); run("ffmpeg","-y","-i",p2,"-af","adelay=900|900,apad","-t",f"{OUT_D:.3f}","-ar","44100","-ac","2",w2)
-            l2 = os.path.join(W, "list_ig.txt"); open(l2,"w").write("".join(f"file '{f}'\n" for f in all_files + [w2]))
-            v2 = os.path.join(W, "voice_ig.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",l2,"-ar","44100","-ac","2",v2)
-            mix_p = os.path.join(W, "mix_ig.wav")
-            run("ffmpeg","-y","-stream_loop","-1","-i",MUSIC,"-i",v2,"-filter_complex",
-                f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=1,volume={MUSIC_VOL},afade=t=out:st={total-2:.3f}:d=2[m0];"
-                f"[1:a]asplit=2[v1][v2];[m0][v1]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=350[m];"
-                f"[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]",
-                "-map","[a]","-ar","44100","-ac","2",mix_p)
-        else: mix_p = mix
-        ins = []
-        for f in segs + [ov]: ins += ["-i", f]
-        n = len(segs) + 1
-        fc = "".join(f"[{i}:v]fps=25,format=yuv420p,setsar=1[v{i}];" for i in range(n)) + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
-        final = os.path.join(a.out, fname)
-        run("ffmpeg","-y",*ins,"-i",mix_p,"-filter_complex",fc,"-map","[v]","-map",f"{n}:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","22",
-            "-c:a","aac","-b:a","192k","-movflags","+faststart",final)
-        res[page] = final
-    print(json.dumps({"ids": [e["id"] for e in E], "uebersprungen": skip, "out": res["fb"], "out_ig": res["ig"], "dauer": round(dur(res["fb"]),2), "meldungen": len(E),
+    base = a.name or a.id[-1]
+    # Eine Fassung fuer Facebook und Instagram (Nutzerwunsch 04.12.2026): Abspann mit beiden Logos gleichzeitig
+    ov = outro.render("both", OUT_D, os.path.join(W, "outro-both.mp4"))
+    ins = []
+    for f in segs + [ov]: ins += ["-i", f]
+    n = len(segs) + 1
+    fc = "".join(f"[{i}:v]fps=25,format=yuv420p,setsar=1[v{i}];" for i in range(n)) + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
+    final = os.path.join(a.out, f"{base}-reel.mp4")
+    run("ffmpeg","-y",*ins,"-i",mix,"-filter_complex",fc,"-map","[v]","-map",f"{n}:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","22",
+        "-c:a","aac","-b:a","192k","-movflags","+faststart",final)
+    print(json.dumps({"ids": [e["id"] for e in E], "uebersprungen": skip, "out": final, "dauer": round(dur(final),2), "meldungen": len(E),
                       "kuerzung": level, "bilder": nb, "titel": [e.get("titel","") for e in E]}, ensure_ascii=False))
 main()

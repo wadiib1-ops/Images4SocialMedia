@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Abspann fuer Reels (Nutzerwunsch 04.12.2026): Seitenlogo mit Facebook- bzw. Instagram-Abzeichen,
+"""Abspann fuer Reels (Nutzerwunsch 04.12.2026): Seitenlogo mit Facebook- bzw. Instagram-Abzeichen
+(page "both": beide Logos gleichzeitig, ein Video fuer Facebook und Instagram),
 Einladung zum Folgen und zum Kommentieren. 1080x1920, 25 fps, sanfte Animation (Einblenden, Pop-in, Glanz).
-Aufruf (Test): python3 reelkit/outro.py --page fb|ig --dur 5 --out outro.mp4
+Aufruf (Test): python3 reelkit/outro.py --page both|fb|ig --dur 5 --out outro.mp4
 """
 import os, sys, math, argparse, subprocess
 sys.dont_write_bytecode = True
@@ -13,9 +14,9 @@ W, H, FPS = 1080, 1920, 25
 LOGO = os.path.join(os.path.dirname(HERE), "images", "logo-neu.png")
 LATIN = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 GREEN = (11, 61, 46); DEEP = (5, 30, 23); CREAM = (244, 237, 225); GOLD = (214, 178, 94); RED = (193, 39, 45)
-PAGE = {"fb": "كرة القدم المغربية", "ig": "@moroccanfootballandfutsal"}
-FOLLOW = {"fb": "تابعوا صفحتنا على فيسبوك", "ig": "تابعوا حسابنا على إنستغرام"}
-BTN = {"fb": "متابعة الصفحة", "ig": "متابعة الحساب"}
+PAGE = {"fb": "كرة القدم المغربية", "ig": "@moroccanfootballandfutsal", "both": "كرة القدم المغربية"}
+FOLLOW = {"fb": "تابعوا صفحتنا على فيسبوك", "ig": "تابعوا حسابنا على إنستغرام", "both": "تابعونا على فيسبوك وإنستغرام"}
+BTN = {"fb": "متابعة الصفحة", "ig": "متابعة الحساب", "both": "متابعة"}
 COMMENT = "شاركونا رأيكم في التعليقات"
 CX = 502  # Mitte des Inhalts: rechts bleibt Platz fuer die Like-/Kommentar-Buttons der App (x > 932)
 
@@ -105,11 +106,18 @@ def render(page, dur, out):
     rd.ellipse((4, 4, 555, 555), outline=GOLD + (255,), width=7)
     glow = Image.new("RGBA", (700, 700), (0, 0, 0, 0)); ImageDraw.Draw(glow).ellipse((90, 90, 610, 610), fill=(255, 255, 255, 70))
     glow = glow.filter(ImageFilter.GaussianBlur(45))
-    badge = (fb_icon if page == "fb" else ig_icon)(124)
+    # Abzeichen: "both" = Facebook links unten, Instagram rechts unten am Logo, gleichzeitig sichtbar
+    badges = [(fb_icon(124), -210), (ig_icon(124), 210)] if page == "both" else [((fb_icon if page == "fb" else ig_icon)(124), 210)]
     bring = Image.new("RGBA", (148, 148), (0, 0, 0, 0)); ImageDraw.Draw(bring).ellipse((0, 0, 147, 147), fill=DEEP + (255,))
     f_big = ImageFont.truetype(ft.FONT, 66); f_mid = ImageFont.truetype(ft.FONT, 44); f_btn = ImageFont.truetype(ft.FONT, 46)
-    t_follow = text_layer(FOLLOW[page], f_big, CREAM)
-    t_page = text_layer(PAGE[page], f_mid if page == "fb" else ImageFont.truetype(LATIN, 40), GOLD, rtl=page == "fb")
+    fs = 66
+    while True:  # Zeile passt in die Breite links der App-Buttons
+        t_follow = text_layer(FOLLOW[page], ImageFont.truetype(ft.FONT, fs), CREAM)
+        if t_follow.width <= 860 or fs <= 44: break
+        fs -= 2
+    t_page = text_layer(PAGE[page], f_mid if page != "ig" else ImageFont.truetype(LATIN, 40), GOLD, rtl=page != "ig")
+    t_handle = text_layer(PAGE["ig"], ImageFont.truetype(LATIN, 34), CREAM, rtl=False) if page == "both" else None
+    dy = 50 if t_handle else 0  # Platz fuer die zweite Namenszeile (Instagram-Konto)
     # Button "متابعة" mit Plus-Zeichen
     bt = text_layer(BTN[page], f_btn, (255, 255, 255))
     bw, bh = bt.width + 150, 108
@@ -139,12 +147,14 @@ def render(page, dur, out):
         if t > 0.7: put(fr, ring, CX, LY, max(0, 0.55 * (1 - pt / 1.2)), 1 + 0.25 * ease_out(pt / 1.2))
         put(fr, logo, CX, LY, ease_out(t / 0.4), s)
         bs = ease_back((t - 0.55) / 0.45)
-        put(fr, bring, CX + 210, LY + 210, 1 if bs > 0 else 0, bs); put(fr, badge, CX + 210, LY + 210, 1 if bs > 0 else 0, bs)
+        for badge, bx in badges:
+            put(fr, bring, CX + bx, LY + 210, 1 if bs > 0 else 0, bs); put(fr, badge, CX + bx, LY + 210, 1 if bs > 0 else 0, bs)
         a1 = ease_out((t - 0.8) / 0.5); put(fr, t_follow, CX, 1075 + 30 * (1 - a1), a1)
         a2 = ease_out((t - 1.0) / 0.5); put(fr, t_page, CX, 1158 + 24 * (1 - a2), a2)
-        a3 = ease_out((t - 1.1) / 0.6); put(fr, line, CX, 1220, a3, max(0.01, a3))
-        a4 = ease_back((t - 1.35) / 0.5); put(fr, btn, CX, 1330, 1 if a4 > 0 else 0, a4 * (1 + 0.03 * math.sin(max(0, t - 2) * 5)))
-        a5 = ease_out((t - 1.8) / 0.5); put(fr, com, CX, 1475 + 26 * (1 - a5), a5)
+        if t_handle: a2b = ease_out((t - 1.05) / 0.5); put(fr, t_handle, CX, 1212 + 24 * (1 - a2b), a2b)
+        a3 = ease_out((t - 1.1) / 0.6); put(fr, line, CX, 1220 + dy, a3, max(0.01, a3))
+        a4 = ease_back((t - 1.35) / 0.5); put(fr, btn, CX, 1330 + dy, 1 if a4 > 0 else 0, a4 * (1 + 0.03 * math.sin(max(0, t - 2) * 5)))
+        a5 = ease_out((t - 1.8) / 0.5); put(fr, com, CX, 1475 + dy + 26 * (1 - a5), a5)
         if t > dur - 0.4:  # sanftes Abblenden zum Schluss
             fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (t - (dur - 0.4)) / 0.4 * 0.6))))
         p.stdin.write(fr.tobytes())
@@ -154,6 +164,6 @@ def render(page, dur, out):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("--page", choices=["fb", "ig"], required=True)
+    ap = argparse.ArgumentParser(); ap.add_argument("--page", choices=["both", "fb", "ig"], required=True)
     ap.add_argument("--dur", type=float, default=5); ap.add_argument("--out", required=True)
     a = ap.parse_args(); render(a.page, a.dur, a.out)
