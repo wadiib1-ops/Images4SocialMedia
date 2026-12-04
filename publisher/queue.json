@@ -23026,11 +23026,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1745-1-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T20:52:14+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1745-1-fb.jpg",
     "titel": "الماص يختتم استعداداته لمواجهة الهلال السوداني",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html",
+    "meta_id": "1469705954592851",
+    "published_at": "2026-12-04T20:11:39.035882+00:00"
   },
   {
     "id": "20261204-1745-1-ig-reel",
@@ -23038,11 +23040,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1745-1-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T20:52:14+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1745-1.jpg",
     "titel": "الماص يختتم استعداداته لمواجهة الهلال السوداني",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-03-20-07-673.html",
+    "meta_id": "18032783852872992",
+    "published_at": "2026-12-04T20:11:39.035882+00:00"
   },
   {
     "id": "20261204-1745-1-ig-story",
