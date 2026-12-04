@@ -23090,11 +23090,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1945-1-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T22:51:57+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1945-1-fb.jpg",
     "titel": "ثنائية النصيري تقود الاتحاد لتفادي الهزيمة أمام الخليج (2-2) في الدوري السعودي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-20-681.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-20-681.html",
+    "meta_id": "1488511566748366",
+    "published_at": "2026-12-04T22:06:10.775300+00:00"
   },
   {
     "id": "20261204-1945-1-ig-reel",
@@ -23102,11 +23104,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1945-1-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T22:51:57+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1945-1.jpg",
     "titel": "ثنائية النصيري تقود الاتحاد لتفادي الهزيمة أمام الخليج (2-2) في الدوري السعودي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-20-681.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-20-681.html",
+    "meta_id": "17897325999617996",
+    "published_at": "2026-12-04T22:06:10.775300+00:00"
   },
   {
     "id": "20261204-1945-1-ig-story",
@@ -23150,11 +23154,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1945-2-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T22:51:57+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1945-2-fb.jpg",
     "titel": "بوعدي يفوز بجائزة أفضل لاعب في مانشستر سيتي خلال شهر نونبر",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-56-968.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-56-968.html",
+    "meta_id": "1131690346366931",
+    "published_at": "2026-12-04T22:06:10.775300+00:00"
   },
   {
     "id": "20261204-1945-2-ig-reel",
@@ -23162,11 +23168,13 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-1945-2-reel-text.mp4",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T22:51:57+01:00",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-1945-2.jpg",
     "titel": "بوعدي يفوز بجائزة أفضل لاعب في مانشستر سيتي خلال شهر نونبر",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-56-968.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-15-56-968.html",
+    "meta_id": "18174106768462944",
+    "published_at": "2026-12-04T22:06:10.775300+00:00"
   },
   {
     "id": "20261204-1945-2-ig-story",
@@ -23258,10 +23266,11 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-1405-2-fb-feed-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-04T22:05:51+00:00",
     "titel": "نهضة بركان يحل ضيفاً على أورلاندو بيراتس في دوري الأبطال",
-    "quelle_url": "https://www.hesport.com/دوري-الأبطال-نهضة-بركان-لتأكيد-انطلاق-462777.html"
+    "quelle_url": "https://www.hesport.com/دوري-الأبطال-نهضة-بركان-لتأكيد-انطلاق-462777.html",
+    "error": "Quelle bereits am 2026-12-04T16:11:12.070934+00:00 veröffentlicht"
   },
   {
     "id": "20261204-1405-2-fb-feed-ig-reel",
@@ -23269,9 +23278,10 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-1405-2-fb-feed-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-04T22:05:51+00:00",
     "titel": "نهضة بركان يحل ضيفاً على أورلاندو بيراتس في دوري الأبطال",
-    "quelle_url": "https://www.hesport.com/دوري-الأبطال-نهضة-بركان-لتأكيد-انطلاق-462777.html"
+    "quelle_url": "https://www.hesport.com/دوري-الأبطال-نهضة-بركان-لتأكيد-انطلاق-462777.html",
+    "error": "Quelle bereits am 2026-12-04T16:11:12.070934+00:00 veröffentlicht"
   }
 ]
