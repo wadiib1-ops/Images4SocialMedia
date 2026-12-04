@@ -22403,10 +22403,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0747-1-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0747-1-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T10:56:23+01:00",
     "titel": "لبؤات الأطلس تبحثن عن رد الاعتبار أمام فرنسا",
-    "quelle_url": "https://www.almountakhab.com/node/16233646"
+    "quelle_url": "https://www.almountakhab.com/node/16233646",
+    "meta_id": "1716960173280032",
+    "published_at": "2026-12-04T10:11:06.699455+00:00"
   },
   {
     "id": "20261204-0747-1-ig-reel",
@@ -22415,10 +22417,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0747-1-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0747-1.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T10:56:23+01:00",
     "titel": "لبؤات الأطلس تبحثن عن رد الاعتبار أمام فرنسا",
-    "quelle_url": "https://www.almountakhab.com/node/16233646"
+    "quelle_url": "https://www.almountakhab.com/node/16233646",
+    "meta_id": "18234758926333456",
+    "published_at": "2026-12-04T10:11:06.699455+00:00"
   },
   {
     "id": "20261204-0747-1-ig-story",
@@ -22463,10 +22467,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0747-2-fbstory-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0747-2-fb.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T10:56:23+01:00",
     "titel": "أوعيسى يعود إلى تداريب آيندهوفن",
-    "quelle_url": "https://www.almountakhab.com/node/16233652"
+    "quelle_url": "https://www.almountakhab.com/node/16233652",
+    "meta_id": "1804801657484767",
+    "published_at": "2026-12-04T10:11:06.699455+00:00"
   },
   {
     "id": "20261204-0747-2-ig-reel",
@@ -22475,10 +22481,12 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261204-0747-2-reel-text.mp4",
     "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261204-0747-2.jpg",
     "caption": "",
-    "status": "scheduled",
+    "status": "published",
     "publish_at": "2026-12-04T10:56:23+01:00",
     "titel": "أوعيسى يعود إلى تداريب آيندهوفن",
-    "quelle_url": "https://www.almountakhab.com/node/16233652"
+    "quelle_url": "https://www.almountakhab.com/node/16233652",
+    "meta_id": "18122046754797991",
+    "published_at": "2026-12-04T10:11:06.699455+00:00"
   },
   {
     "id": "20261204-0747-2-ig-story",
