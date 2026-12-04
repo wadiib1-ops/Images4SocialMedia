@@ -23362,10 +23362,11 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-1550-1-fb-feed-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-04T23:05:18+00:00",
     "titel": "الفيفا تشيد بجاهزية المدن المغربية الست لمونديال 2030",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-11-50-408.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-11-50-408.html",
+    "error": "Quelle bereits am 2026-12-04T18:11:22.216923+00:00 veröffentlicht"
   },
   {
     "id": "20261204-1550-1-fb-feed-ig-reel",
@@ -23373,9 +23374,10 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261204-1550-1-fb-feed-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-04T23:05:18+00:00",
     "titel": "الفيفا تشيد بجاهزية المدن المغربية الست لمونديال 2030",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-11-50-408.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-11-50-408.html",
+    "error": "Quelle bereits am 2026-12-04T18:11:22.216923+00:00 veröffentlicht"
   }
 ]
