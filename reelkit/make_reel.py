@@ -5,7 +5,7 @@ Mehrere Meldungen: nacheinander in einem Reel; bei vielen Meldungen wird der Tex
 (bis 3 Meldungen ganzer Text, ab 4 Meldungen Titel + 1. Absatz); keine Hoechstdauer.
 Am Ende ein Abspann (reelkit/outro.py) mit Seitenlogo, Facebook- und Instagram-Logo gleichzeitig, Aufruf zum Folgen und Kommentieren.
 Ausgabe: <Ordner>/<Name>-reel.mp4 (ein Video fuer Facebook und Instagram) und eine JSON-Zeile auf stdout.
-Stimme: ar-SA-HamedNeural ohne Vokalzeichen. Musik leise, unter der Stimme abgesenkt. Bilder mit Zoom rein/raus.
+Stimme: ar-MA-JamalNeural, Sprechtext mit Vokalzeichen (--speech), im Bild ohne. Musik leise, unter der Stimme abgesenkt. Bilder mit Zoom rein/raus.
 """
 import sys, os, re, json, asyncio, subprocess, argparse, urllib.request
 sys.dont_write_bytecode = True
@@ -32,7 +32,8 @@ import edge_tts, cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 import mkn_template as mt, feed_template as ft, outro
 
-VOICE = "ar-SA-HamedNeural"; MUSIC = os.path.join(HERE, "music.mp3")
+VOICE = "ar-MA-JamalNeural"  # marokkanisch (Nutzerwunsch 04.12.2026, vorher ar-SA-HamedNeural)
+VOICE_OLD = "ar-SA-HamedNeural"; MUSIC = os.path.join(HERE, "music.mp3")
 MUSIC_VOL = 0.15; RATE = "-2%";  # Sprechtempo minimal schneller (vorher -5%, Nutzerwunsch 04.12.2026)
 ZOOM = 0.12; XF = 0.5
 RAW = "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/"
@@ -41,11 +42,39 @@ def run(*a):
     subprocess.run(list(a), check=True, capture_output=True)
 def dur(p):
     return float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",p],capture_output=True,text=True).stdout.strip())
+# Sprechtext (Nutzerwunsch 04.12.2026): Die Stimme bekommt einen eigenen Text mit Vokalzeichen,
+# im Bild erscheint derselbe Text ohne Vokalzeichen. {Anzeige|Aussprache} zeigt links und spricht rechts,
+# z. B. {2030|أَلْفَيْنِ وَثَلَاثِين}.
+HARAKAT = re.compile(r"[\u064B-\u0652\u0670\u0640]")
+MARK = re.compile(r"\{([^{}|]*)\|([^{}]*)\}")
+NBSP = "\u2060"  # Platzhalter fuer Leerzeichen innerhalb von {...|...}, damit Abschnitte dort nicht trennen
+def protect(t): return MARK.sub(lambda m: "{" + m.group(1).replace(" ", NBSP) + "|" + m.group(2).replace(" ", NBSP) + "}", t)
+def shown(t): return HARAKAT.sub("", MARK.sub(lambda m: m.group(1), t)).replace(NBSP, " ")
+# Facebook und Instagram immer englisch aussprechen (Nutzerwunsch 04.12.2026): diese Woerter spricht eine
+# englische Stimme, der Rest bleibt bei der marokkanischen Stimme; die Teile werden aneinandergehaengt.
+H_ = "[\u064B-\u0652]*"
+EN_WORDS = [
+    (re.compile(rf"ف{H_}ا?{H_}ي{H_}س{H_}\s?ب{H_}و{H_}ك{H_}|\bfacebook\b", re.I), "Facebook"),
+    (re.compile(rf"[اإ]{H_}ن{H_}س{H_}ت{H_}ا?{H_}[غجق]{H_}ر{H_}ا{H_}م{H_}|\binstagram\b", re.I), "Instagram"),
+]
+VOICE_EN = "en-US-AndrewNeural"
+def spoken(t):
+    return MARK.sub(lambda m: m.group(2), t).replace(NBSP, " ")
+def split_lang(t):
+    """[(text, "ar"|"en"), ...] - Facebook/Instagram als eigene englische Teile."""
+    marks = sorted((m.start(), m.end(), w) for rx, w in EN_WORDS for m in rx.finditer(t))
+    out, pos = [], 0
+    for a, b, w in marks:
+        if a < pos: continue
+        if t[pos:a].strip(): out.append((t[pos:a], "ar"))
+        out.append((w, "en")); pos = b
+    if t[pos:].strip(): out.append((t[pos:], "ar"))
+    return out
 def fits(text):
     d = ImageDraw.Draw(Image.new("RGB", (10, 10))); f = ImageFont.truetype(ft.FONT, mt.SECF)
-    return len(ft.wrap(d, text, f, mt.RX - 72)) <= 5
+    return len(ft.wrap(d, shown(text), f, mt.RX - 72)) <= 5
 def chunks(text):
-    out = []
+    text = protect(text); out = []
     for para in [p.strip() for p in text.split("\n") if p.strip()]:
         cur = ""
         for s in [x.strip() for x in re.split(r"(?<=[.!؟?])\s+", para) if x.strip()]:
@@ -113,14 +142,18 @@ def text_for(e, level):
     return title
 def est(text):  # geschaetzte Sprechdauer in s
     return len(text) / 13.0 + 0.6 * len(chunks(text))
-OUTRO_TXT = "تابعونا على فيسبوك وإنستغرام، وشاركونا رأيكم في التعليقات"
+OUTRO_TXT = "تَابِعُونَا عَلَى فِيسْبُوك وَإِنْسِتَغْرَام، وَشَارِكُونَا رَأْيَكُمْ فِي التَّعْلِيقَات"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--id", required=True, action="append", help="Feed-ID, mehrfach moeglich (Reihenfolge = Reihenfolge im Reel)")
     ap.add_argument("--tag", required=True, action="append", help="Thema je Meldung (ein Wert gilt fuer alle)")
     ap.add_argument("--out", required=True); ap.add_argument("--queue", default="publisher/queue.json")
     ap.add_argument("--name", default=None, help="Dateiname ohne Endung (Standard: letzte ID)")
+    ap.add_argument("--speech", default=None, help="JSON {Feed-ID: Sprechtext mit Vokalzeichen} (Standard: <out>/sprechtext.json, falls vorhanden)")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True); W = os.path.join(a.out, "work"); os.makedirs(W, exist_ok=True)
+    sp = a.speech or os.path.join(a.out, "sprechtext.json")
+    SPEECH = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+    if a.speech and not SPEECH: sys.exit(f"Sprechtext leer: {sp}")
     Q = json.load(open(a.queue)) if os.path.exists(a.queue) else json.loads(urllib.request.urlopen(RAW+"publisher/queue.json", timeout=60).read())
     byid = {x.get("id"): x for x in Q}
     tags = a.tag if len(a.tag) == len(a.id) else [a.tag[0]] * len(a.id)
@@ -134,19 +167,36 @@ def main():
     # Keine Hoechstdauer (Nutzerwunsch 04.12.2026): nur leicht kuerzen, wenn es viele Meldungen sind
     level = 0 if len(E) <= 3 else 1
     async def say(items):
-        for c, p in items: await edge_tts.Communicate(c, VOICE, rate=RATE).save(p)
+        for c, p in items:
+            parts = split_lang(spoken(c))
+            if len(parts) == 1 and parts[0][1] == "ar":
+                await edge_tts.Communicate(parts[0][0], VOICE, rate=RATE).save(p); continue
+            wavs = []
+            for j, (txt, lang) in enumerate(parts):
+                mp = f"{p}.{j}.mp3"; wv = f"{p}.{j}.wav"
+                await edge_tts.Communicate(txt, VOICE if lang == "ar" else VOICE_EN, rate=RATE).save(mp)
+                # Stille am Anfang und Ende abschneiden, damit die Teile fliessend aneinanderschliessen
+                trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+                run("ffmpeg","-y","-i",mp,"-af",trim,"-ar","24000","-ac","1",wv); wavs.append(wv)
+            gap = os.path.join(os.path.dirname(p), "gap80.wav")
+            if not os.path.exists(gap): run("ffmpeg","-y","-f","lavfi","-i","anullsrc=r=24000:cl=mono","-t","0.08",gap)
+            seq = [x for w in wavs for x in (w, gap)][:-1]
+            ins = [y for w in seq for y in ("-i", w)]
+            run("ffmpeg","-y",*ins,"-filter_complex","".join(f"[{i}:a]" for i in range(len(seq))) + f"concat=n={len(seq)}:v=0:a=1[a]","-map","[a]","-c:a","libmp3lame","-b:a","96k",p)
     def sil(sec, name):
         p = os.path.join(W, name); run("ffmpeg","-y","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-t",f"{sec:.3f}",p); return p
     if True:
         news = []
         for k, e in enumerate(E):
-            chs = chunks(text_for(e, level))
+            txt = SPEECH.get(e["id"])
+            if not txt: print(f"kein Sprechtext mit Vokalzeichen fuer {e['id']}, lese Originaltext", file=sys.stderr)
+            chs = chunks(txt or text_for(e, level))
             items = [(c, os.path.join(W, f"n{k}c{i}.mp3")) for i, c in enumerate(chs, 1)]
             asyncio.run(say(items))
             files, secs = [sil(0.5, f"n{k}lead.wav")], []
             for i, (c, p) in enumerate(items, 1):
                 wav = os.path.join(W, f"n{k}c{i}.wav"); run("ffmpeg","-y","-i",p,"-ar","44100","-ac","2",wav)
-                files.append(wav); secs.append([c, round(dur(wav) + 0.3, 3)]); files.append(sil(0.3, f"n{k}g{i}.wav"))
+                files.append(wav); secs.append([shown(c), round(dur(wav) + 0.3, 3)]); files.append(sil(0.3, f"n{k}g{i}.wav"))
             news.append((files, secs))
     # Abspann-Stimme
     op = os.path.join(W, "outro.mp3"); asyncio.run(say([(OUTRO_TXT, op)]))
