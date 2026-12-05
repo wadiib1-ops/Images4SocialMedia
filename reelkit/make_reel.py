@@ -236,13 +236,18 @@ def main():
     if len(E) > 1:
         date = news_date(E[0])
         titles = [e.get("titel", "") for e in E[:intro.HOOK_N]]
-        starts, IN_D = intro.plan(titles)
-        # Ton: Eroeffnung ("ستة أخبار اليوم"), je Karte Whoosh + Stichworte aus dem Sprechtext ("hook:<ID>"), nichts vorlesen
-        cues = [(0.15, intro.count_spoken(len(E)) + " الْيَوْمَ")] + [(st + 0.35, SPEECH.get("hook:" + e["id"], "")) for st, e in zip(starts, E)]
-        parts = []
-        for j, (st, txt) in enumerate(cues):
-            if not txt: continue
-            mp = os.path.join(W, f"intro{j}.mp3"); asyncio.run(say([(txt, mp)])); parts.append((st, mp))
+        # Ansagen zuerst erzeugen und ohne Stille messen, dann den Zeitplan danach richten (keine Ueberlappung, Nutzerwunsch 05.12.2026)
+        texts = [intro.count_spoken(len(E)) + " الْيَوْمَ"] + [SPEECH.get("hook:" + e["id"], "") for e in E[:intro.HOOK_N]]
+        trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+        cue_wavs, vdur = [], []
+        for j, txt in enumerate(texts):
+            if not txt: cue_wavs.append(None); vdur.append(0.0); continue
+            mp = os.path.join(W, f"intro{j}.mp3"); asyncio.run(say([(txt, mp)]))
+            wv = os.path.join(W, f"intro{j}.wav"); run("ffmpeg","-y","-i",mp,"-af",trim,"-ar","44100","-ac","2",wv)
+            cue_wavs.append(wv); vdur.append(dur(wv))
+        starts, IN_D = intro.plan(titles, vdur)
+        offs = [0.15] + [st + 0.35 for st in starts]
+        parts = [(o, f) for o, f in zip(offs, cue_wavs) if f]
         wh = os.path.join(W, "whoosh.wav")
         run("ffmpeg","-y","-f","lavfi","-i","anoisesrc=d=0.45:c=pink:a=0.5","-af","highpass=f=600,lowpass=f=5000,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.5","-ar","44100","-ac","2",wh)
         parts += [(max(0, st - 0.1), wh) for st in starts]
@@ -253,7 +258,7 @@ def main():
         run("ffmpeg","-y",*ins,"-filter_complex",fc + "".join(f"[p{j}]" for j in range(len(parts))) + f"amix=inputs={len(parts)}:normalize=0,apad[a]",
             "-map","[a]","-t",f"{IN_D:.3f}","-ar","44100","-ac","2",intro_voice)
         photos0 = [os.path.join(W, f"n{j}photo0.jpg") for j in range(min(len(E), intro.HOOK_N))]; ph0 = photos0[0]
-        ip, _, _ = intro.render(photos0, len(E), titles, date, os.path.join(W, "intro.mp4"))
+        ip, _, _ = intro.render(photos0, len(E), titles, date, os.path.join(W, "intro.mp4"), vdur)
         segs.insert(0, ip); all_files.insert(0, intro_voice)
         cover = intro.cover(ph0, len(E), titles[0], os.path.join(a.out, f"{a.name or a.id[-1]}-cover.jpg"))
     lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in all_files + [outro_voice]))

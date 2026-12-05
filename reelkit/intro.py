@@ -79,11 +79,20 @@ HOOK_N = 2  # Schlagzeilen im Intro (Nutzerwunsch 05.12.2026: 2 statt 3)
 T0 = 1.2     # Dauer der Eroeffnung ("16 خبراً اليوم") vor der ersten Karte
 
 
-def plan(titles):
-    """Zeitplan des Intros: Startzeit je Karte und Gesamtdauer. Lesezeit je Karte nach Textlaenge (2,0-3,0 s)."""
-    starts, t = [], T0
-    for title in titles[:HOOK_N]:
-        starts.append(round(t, 3)); t += min(3.0, max(2.0, len(title) / 22))
+GAP = 0.5   # Pause zwischen zwei Ansagen im Intro (Nutzerwunsch 05.12.2026: Ansagen ueberlappten sich)
+
+
+def plan(titles, voice=None):
+    """Zeitplan des Intros: Startzeit je Karte und Gesamtdauer. Lesezeit je Karte nach Textlaenge (2,0-3,0 s).
+    voice = gesprochene Dauer [Eroeffnung, Stichworte Karte 1, Karte 2, ...] (ohne Stille): jede Karte bleibt so lange
+    stehen, bis ihre Ansage zu Ende ist, plus GAP Pause, damit sich nie zwei Ansagen ueberlappen."""
+    voice = voice or []
+    t = T0 if not voice else max(T0, 0.15 + voice[0] + GAP)
+    starts = []
+    for i, title in enumerate(titles[:HOOK_N]):
+        starts.append(round(t, 3)); d = min(3.0, max(2.0, len(title) / 22))
+        if i + 1 < len(voice): d = max(d, 0.35 + voice[i + 1] + GAP)
+        t += d
     return starts, round(t + 0.3, 3)
 
 
@@ -99,10 +108,10 @@ def _bigcard(title):
     return c
 
 
-def render(photos, n, titles, date, out):
+def render(photos, n, titles, date, out, voice=None):
     """Intro: Eroeffnung mit Zahl der Meldungen, dann je Schlagzeile eine grosse Karte mit eigenem Hintergrundfoto,
     Fortschrittsbalken unten. Zahl und Datum sind ab dem ersten Bild sichtbar."""
-    starts, dur = plan(titles); titles = titles[:len(starts)]
+    starts, dur = plan(titles, voice); titles = titles[:len(starts)]
     bgs = [_bg(p, 6) for p in (photos + photos[-1:] * HOOK_N)[:max(1, len(starts))]]
     logo = _logo(170)
     big = _text(count_label(n), ImageFont.truetype(ft.FONT, 150), GOLD)
