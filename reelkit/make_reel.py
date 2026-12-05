@@ -30,7 +30,7 @@ import certifi
 certifi.where = lambda: "/root/.ccr/ca-bundle.crt"   # Proxy-Zertifikat (Prüfung bleibt aktiv)
 import edge_tts, cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
-import mkn_template as mt, feed_template as ft, outro
+import mkn_template as mt, feed_template as ft, outro, intro
 
 VOICE = "ar-MA-JamalNeural"  # marokkanisch (Nutzerwunsch 04.12.2026, vorher ar-SA-HamedNeural)
 VOICE_OLD = "ar-SA-HamedNeural"; MUSIC = os.path.join(HERE, "music.mp3")
@@ -54,21 +54,22 @@ def shown(t): return HARAKAT.sub("", MARK.sub(lambda m: m.group(1), t)).replace(
 # englische Stimme, der Rest bleibt bei der marokkanischen Stimme; die Teile werden aneinandergehaengt.
 H_ = "[\u064B-\u0652]*"
 EN_WORDS = [
-    (re.compile(rf"ف{H_}ا?{H_}ي{H_}س{H_}\s?ب{H_}و{H_}ك{H_}|\bfacebook\b", re.I), "Facebook"),
-    (re.compile(rf"[اإ]{H_}ن{H_}س{H_}ت{H_}ا?{H_}[غجق]{H_}ر{H_}ا{H_}م{H_}|\binstagram\b", re.I), "Instagram"),
+    (re.compile(rf"ف{H_}ا?{H_}ي{H_}س{H_}\s?ب{H_}و{H_}ك{H_}|\bfacebook\b", re.I), "Facebook", "en-US-AndrewNeural"),
+    (re.compile(rf"[اإ]{H_}ن{H_}س{H_}ت{H_}ا?{H_}[غجق]{H_}ر{H_}ا{H_}م{H_}|\binstagram\b", re.I), "Instagram", "en-US-AndrewNeural"),
+    # Eindhoven (Nutzerwunsch 05.12.2026): die arabische Stimme sagt "Aindat-hov", deshalb niederlaendische Stimme
+    (re.compile(rf"[آأا]{H_}ي{H_}ن{H_}د{H_}\s?ه{H_}و{H_}ف{H_}ي?{H_}ن{H_}|\beindhoven\b", re.I), "Eindhoven", "nl-NL-MaartenNeural"),
 ]
-VOICE_EN = "en-US-AndrewNeural"
 def spoken(t):
     return MARK.sub(lambda m: m.group(2), t).replace(NBSP, " ")
 def split_lang(t):
-    """[(text, "ar"|"en"), ...] - Facebook/Instagram als eigene englische Teile."""
-    marks = sorted((m.start(), m.end(), w) for rx, w in EN_WORDS for m in rx.finditer(t))
+    """[(text, Stimme), ...] - Woerter aus EN_WORDS als eigene Teile mit ihrer Stimme, der Rest arabisch."""
+    marks = sorted((m.start(), m.end(), w, v) for rx, w, v in EN_WORDS for m in rx.finditer(t))
     out, pos = [], 0
-    for a, b, w in marks:
+    for a, b, w, v in marks:
         if a < pos: continue
-        if t[pos:a].strip(): out.append((t[pos:a], "ar"))
-        out.append((w, "en")); pos = b
-    if t[pos:].strip(): out.append((t[pos:], "ar"))
+        if t[pos:a].strip(): out.append((t[pos:a], VOICE))
+        out.append((w, v)); pos = b
+    if t[pos:].strip(): out.append((t[pos:], VOICE))
     return out
 def fits(text):
     d = ImageDraw.Draw(Image.new("RGB", (10, 10))); f = ImageFont.truetype(ft.FONT, mt.SECF)
@@ -142,6 +143,9 @@ def text_for(e, level):
     return title
 def est(text):  # geschaetzte Sprechdauer in s
     return len(text) / 13.0 + 0.6 * len(chunks(text))
+def news_date(e):  # Datum der Meldung aus der ID (JJJJMMTT-...), sonst heute
+    d8 = e["id"][:8]
+    return f"{d8[6:8]}.{d8[4:6]}.{d8[:4]}" if d8.isdigit() else mt.today()
 OUTRO_TXT = "تَابِعُونَا عَلَى فِيسْبُوك وَإِنْسِتَغْرَام، وَشَارِكُونَا رَأْيَكُمْ فِي التَّعْلِيقَات"
 def main():
     ap = argparse.ArgumentParser()
@@ -149,6 +153,7 @@ def main():
     ap.add_argument("--tag", required=True, action="append", help="Thema je Meldung (ein Wert gilt fuer alle)")
     ap.add_argument("--out", required=True); ap.add_argument("--queue", default="publisher/queue.json")
     ap.add_argument("--name", default=None, help="Dateiname ohne Endung (Standard: letzte ID)")
+    ap.add_argument("--top", action="append", default=[], help="Staerkste Meldung(en), kommen zuerst und ins Intro/Titelbild (Reihenfolge = Rang, hoechstens 3)")
     ap.add_argument("--speech", default=None, help="JSON {Feed-ID: Sprechtext mit Vokalzeichen} (Standard: <out>/sprechtext.json, falls vorhanden)")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True); W = os.path.join(a.out, "work"); os.makedirs(W, exist_ok=True)
     sp = a.speech or os.path.join(a.out, "sprechtext.json")
@@ -163,18 +168,22 @@ def main():
     tags = [t for i, t in zip(a.id, tags) if i not in skip]
     E = [byid[i] for i in a.id if i not in skip]
     if not E: sys.exit("keine Foto-Meldung")
+    # Staerkste Meldungen zuerst (Nutzerwunsch 05.12.2026), Rest in der bisherigen Reihenfolge
+    top = [i for i in a.top if i in [e["id"] for e in E]]
+    order = sorted(range(len(E)), key=lambda j: top.index(E[j]["id"]) if E[j]["id"] in top else len(top) + j)
+    E = [E[j] for j in order]; tags = [tags[j] for j in order]
     OUT_D = 5.5
     # Keine Hoechstdauer (Nutzerwunsch 04.12.2026): nur leicht kuerzen, wenn es viele Meldungen sind
     level = 0 if len(E) <= 3 else 1
     async def say(items):
         for c, p in items:
             parts = split_lang(spoken(c))
-            if len(parts) == 1 and parts[0][1] == "ar":
+            if len(parts) == 1 and parts[0][1] == VOICE:
                 await edge_tts.Communicate(parts[0][0], VOICE, rate=RATE).save(p); continue
             wavs = []
-            for j, (txt, lang) in enumerate(parts):
+            for j, (txt, vc) in enumerate(parts):
                 mp = f"{p}.{j}.mp3"; wv = f"{p}.{j}.wav"
-                await edge_tts.Communicate(txt, VOICE if lang == "ar" else VOICE_EN, rate=RATE).save(mp)
+                await edge_tts.Communicate(txt, vc, rate=RATE).save(mp)
                 # Stille am Anfang und Ende abschneiden, damit die Teile fliessend aneinanderschliessen
                 trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
                 run("ffmpeg","-y","-i",mp,"-af",trim,"-ar","24000","-ac","1",wv); wavs.append(wv)
@@ -220,8 +229,19 @@ def main():
         D_n = 0.5 + sum(s[1] for s in secs)
         anim = animate(photos, os.path.join(W, f"n{k}anim.mp4"), D_n, W)
         segp = os.path.join(W, f"n{k}seg.mp4")
-        mt.video(anim, voice, 0, secs, "fb", mt.today(), segp, tags[k], (k + 1, len(E)))
+        mt.video(anim, voice, 0, secs, "fb", news_date(e), segp, tags[k], (k + 1, len(E)))
         segs.append(segp); all_files.append(voice)
+    # Hook am Anfang (Nutzerwunsch 05.12.2026, nur Sammel-Reels): Zahl der Meldungen + 3 staerkste Schlagzeilen, dazu Titelbild
+    cover = None
+    if len(E) > 1:
+        date = news_date(E[0])
+        ip = os.path.join(W, "intro.mp3"); asyncio.run(say([(intro.count_spoken(len(E)) + " الْيَوْمَ", ip)]))
+        iw = os.path.join(W, "intro_v.wav"); run("ffmpeg","-y","-i",ip,"-ar","44100","-ac","2",iw)
+        IN_D = max(3.0, round(dur(iw) + 0.5, 3)); intro_voice = os.path.join(W, "intro_voice.wav")
+        run("ffmpeg","-y","-i",iw,"-af","adelay=150|150,apad","-t",f"{IN_D:.3f}","-ar","44100","-ac","2",intro_voice)
+        ph0 = os.path.join(W, "n0photo0.jpg"); titles = [e.get("titel", "") for e in E[:3]]
+        segs.insert(0, intro.render(ph0, len(E), titles, date, IN_D, os.path.join(W, "intro.mp4"))); all_files.insert(0, intro_voice)
+        cover = intro.cover(ph0, len(E), titles[0], os.path.join(a.out, f"{a.name or a.id[-1]}-cover.jpg"))
     lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in all_files + [outro_voice]))
     voice = os.path.join(W, "voice.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",lst,"-ar","44100","-ac","2",voice)
     total = dur(voice); mix = os.path.join(W, "mix.wav")
@@ -240,6 +260,6 @@ def main():
     final = os.path.join(a.out, f"{base}-reel.mp4")
     run("ffmpeg","-y",*ins,"-i",mix,"-filter_complex",fc,"-map","[v]","-map",f"{n}:a","-shortest","-c:v","libx264","-preset","veryfast","-crf","22",
         "-c:a","aac","-b:a","192k","-movflags","+faststart",final)
-    print(json.dumps({"ids": [e["id"] for e in E], "uebersprungen": skip, "out": final, "dauer": round(dur(final),2), "meldungen": len(E),
+    print(json.dumps({"ids": [e["id"] for e in E], "uebersprungen": skip, "out": final, "cover": cover, "dauer": round(dur(final),2), "meldungen": len(E),
                       "kuerzung": level, "bilder": nb, "titel": [e.get("titel","") for e in E]}, ensure_ascii=False))
 main()
