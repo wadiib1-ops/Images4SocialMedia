@@ -23671,5 +23671,43 @@
     "titel": "أخبار الكرة المغربية ليوم 05.12.2026 (6 أخبار)",
     "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
     "error": "Sehr ähnliche Meldung bereits veröffentlicht (20261204-sammel-ig-reel: أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا))"
+  },
+  {
+    "id": "20261205-sammel-1146b-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T12:11:55+00:00",
+    "titel": "حصاد المحترفين المغاربة: زابيري ولوزا والهيلالي وحكيمي وجسيم والجيش الملكي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
+    "feed_ids": [
+      "20261205-0645-1-fb-feed",
+      "20261205-1146-2-fb-feed",
+      "20261205-0645-2-fb-feed",
+      "20261205-0950-1-fb-feed",
+      "20261205-0950-2-fb-feed",
+      "20261205-1146-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261205-sammel-1146b-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T12:11:55+00:00",
+    "titel": "حصاد المحترفين المغاربة: زابيري ولوزا والهيلالي وحكيمي وجسيم والجيش الملكي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
+    "feed_ids": [
+      "20261205-0645-1-fb-feed",
+      "20261205-1146-2-fb-feed",
+      "20261205-0645-2-fb-feed",
+      "20261205-0950-1-fb-feed",
+      "20261205-0950-2-fb-feed",
+      "20261205-1146-1-fb-feed"
+    ]
   }
 ]
