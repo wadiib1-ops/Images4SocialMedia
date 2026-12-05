@@ -231,22 +231,36 @@ def main():
         segp = os.path.join(W, f"n{k}seg.mp4")
         mt.video(anim, voice, 0, secs, "fb", news_date(e), segp, tags[k], (k + 1, len(E)))
         segs.append(segp); all_files.append(voice)
-    # Hook am Anfang (Nutzerwunsch 05.12.2026, nur Sammel-Reels): Zahl der Meldungen + 3 staerkste Schlagzeilen, dazu Titelbild
-    cover = None
+    # Hook am Anfang (Nutzerwunsch 05.12.2026, nur Sammel-Reels): Zahl der Meldungen + 2 staerkste Schlagzeilen (Stichworte statt Vorlesen), dazu Titelbild
+    cover = None; IN_D = 0
     if len(E) > 1:
         date = news_date(E[0])
-        ip = os.path.join(W, "intro.mp3"); asyncio.run(say([(intro.count_spoken(len(E)) + " الْيَوْمَ", ip)]))
-        iw = os.path.join(W, "intro_v.wav"); run("ffmpeg","-y","-i",ip,"-ar","44100","-ac","2",iw)
-        IN_D = max(3.0, round(dur(iw) + 0.5, 3)); intro_voice = os.path.join(W, "intro_voice.wav")
-        run("ffmpeg","-y","-i",iw,"-af","adelay=150|150,apad","-t",f"{IN_D:.3f}","-ar","44100","-ac","2",intro_voice)
-        ph0 = os.path.join(W, "n0photo0.jpg"); titles = [e.get("titel", "") for e in E[:3]]
-        segs.insert(0, intro.render(ph0, len(E), titles, date, IN_D, os.path.join(W, "intro.mp4"))); all_files.insert(0, intro_voice)
+        titles = [e.get("titel", "") for e in E[:intro.HOOK_N]]
+        starts, IN_D = intro.plan(titles)
+        # Ton: Eroeffnung ("ستة أخبار اليوم"), je Karte Whoosh + Stichworte aus dem Sprechtext ("hook:<ID>"), nichts vorlesen
+        cues = [(0.15, intro.count_spoken(len(E)) + " الْيَوْمَ")] + [(st + 0.35, SPEECH.get("hook:" + e["id"], "")) for st, e in zip(starts, E)]
+        parts = []
+        for j, (st, txt) in enumerate(cues):
+            if not txt: continue
+            mp = os.path.join(W, f"intro{j}.mp3"); asyncio.run(say([(txt, mp)])); parts.append((st, mp))
+        wh = os.path.join(W, "whoosh.wav")
+        run("ffmpeg","-y","-f","lavfi","-i","anoisesrc=d=0.45:c=pink:a=0.5","-af","highpass=f=600,lowpass=f=5000,afade=t=in:d=0.2,afade=t=out:st=0.2:d=0.25,volume=0.5","-ar","44100","-ac","2",wh)
+        parts += [(max(0, st - 0.1), wh) for st in starts]
+        ins = []; fc = ""
+        for j, (st, f) in enumerate(parts):
+            ins += ["-i", f]; ms = int(st * 1000); fc += f"[{j}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms}[p{j}];"
+        intro_voice = os.path.join(W, "intro_voice.wav")
+        run("ffmpeg","-y",*ins,"-filter_complex",fc + "".join(f"[p{j}]" for j in range(len(parts))) + f"amix=inputs={len(parts)}:normalize=0,apad[a]",
+            "-map","[a]","-t",f"{IN_D:.3f}","-ar","44100","-ac","2",intro_voice)
+        photos0 = [os.path.join(W, f"n{j}photo0.jpg") for j in range(min(len(E), intro.HOOK_N))]; ph0 = photos0[0]
+        ip, _, _ = intro.render(photos0, len(E), titles, date, os.path.join(W, "intro.mp4"))
+        segs.insert(0, ip); all_files.insert(0, intro_voice)
         cover = intro.cover(ph0, len(E), titles[0], os.path.join(a.out, f"{a.name or a.id[-1]}-cover.jpg"))
     lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in all_files + [outro_voice]))
     voice = os.path.join(W, "voice.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",lst,"-ar","44100","-ac","2",voice)
     total = dur(voice); mix = os.path.join(W, "mix.wav")
     run("ffmpeg","-y","-stream_loop","-1","-i",MUSIC,"-i",voice,"-filter_complex",
-        f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=1,volume={MUSIC_VOL},afade=t=out:st={total-2:.3f}:d=2[m0];"
+        f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=1,volume='if(lt(t,{IN_D}),{MUSIC_VOL*2.2},{MUSIC_VOL})':eval=frame,afade=t=out:st={total-2:.3f}:d=2[m0];"
         f"[1:a]asplit=2[v1][v2];[m0][v1]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=350[m];"
         f"[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=7[a]",
         "-map","[a]","-ar","44100","-ac","2",mix)

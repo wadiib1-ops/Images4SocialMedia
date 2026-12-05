@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hook am Anfang von Sammel-Reels und Titelbild (Nutzerwunsch 05.12.2026).
-intro.render(): 1080x1920-Clip (ca. 3 s): Zahl der Meldungen gross ("16 خبراً اليوم"), darunter die
-3 staerksten Schlagzeilen als Karten, die nacheinander einspringen. Zahl und Titel sind ab dem ersten Bild sichtbar.
+intro.render(): 1080x1920-Clip (ca. 5-7 s): Zahl der Meldungen gross ("16 خبراً اليوم"), danach die 2 staerksten
+Schlagzeilen nacheinander als grosse Karten mit eigenem Foto (lesen statt vorlesen; die Stimme sagt nur Stichworte).
 intro.cover(): Titelbild (1080x1920 JPG) mit dem Foto der staerksten Meldung, deren Schlagzeile und der Zahl der Meldungen.
 """
 import os, sys, subprocess
@@ -75,32 +75,76 @@ def _logo(s):
     return Image.open(LOGO).convert("RGBA").resize((s, s), Image.LANCZOS)
 
 
-def render(photo, n, titles, date, dur, out):
-    bg = _bg(photo, 22); logo = _logo(190)
+HOOK_N = 2  # Schlagzeilen im Intro (Nutzerwunsch 05.12.2026: 2 statt 3)
+T0 = 1.2     # Dauer der Eroeffnung ("16 خبراً اليوم") vor der ersten Karte
+
+
+def plan(titles):
+    """Zeitplan des Intros: Startzeit je Karte und Gesamtdauer. Lesezeit je Karte nach Textlaenge (2,0-3,0 s)."""
+    starts, t = [], T0
+    for title in titles[:HOOK_N]:
+        starts.append(round(t, 3)); t += min(3.0, max(2.0, len(title) / 22))
+    return starts, round(t + 0.3, 3)
+
+
+def _bigcard(title):
+    f = ImageFont.truetype(ft.FONT, 62); d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    lines = ft.wrap(d, title, f, CW - 70)[:4]; h = 60 + 84 * len(lines)
+    c = Image.new("RGBA", (CW, h), (0, 0, 0, 0)); cd = ImageDraw.Draw(c)
+    cd.rounded_rectangle((0, 0, CW - 1, h - 1), radius=30, fill=CREAM + (245,))
+    cd.rectangle((CW - 14, 24, CW - 1, h - 24), fill=RED + (255,))
+    y = 30
+    for l in lines:
+        ft.right_text(cd, CW - 40, y, l, f, GREEN + (255,)); y += 84
+    return c
+
+
+def render(photos, n, titles, date, out):
+    """Intro: Eroeffnung mit Zahl der Meldungen, dann je Schlagzeile eine grosse Karte mit eigenem Hintergrundfoto,
+    Fortschrittsbalken unten. Zahl und Datum sind ab dem ersten Bild sichtbar."""
+    starts, dur = plan(titles); titles = titles[:len(starts)]
+    bgs = [_bg(p, 6) for p in (photos + photos[-1:] * HOOK_N)[:max(1, len(starts))]]
+    logo = _logo(170)
     big = _text(count_label(n), ImageFont.truetype(ft.FONT, 150), GOLD)
-    sub = _text("اليوم في الكرة المغربية", ImageFont.truetype(ft.FONT, 60), CREAM)
+    sub = _text("اليوم في الكرة المغربية", ImageFont.truetype(ft.FONT, 58), CREAM)
     dt = _text(date, ImageFont.truetype(ft.FONT, 36), CREAM)
-    lead = _text("الأبرز:", ImageFont.truetype(ft.FONT, 40), GOLD)
-    cards = [_card(i, t) for i, t in enumerate(titles[:3], 1)]
+    lead = _text("الأبرز", ImageFont.truetype(ft.FONT, 44), GOLD)
+    cards = [_bigcard(t) for t in titles]
+    m = n - len(titles)
+    more = _text({1: "وخبر آخر", 2: "وخبران آخران"}.get(m) or (f"و{m} أخبار أخرى" if m <= 10 else f"و{m} خبراً آخر"),
+                 ImageFont.truetype(ft.FONT, 46), GOLD) if m > 0 else None
     N = int(round(dur * FPS))
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS),
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for i in range(N):
-        t = i / FPS; fr = bg.copy()
-        put(fr, logo, CX, 420)
-        put(fr, big, CX, 640, 1, 1 + 0.06 * (1 - ease_out(t / 0.5)))  # ab Bild 1 sichtbar, leichtes Einrasten
-        put(fr, sub, CX, 770); put(fr, dt, CX, 850)
-        put(fr, lead, CX + CW / 2 - lead.width / 2, 960, ease_out((t - 0.2) / 0.3))
-        y = 1020
-        for k, c in enumerate(cards):
-            s = ease_back((t - 0.35 - 0.45 * k) / 0.4)
-            put(fr, c, CX, y + c.height / 2, 1 if s > 0 else 0, s); y += c.height + 28
-        if t > dur - 0.25:
-            fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (t - (dur - 0.25)) / 0.25 * 0.5))))
+        t = i / FPS
+        k = max([j for j, s0 in enumerate(starts) if t >= s0], default=-1)
+        fr = bgs[max(k, 0)].copy()
+        if k >= 1 and t - starts[k] < 0.3:  # weicher Wechsel des Hintergrundfotos
+            fr = Image.blend(bgs[k - 1], bgs[k], (t - starts[k]) / 0.3)
+        # Kopf: gross in der Eroeffnung, danach kleiner nach oben
+        u = ease_out((t - (T0 - 0.35)) / 0.35) if starts else 0
+        put(fr, logo, CX, 420 - 180 * u, 1, 1 - 0.35 * u)
+        put(fr, big, CX, 640 - 290 * u, 1, (1 + 0.06 * (1 - ease_out(t / 0.5))) * (1 - 0.45 * u))
+        put(fr, sub, CX, 770 - 330 * u, 1, 1 - 0.25 * u); put(fr, dt, CX, 850 - 340 * u, 1 - u)
+        if k >= 0:
+            lt = t - starts[k]
+            put(fr, lead, CX, 640, ease_out(lt / 0.25))
+            s = ease_back(lt / 0.4); c = cards[k]
+            put(fr, c, CX + 120 * (1 - ease_out(lt / 0.4)), 720 + c.height / 2, 1 if s > 0 else 0, max(0.01, s))
+            # Nummer der Schlagzeile: "1/2"
+            put(fr, _text(f"{k + 1}/{len(cards)}", ImageFont.truetype(ft.FONT, 34), CREAM), CX - CW / 2 + 40, 640)
+            if more and k == len(cards) - 1 and lt > 0.9:
+                put(fr, more, CX, 720 + c.height + 70, ease_out((lt - 0.9) / 0.4))
+        # Fortschrittsbalken des Intros
+        d = ImageDraw.Draw(fr); d.rounded_rectangle((CX - CW / 2, 1600, CX + CW / 2, 1610), radius=5, fill=(255, 255, 255, 70))
+        d.rounded_rectangle((CX + CW / 2 - CW * min(1, t / dur), 1600, CX + CW / 2, 1610), radius=5, fill=GOLD + (255,))
+        if t > dur - 0.2:
+            fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (t - (dur - 0.2)) / 0.2 * 0.5))))
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
     if p.returncode: raise RuntimeError("ffmpeg intro")
-    return out
+    return out, starts, dur
 
 
 def cover(photo, n, title, out):
