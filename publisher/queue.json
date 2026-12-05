@@ -23762,7 +23762,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146d-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T12:41:06+00:00",
     "titel": "الجيش الملكي أمام الأهلي طرابلس، وزابيري يتوج في الليغا، وسرقة منزل لوزا، وطرد الهيلالي",
     "quelle_url": "https://www.almountakhab.com/node/16233682",
@@ -23773,7 +23773,9 @@
       "20261205-0950-1-fb-feed",
       "20261205-0950-2-fb-feed",
       "20261205-1146-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1800361424377193",
+    "published_at": "2026-12-05T12:41:17.106894+00:00"
   },
   {
     "id": "20261205-sammel-1146d-ig-reel",
@@ -23781,7 +23783,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146d-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T12:41:06+00:00",
     "titel": "الجيش الملكي أمام الأهلي طرابلس، وزابيري يتوج في الليغا، وسرقة منزل لوزا، وطرد الهيلالي",
     "quelle_url": "https://www.almountakhab.com/node/16233682",
@@ -23792,6 +23794,8 @@
       "20261205-0950-1-fb-feed",
       "20261205-0950-2-fb-feed",
       "20261205-1146-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18148604314507205",
+    "published_at": "2026-12-05T12:41:17.106894+00:00"
   }
 ]
