@@ -86,7 +86,7 @@ def feed(photo, out, title, sub, page, date, tag=None):
     c.convert("RGB").save(out, quality=92)
 
 
-def section_png(text, out, page, date, tag=None, idx=None, total=None):
+def section_png(text, out, page, date, tag=None, idx=None, total=None, news=None):
     """Transparentes 1080x1920-PNG: Vorlage (Fenster durchsichtig) + Abschnittstext + Footer."""
     c = patched("9x16", tag); g = GEO["9x16"]; d = ImageDraw.Draw(c)
     d.rectangle((RX + 1, g["line"] - 4, 1079, g["line"] + 4), fill=GREEN)  # goldene Linie endet bei RX
@@ -104,14 +104,37 @@ def section_png(text, out, page, date, tag=None, idx=None, total=None):
             cx = x0 + k * gap; cy = yy + 14
             if k == idx - 1: d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(193, 39, 45, 255))
             else: d.ellipse((cx - r + 2, cy - r + 2, cx + r - 2, cy + r - 2), fill=GREY)
+    if news and news[1] > 1: news_bar(c, g, *news)
     c.save(out)
 
 
-def video(photo, track, start, sections, page, date, out, tag=None):
+def news_bar(c, g, k, n):
+    """Sammel-Reel (Nutzerwunsch 05.12.2026): Wie viele Meldungen hat das Reel, bei welcher ist man gerade.
+    Unten im Fotofenster eine Leiste mit n Abschnitten, von rechts nach links wie der arabische Text
+    (erledigt hell, aktuell rot, kommend durchscheinend)
+    und rechts darueber ein Schild "الخبر k من n"."""
+    d = ImageDraw.Draw(c); y = g["win"] - 34; x0, x1, gap = 72, RX, 8 if n <= 20 else 4
+    w = (x1 - x0 - gap * (n - 1)) / n
+    sh = Image.new("RGBA", c.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    sd.rounded_rectangle((x0 - 12, y - 15, x1 + 12, y + 15), radius=15, fill=(0, 0, 0, 120))
+    for i in range(n):
+        b = x1 - i * (w + gap); a = b - w
+        col = (193, 39, 45, 255) if i == k - 1 else (CREAM + (255,) if i < k - 1 else (255, 255, 255, 110))
+        sd.rounded_rectangle((a, y - 6, b, y + 6), radius=6, fill=col)
+    c.alpha_composite(sh)
+    f = ImageFont.truetype(ft.FONT, 36); txt = f"الخبر {k} من {n}"
+    tw = int(d.textlength(txt, font=f, direction="rtl", language="ar")); pw, ph = tw + 44, 58
+    pill = Image.new("RGBA", (pw, ph), (0, 0, 0, 0)); pd = ImageDraw.Draw(pill)
+    pd.rounded_rectangle((0, 0, pw - 1, ph - 1), radius=ph // 2, fill=(11, 61, 46, 225))
+    pd.text((22, 6), txt, font=f, fill=CREAM, direction="rtl", language="ar")
+    c.alpha_composite(pill, (x1 + 12 - pw, y - 26 - ph))
+
+
+def video(photo, track, start, sections, page, date, out, tag=None, news=None):
     D = 0.5 + sum(s[1] for s in sections); tmp = os.path.splitext(out)[0]
     pngs = []
     for i, (t, _) in enumerate(sections, 1):
-        p = f"{tmp}-s{i}.png"; section_png(t, p, page, date, tag, i, len(sections)); pngs.append(p)
+        p = f"{tmp}-s{i}.png"; section_png(t, p, page, date, tag, i, len(sections), news); pngs.append(p)
     W = GEO["9x16"]["win"]
     ins = []; fc = [
         f"[0:v]scale=1080:{W}:force_original_aspect_ratio=increase,crop=1080:{W},scale=2160:{2*W},"

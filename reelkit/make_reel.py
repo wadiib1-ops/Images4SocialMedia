@@ -220,7 +220,7 @@ def main():
         D_n = 0.5 + sum(s[1] for s in secs)
         anim = animate(photos, os.path.join(W, f"n{k}anim.mp4"), D_n, W)
         segp = os.path.join(W, f"n{k}seg.mp4")
-        mt.video(anim, voice, 0, secs, "fb", mt.today(), segp, tags[k])
+        mt.video(anim, voice, 0, secs, "fb", mt.today(), segp, tags[k], (k + 1, len(E)))
         segs.append(segp); all_files.append(voice)
     lst = os.path.join(W, "list.txt"); open(lst,"w").write("".join(f"file '{f}'\n" for f in all_files + [outro_voice]))
     voice = os.path.join(W, "voice.wav"); run("ffmpeg","-y","-f","concat","-safe","0","-i",lst,"-ar","44100","-ac","2",voice)
