@@ -15,3 +15,5 @@
 - Keine Facebook-Stories (Nutzerwunsch, dauerhaft, ab 13.11.2026, alle Jobs und Sitzungen): weder erstellen noch in die Queue legen noch posten. `publisher/publish.py` blockiert sie zusätzlich.
 
 - Keine Reels mehr (Nutzerwunsch, dauerhaft, ab 04.12.2026, NUR für die Routinen "SAUDI__Fußball FB+Insta" und "Marokko__Fußball FB+Insta"; alle anderen Jobs, z. B. der Reel-Job für den Marokko-Feed, dürfen weiter Reels erstellen und posten): in diesen beiden Routinen weder Facebook-Reels noch Instagram-Reels erstellen, in die Queue legen oder posten. Beitragsumfang pro Meldung: Facebook-Feed, Instagram-Feed, Instagram-Story. Ersetzt alle Reel-Angaben in CLAUDE-Routine.md und PROMPT.md.
+
+- Reel-Job Marokko-Feed: Video-Einträge überspringen (Nutzerwunsch, dauerhaft, ab 05.12.2026): Reels werden nur aus Nachrichten-Feeds mit Text und Bild(ern) gebaut. Hat der nächste "-fb-feed"-Eintrag kein image_url (z. B. type video), ihn überspringen, den nächsten Bild-Feed nehmen und letzter_feed_id auf diesen setzen. Das gilt nicht als Fehler.

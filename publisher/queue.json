@@ -23621,5 +23621,27 @@
     "status": "published",
     "meta_id": "17932846038429058",
     "published_at": "2026-12-05T10:49:16.333213+00:00"
+  },
+  {
+    "id": "20261205-0645-1-fb-feed-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-0645-1-fb-feed-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T11:49:51+00:00",
+    "titel": "زابيري أفضل لاعب في نونبر بالليغا",
+    "quelle_url": "https://www.hespress.com/%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%b9%d8%a8-%d9%81%d9%8a-%d9%86%d9%88%d9%86%d8%a8%d8%b1-%d8%a8%d9%80%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-1850729.html"
+  },
+  {
+    "id": "20261205-0645-1-fb-feed-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-0645-1-fb-feed-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T11:49:51+00:00",
+    "titel": "زابيري أفضل لاعب في نونبر بالليغا",
+    "quelle_url": "https://www.hespress.com/%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1%d9%8a-%d8%a3%d9%81%d8%b6%d9%84-%d9%84%d8%a7%d8%b9%d8%a8-%d9%81%d9%8a-%d9%86%d9%88%d9%86%d8%a8%d8%b1-%d8%a8%d9%80%d8%a7%d9%84%d9%84%d9%8a%d8%ba%d8%a7-1850729.html"
   }
 ]
