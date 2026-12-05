@@ -23678,7 +23678,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T12:11:55+00:00",
     "titel": "حصاد المحترفين المغاربة: زابيري ولوزا والهيلالي وحكيمي وجسيم والجيش الملكي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
@@ -23689,7 +23689,9 @@
       "20261205-0950-1-fb-feed",
       "20261205-0950-2-fb-feed",
       "20261205-1146-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1636171497722547",
+    "published_at": "2026-12-05T12:12:12.410444+00:00"
   },
   {
     "id": "20261205-sammel-1146b-ig-reel",
@@ -23697,7 +23699,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T12:11:55+00:00",
     "titel": "حصاد المحترفين المغاربة: زابيري ولوزا والهيلالي وحكيمي وجسيم والجيش الملكي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
@@ -23708,6 +23710,8 @@
       "20261205-0950-1-fb-feed",
       "20261205-0950-2-fb-feed",
       "20261205-1146-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18130799065662389",
+    "published_at": "2026-12-05T12:12:12.410444+00:00"
   }
 ]
