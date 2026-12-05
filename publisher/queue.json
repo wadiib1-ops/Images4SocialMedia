@@ -23654,10 +23654,11 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-05T12:07:07+00:00",
     "titel": "أخبار الكرة المغربية ليوم 05.12.2026 (6 أخبار)",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
+    "error": "Sehr ähnliche Meldung bereits veröffentlicht (20261204-sammel-fb-reel: أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا))"
   },
   {
     "id": "20261205-sammel-1146-ig-reel",
@@ -23665,9 +23666,10 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "failed",
     "publish_at": "2026-12-05T12:07:07+00:00",
     "titel": "أخبار الكرة المغربية ليوم 05.12.2026 (6 أخبار)",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-22-17-664.html",
+    "error": "Sehr ähnliche Meldung bereits veröffentlicht (20261204-sammel-ig-reel: أخبار الكرة المغربية ليوم 04.12.2026 (16 خبرا))"
   }
 ]
