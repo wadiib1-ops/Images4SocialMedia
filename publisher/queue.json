@@ -24278,7 +24278,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T23:04:47+00:00",
     "titel": "الجيش الملكي والرجاء يسقطان قاريا، تعادل الماص مع الهلال، وأمرابط يستعد للاعتزال",
     "quelle_url": "https://www.elbotola.com/article/2026-12-05-21-06-261.html",
@@ -24289,7 +24289,9 @@
       "20261205-1950-1-fb-feed",
       "20261205-2150-2-fb-feed",
       "20261205-1950-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1148331824598215",
+    "published_at": "2026-12-05T23:05:01.988281+00:00"
   },
   {
     "id": "20261205-sammel-2300-ig-reel",
@@ -24297,7 +24299,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T23:04:47+00:00",
     "titel": "الجيش الملكي والرجاء يسقطان قاريا، تعادل الماص مع الهلال، وأمرابط يستعد للاعتزال",
     "quelle_url": "https://www.elbotola.com/article/2026-12-05-21-06-261.html",
@@ -24308,6 +24310,8 @@
       "20261205-1950-1-fb-feed",
       "20261205-2150-2-fb-feed",
       "20261205-1950-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17975195562191839",
+    "published_at": "2026-12-05T23:05:01.988281+00:00"
   }
 ]
