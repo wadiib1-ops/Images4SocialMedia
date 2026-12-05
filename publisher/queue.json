@@ -24020,7 +24020,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1930-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T17:05:16+00:00",
     "titel": "تعادل بركان أمام بيراتس، وإسبانيا تتمسك بنهائي 2030، وباعوف يمدد مع كامبور",
     "quelle_url": "https://www.elbotola.com/article/2026-12-05-15-04-769.html",
@@ -24031,7 +24031,9 @@
       "20261205-1400-2-fb-feed",
       "20261205-1400-1-fb-feed",
       "20261205-1555-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1191969730155359",
+    "published_at": "2026-12-05T17:05:29.630687+00:00"
   },
   {
     "id": "20261205-sammel-1930-ig-reel",
@@ -24039,7 +24041,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1930-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-05T17:05:16+00:00",
     "titel": "تعادل بركان أمام بيراتس، وإسبانيا تتمسك بنهائي 2030، وباعوف يمدد مع كامبور",
     "quelle_url": "https://www.elbotola.com/article/2026-12-05-15-04-769.html",
@@ -24050,6 +24052,8 @@
       "20261205-1400-2-fb-feed",
       "20261205-1400-1-fb-feed",
       "20261205-1555-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18102923726386305",
+    "published_at": "2026-12-05T17:05:29.630687+00:00"
   }
 ]
