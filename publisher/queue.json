@@ -23713,5 +23713,43 @@
     ],
     "meta_id": "18130799065662389",
     "published_at": "2026-12-05T12:12:12.410444+00:00"
+  },
+  {
+    "id": "20261205-sammel-1146c-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146c-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T12:22:47+00:00",
+    "titel": "جسيم وحكيمي والهيلالي ولوزا وزابيري: جديد المحترفين المغاربة ومباراة الجيش الملكي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-17-49-160.html",
+    "feed_ids": [
+      "20261205-0645-1-fb-feed",
+      "20261205-1146-2-fb-feed",
+      "20261205-0645-2-fb-feed",
+      "20261205-0950-1-fb-feed",
+      "20261205-0950-2-fb-feed",
+      "20261205-1146-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261205-sammel-1146c-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261205-sammel-1146c-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-05T12:22:47+00:00",
+    "titel": "جسيم وحكيمي والهيلالي ولوزا وزابيري: جديد المحترفين المغاربة ومباراة الجيش الملكي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-04-17-49-160.html",
+    "feed_ids": [
+      "20261205-0645-1-fb-feed",
+      "20261205-1146-2-fb-feed",
+      "20261205-0645-2-fb-feed",
+      "20261205-0950-1-fb-feed",
+      "20261205-0950-2-fb-feed",
+      "20261205-1146-1-fb-feed"
+    ]
   }
 ]
