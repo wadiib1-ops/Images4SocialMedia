@@ -24758,7 +24758,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-1701-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T17:05:29+00:00",
     "titel": "زابيري يكتب تاريخ الليغا، الوداد يتحرر من منع التعاقدات، وإصابة أوفقير تقلق المغاربة",
     "quelle_url": "https://www.almountakhab.com/node/13233737",
@@ -24768,7 +24768,9 @@
       "20261206-1555-2-fb-feed",
       "20261206-1555-1-fb-feed",
       "20261206-1800-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1672875594375819",
+    "published_at": "2026-12-06T17:05:44.328920+00:00"
   },
   {
     "id": "20261206-sammel-1701-ig-reel",
@@ -24776,7 +24778,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-1701-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-06T17:05:29+00:00",
     "titel": "زابيري يكتب تاريخ الليغا، الوداد يتحرر من منع التعاقدات، وإصابة أوفقير تقلق المغاربة",
     "quelle_url": "https://www.almountakhab.com/node/13233737",
@@ -24786,6 +24788,8 @@
       "20261206-1555-2-fb-feed",
       "20261206-1555-1-fb-feed",
       "20261206-1800-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18199174483392824",
+    "published_at": "2026-12-06T17:05:44.328920+00:00"
   }
 ]
