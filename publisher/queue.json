@@ -25007,5 +25007,43 @@
     "quelle_url": "https://www.hesport.com/%d8%b9%d9%84%d9%8a-%d9%85%d8%b9%d9%85%d8%b1-%d9%8a%d8%aa%d9%88%d8%ac-%d8%a8%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-%d8%a7%d9%84%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d9%8a-%d9%84-463056.html",
     "meta_id": "18128826754926734",
     "published_at": "2026-12-06T22:48:03.020316+00:00"
+  },
+  {
+    "id": "20261206-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T23:04:39+00:00",
+    "titel": "الزلزولي يسقط أتلتيكو بثنائية، الوداد يعود للانتصارات، والأسود الشاطئية وصيفة إفريقيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-06-22-14-573.html",
+    "feed_ids": [
+      "20261206-2345-1-fb-feed",
+      "20261206-2145-1-fb-feed",
+      "20261206-2145-2-fb-feed",
+      "20261206-2345-2-fb-feed",
+      "20261206-1945-1-fb-feed",
+      "20261206-1945-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261206-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T23:04:39+00:00",
+    "titel": "الزلزولي يسقط أتلتيكو بثنائية، الوداد يعود للانتصارات، والأسود الشاطئية وصيفة إفريقيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-06-22-14-573.html",
+    "feed_ids": [
+      "20261206-2345-1-fb-feed",
+      "20261206-2145-1-fb-feed",
+      "20261206-2145-2-fb-feed",
+      "20261206-2345-2-fb-feed",
+      "20261206-1945-1-fb-feed",
+      "20261206-1945-2-fb-feed"
+    ]
   }
 ]
