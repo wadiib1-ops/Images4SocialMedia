@@ -24529,5 +24529,43 @@
     "quelle_url": "https://ar.sport.le360.ma/football/lions-atlas/F7VVSMHIAVAUDDBW5IW3P7KAW4/",
     "meta_id": "18096894077282960",
     "published_at": "2026-12-06T10:52:54.213461+00:00"
+  },
+  {
+    "id": "20261206-sammel-1102-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-1102-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T11:06:30+00:00",
+    "titel": "وهبي يتحمل مسؤولية الإقصاء، زياش باق مع بوتافوغو، ولبؤات الأطلس تخسر أمام فرنسا",
+    "quelle_url": "https://ar.sport.le360.ma/football/EGVSB36JYVGDRGFGWVZIV35MFY/",
+    "feed_ids": [
+      "20261206-1155-1-fb-feed",
+      "20261206-1155-2-fb-feed",
+      "20261206-0745-2-fb-feed",
+      "20261206-0745-1-fb-feed",
+      "20261206-0955-1-fb-feed",
+      "20261206-0955-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261206-sammel-1102-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261206-sammel-1102-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-06T11:06:30+00:00",
+    "titel": "وهبي يتحمل مسؤولية الإقصاء، زياش باق مع بوتافوغو، ولبؤات الأطلس تخسر أمام فرنسا",
+    "quelle_url": "https://ar.sport.le360.ma/football/EGVSB36JYVGDRGFGWVZIV35MFY/",
+    "feed_ids": [
+      "20261206-1155-1-fb-feed",
+      "20261206-1155-2-fb-feed",
+      "20261206-0745-2-fb-feed",
+      "20261206-0745-1-fb-feed",
+      "20261206-0955-1-fb-feed",
+      "20261206-0955-2-fb-feed"
+    ]
   }
 ]
