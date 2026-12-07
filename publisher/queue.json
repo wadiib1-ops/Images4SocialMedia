@@ -25356,7 +25356,9 @@
     "titel": "نتائج الجولة 11 من البطولة الاحترافية إنوي للقسم الثاني",
     "quelle_url": "https://www.eurosport.de/fussball/gnf-ii/zeitplan-kalender-ergebnisse.shtml",
     "runde": 11,
-    "status": "now"
+    "status": "published",
+    "meta_id": "1933892068021980",
+    "published_at": "2026-12-07T12:15:03.068471+00:00"
   },
   {
     "id": "2026-12-07-botola2-ig-story",
@@ -25367,7 +25369,9 @@
     "titel": "نتائج الجولة 11 من البطولة الاحترافية إنوي للقسم الثاني",
     "quelle_url": "https://www.eurosport.de/fussball/gnf-ii/zeitplan-kalender-ergebnisse.shtml",
     "runde": 11,
-    "status": "now"
+    "status": "published",
+    "meta_id": "17981190510150646",
+    "published_at": "2026-12-07T12:15:03.068471+00:00"
   },
   {
     "id": "2026-12-07-botola2-ig-reel",
@@ -25378,6 +25382,8 @@
     "titel": "نتائج الجولة 11 من البطولة الاحترافية إنوي للقسم الثاني",
     "quelle_url": "https://www.eurosport.de/fussball/gnf-ii/zeitplan-kalender-ergebnisse.shtml",
     "runde": 11,
-    "status": "now"
+    "status": "published",
+    "meta_id": "18106863968051248",
+    "published_at": "2026-12-07T12:15:03.068471+00:00"
   }
 ]
