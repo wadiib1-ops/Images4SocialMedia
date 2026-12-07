@@ -25307,5 +25307,38 @@
     ],
     "meta_id": "17974266899960265",
     "published_at": "2026-12-07T11:05:09.747074+00:00"
+  },
+  {
+    "id": "2026-12-07-botola-fb-feed",
+    "platform": "facebook",
+    "type": "video",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-07.mp4",
+    "caption": "🏆 نتائج الجولة 9 من البطولة الاحترافية إنوي\n📅 الأحد 6 دجنبر 2026\n\n⚽ نهضة الزمامرة 1 - 3 الوداد الرياضي\n⚽ المغرب التطواني 1 - 0 اتحاد تواركة\n\n📊 الترتيب العام بعد الجولة 9 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "نتائج الجولة 9 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-9e-journee-le-wydad-de-casablanca-simpose-face-a-la-renaissance-de-zemamra-3-1/",
+    "runde": 9
+  },
+  {
+    "id": "2026-12-07-botola-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-07.mp4",
+    "caption": "🏆 نتائج الجولة 9 من البطولة الاحترافية إنوي\n📅 الأحد 6 دجنبر 2026\n\n⚽ نهضة الزمامرة 1 - 3 الوداد الرياضي\n⚽ المغرب التطواني 1 - 0 اتحاد تواركة\n\n📊 الترتيب العام بعد الجولة 9 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية #الدوري_المغربي #Botola",
+    "status": "now",
+    "titel": "نتائج الجولة 9 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-9e-journee-le-wydad-de-casablanca-simpose-face-a-la-renaissance-de-zemamra-3-1/",
+    "runde": 9
+  },
+  {
+    "id": "2026-12-07-botola-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-07-story.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "نتائج الجولة 9 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://mapsport.ma/a-la-une/botola-pro-d1-inwi-9e-journee-le-wydad-de-casablanca-simpose-face-a-la-renaissance-de-zemamra-3-1/",
+    "runde": 9
   }
 ]
