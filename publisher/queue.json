@@ -25852,7 +25852,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T23:04:56+00:00",
     "titel": "حكيمي في سباق غلوب سوكر، حارث: المغرب بلدي، وتوقيف مشجعين رجاويين في أنغولا",
     "quelle_url": "https://www.almountakhab.com/node/16233800",
@@ -25862,7 +25862,9 @@
       "20261207-1950-1-fb-feed",
       "20261207-2145-1-fb-feed",
       "20261207-2145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1171577048905487",
+    "published_at": "2026-12-07T23:05:12.638883+00:00"
   },
   {
     "id": "20261207-sammel-2300-ig-reel",
@@ -25870,7 +25872,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T23:04:56+00:00",
     "titel": "حكيمي في سباق غلوب سوكر، حارث: المغرب بلدي، وتوقيف مشجعين رجاويين في أنغولا",
     "quelle_url": "https://www.almountakhab.com/node/16233800",
@@ -25880,6 +25882,8 @@
       "20261207-1950-1-fb-feed",
       "20261207-2145-1-fb-feed",
       "20261207-2145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18121542506014709",
+    "published_at": "2026-12-07T23:05:12.638883+00:00"
   }
 ]
