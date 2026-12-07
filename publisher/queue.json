@@ -25272,7 +25272,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T11:04:57+00:00",
     "titel": "الخنوس يصنع هدفا مع شتوتغارت، الوداد وعطية الله أمام طاس، وخاليفي وبوكامير في ربع نهائي كأس بلجيكا",
     "quelle_url": "https://www.almountakhab.com/node/13233763",
@@ -25283,7 +25283,9 @@
       "20261207-0745-1-fb-feed",
       "20261207-0745-2-fb-feed",
       "20261207-0945-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1488838586508435",
+    "published_at": "2026-12-07T11:05:09.747074+00:00"
   },
   {
     "id": "20261207-sammel-1100-ig-reel",
@@ -25291,7 +25293,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T11:04:57+00:00",
     "titel": "الخنوس يصنع هدفا مع شتوتغارت، الوداد وعطية الله أمام طاس، وخاليفي وبوكامير في ربع نهائي كأس بلجيكا",
     "quelle_url": "https://www.almountakhab.com/node/13233763",
@@ -25302,6 +25304,8 @@
       "20261207-0745-1-fb-feed",
       "20261207-0745-2-fb-feed",
       "20261207-0945-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17974266899960265",
+    "published_at": "2026-12-07T11:05:09.747074+00:00"
   }
 ]
