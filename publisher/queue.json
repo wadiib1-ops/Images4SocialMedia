@@ -25385,5 +25385,65 @@
     "status": "published",
     "meta_id": "18106863968051248",
     "published_at": "2026-12-07T12:15:03.068471+00:00"
+  },
+  {
+    "id": "20261207-1350-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261207-1350-1-fb.jpg",
+    "caption": "واصل المدافع المغربي نايف أكرد تألقه مع أولمبيك مارسيليا، بعدما اختير رجل المباراة للمرة الثانية على التوالي عقب الفوز على نيس بهدف دون رد في الدوري الفرنسي.\n\nوكان قد نال الجائزة نفسها في المباراة السابقة أمام أوكسير، وهو ما يعكس ثباته في قلب الدفاع بفضل قوته في الالتحامات وحسن تمركزه.\n\nهل ترون أكرد من أبرز المدافعين في الدوري الفرنسي حاليا؟\n\n#أكرد #مارسيليا #أسود_العالم",
+    "titel": "أكرد رجل المباراة للمرة الثانية توالياً مع مارسيليا",
+    "quelle_url": "https://www.almountakhab.com/node/16233777",
+    "status": "now"
+  },
+  {
+    "id": "20261207-1350-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261207-1350-1-ig.jpg",
+    "caption": "🔥 أكرد لا يتوقف عن التألق!\n\nرجل المباراة مرتين متتاليتين مع مارسيليا 💪 آخرها في الفوز على نيس بهدف نظيف، وقبلها أمام أوكسير.\n\nقوة في الالتحامات، تمركز جيد وقيادة للدفاع 🛡️\n\n#أكرد #نايف_أكرد #مارسيليا #الدوري_الفرنسي #أسود_العالم",
+    "titel": "أكرد رجل المباراة للمرة الثانية توالياً مع مارسيليا",
+    "quelle_url": "https://www.almountakhab.com/node/16233777",
+    "status": "now"
+  },
+  {
+    "id": "20261207-1350-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261207-1350-1-story-text.mp4",
+    "caption": "",
+    "titel": "أكرد رجل المباراة للمرة الثانية توالياً مع مارسيليا",
+    "quelle_url": "https://www.almountakhab.com/node/16233777",
+    "status": "now"
+  },
+  {
+    "id": "20261207-1350-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261207-1350-2-fb.jpg",
+    "caption": "ودع ستاندار لييج كأس بلجيكا بعد خسارته أمام لالوفيير في الأشواط الإضافية.\n\nوبرز المهاجم المغربي عدنان عبيد بتمريرة حاسمة لهدف التعادل في الدقيقة 55 سجله زميله ترويلي، وتألق في الشوط الثاني والأشواط الإضافية رغم بداية متواضعة.\n\nكيف تقيمون مستوى عدنان عبيد في هذه المباراة؟\n\n#عدنان_عبيد #ستاندار_لييج #كأس_بلجيكا",
+    "titel": "عبيد يصنع التعادل وستاندار لييج يودع كأس بلجيكا",
+    "quelle_url": "https://www.almountakhab.com/node/13233755",
+    "status": "now"
+  },
+  {
+    "id": "20261207-1350-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261207-1350-2-ig.jpg",
+    "caption": "⚽ عدنان عبيد يصنع هدف التعادل، لكن ستاندار لييج يخرج من كأس بلجيكا ❌\n\nتمريرة حاسمة في الدقيقة 55 وتألق في الشوط الثاني والأشواط الإضافية 💪 قبل أن يحسم لالوفيير المواجهة.\n\n#عدنان_عبيد #ستاندار_لييج #كأس_بلجيكا #أسود_العالم #المحترفون_المغاربة",
+    "titel": "عبيد يصنع التعادل وستاندار لييج يودع كأس بلجيكا",
+    "quelle_url": "https://www.almountakhab.com/node/13233755",
+    "status": "now"
+  },
+  {
+    "id": "20261207-1350-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261207-1350-2-story-text.mp4",
+    "caption": "",
+    "titel": "عبيد يصنع التعادل وستاندار لييج يودع كأس بلجيكا",
+    "quelle_url": "https://www.almountakhab.com/node/13233755",
+    "status": "now"
   }
 ]
