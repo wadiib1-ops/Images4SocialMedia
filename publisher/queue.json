@@ -25630,7 +25630,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-1810-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T17:07:25+00:00",
     "titel": "أكرد رجل المباراة مجددا مع مارسيليا، فحوصات الزمراوي، ووفاة سيندو لاعب رجاء بني ملال",
     "quelle_url": "https://www.almountakhab.com/node/16233777",
@@ -25641,7 +25641,9 @@
       "20261207-1555-2-fb-feed",
       "20261207-1750-1-fb-feed",
       "20261207-1750-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2086287692080199",
+    "published_at": "2026-12-07T17:07:39.838143+00:00"
   },
   {
     "id": "20261207-sammel-1810-ig-reel",
@@ -25649,7 +25651,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261207-sammel-1810-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-07T17:07:25+00:00",
     "titel": "أكرد رجل المباراة مجددا مع مارسيليا، فحوصات الزمراوي، ووفاة سيندو لاعب رجاء بني ملال",
     "quelle_url": "https://www.almountakhab.com/node/16233777",
@@ -25660,6 +25662,8 @@
       "20261207-1555-2-fb-feed",
       "20261207-1750-1-fb-feed",
       "20261207-1750-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18098854310674676",
+    "published_at": "2026-12-07T17:07:39.838143+00:00"
   }
 ]
