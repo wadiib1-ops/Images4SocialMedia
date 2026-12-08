@@ -26624,7 +26624,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261208-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T23:06:49+00:00",
     "titel": "مزراوي والعيناوي في دوري الأبطال، نيوكاسل يراقب الخنوس، وبوعدي يتألق أمام برشلونة",
     "quelle_url": "https://www.almountakhab.com/node/16233841",
@@ -26635,7 +26635,9 @@
       "20261208-1945-1-fb-feed",
       "20261208-1945-2-fb-feed",
       "20261208-2146-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1519050231288784",
+    "published_at": "2026-12-08T23:07:10.383828+00:00"
   },
   {
     "id": "20261208-sammel-2300-ig-reel",
@@ -26643,7 +26645,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261208-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T23:06:49+00:00",
     "titel": "مزراوي والعيناوي في دوري الأبطال، نيوكاسل يراقب الخنوس، وبوعدي يتألق أمام برشلونة",
     "quelle_url": "https://www.almountakhab.com/node/16233841",
@@ -26654,6 +26656,8 @@
       "20261208-1945-1-fb-feed",
       "20261208-1945-2-fb-feed",
       "20261208-2146-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18115328219574901",
+    "published_at": "2026-12-08T23:07:10.383828+00:00"
   }
 ]
