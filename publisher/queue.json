@@ -26366,7 +26366,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261208-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T17:04:39+00:00",
     "titel": "الزلزولي والشرط الجزائي، رين بين تامبوريه والركراكي، ومصير غونسالفيس مع الجيش الملكي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-07-23-51-584.html",
@@ -26377,7 +26377,9 @@
       "20261208-1745-1-fb-feed",
       "20261208-1348-2-fb-feed",
       "20261208-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1196825106108706",
+    "published_at": "2026-12-08T17:05:06.415739+00:00"
   },
   {
     "id": "20261208-sammel-1800-ig-reel",
@@ -26385,7 +26387,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261208-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-08T17:04:39+00:00",
     "titel": "الزلزولي والشرط الجزائي، رين بين تامبوريه والركراكي، ومصير غونسالفيس مع الجيش الملكي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-07-23-51-584.html",
@@ -26396,6 +26398,8 @@
       "20261208-1745-1-fb-feed",
       "20261208-1348-2-fb-feed",
       "20261208-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18228742408337831",
+    "published_at": "2026-12-08T17:05:06.415739+00:00"
   }
 ]
