@@ -27397,7 +27397,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T23:04:34+00:00",
     "titel": "حكيمي يساند إنريكي، بركان تسقط الجيش الملكي، والحرار يجدد مع الرجاء",
     "quelle_url": "https://www.hesport.com/%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d9%8a%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%8a%d8%a4%d9%83%d8%af-%d8%ab-463331.html",
@@ -27408,7 +27408,9 @@
       "20261209-1945-2-fb-feed",
       "20261209-2150-2-fb-feed",
       "20261209-2350-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1752590726208896",
+    "published_at": "2026-12-09T23:04:48.145461+00:00"
   },
   {
     "id": "20261209-sammel-2300-ig-reel",
@@ -27416,7 +27418,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-09T23:04:34+00:00",
     "titel": "حكيمي يساند إنريكي، بركان تسقط الجيش الملكي، والحرار يجدد مع الرجاء",
     "quelle_url": "https://www.hesport.com/%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d9%8a%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%8a%d8%a4%d9%83%d8%af-%d8%ab-463331.html",
@@ -27427,6 +27429,8 @@
       "20261209-1945-2-fb-feed",
       "20261209-2150-2-fb-feed",
       "20261209-2350-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18043105286849514",
+    "published_at": "2026-12-09T23:04:48.145461+00:00"
   }
 ]
