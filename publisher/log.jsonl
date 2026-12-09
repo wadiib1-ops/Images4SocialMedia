@@ -4683,3 +4683,10 @@
 {"zeit": "09.12.2026 21:51:09", "aktion": "veröffentlicht", "beitrag": "20261209-2150-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17919192840498892"}
 {"zeit": "09.12.2026 21:52:33", "aktion": "veröffentlicht", "beitrag": "20261209-2150-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18155829982553284"}
 {"zeit": "09.12.2026 21:52:33", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2132 Einträge geprüft"}
+{"zeit": "09.12.2026 23:52:26", "aktion": "veröffentlicht", "beitrag": "20261209-2350-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122227864550577271"}
+{"zeit": "09.12.2026 23:52:36", "aktion": "veröffentlicht", "beitrag": "20261209-2350-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18103072820558706"}
+{"zeit": "09.12.2026 23:53:11", "aktion": "veröffentlicht", "beitrag": "20261209-2350-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18010980801009240"}
+{"zeit": "09.12.2026 23:53:14", "aktion": "veröffentlicht", "beitrag": "20261209-2350-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122227864682577271"}
+{"zeit": "09.12.2026 23:53:28", "aktion": "veröffentlicht", "beitrag": "20261209-2350-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18645041206028557"}
+{"zeit": "09.12.2026 23:54:26", "aktion": "fehlgeschlagen", "beitrag": "20261209-2350-2-ig-story", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 500: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"}
+{"zeit": "09.12.2026 23:54:26", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2138 Einträge geprüft"}
