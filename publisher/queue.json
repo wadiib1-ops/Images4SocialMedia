@@ -27390,5 +27390,43 @@
     "titel": "بنطيب يغيب عن أندرلخت لمدة تصل إلى أربعة أشهر",
     "quelle_url": "https://www.almountakhab.com/node/13233880",
     "error": "RuntimeError: Meta-Fehler HTTP 500: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
+  },
+  {
+    "id": "20261209-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T23:04:34+00:00",
+    "titel": "حكيمي يساند إنريكي، بركان تسقط الجيش الملكي، والحرار يجدد مع الرجاء",
+    "quelle_url": "https://www.hesport.com/%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d9%8a%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%8a%d8%a4%d9%83%d8%af-%d8%ab-463331.html",
+    "feed_ids": [
+      "20261209-2150-1-fb-feed",
+      "20261209-2350-1-fb-feed",
+      "20261209-1945-1-fb-feed",
+      "20261209-1945-2-fb-feed",
+      "20261209-2150-2-fb-feed",
+      "20261209-2350-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261209-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T23:04:34+00:00",
+    "titel": "حكيمي يساند إنريكي، بركان تسقط الجيش الملكي، والحرار يجدد مع الرجاء",
+    "quelle_url": "https://www.hesport.com/%d8%ad%d9%83%d9%8a%d9%85%d9%8a-%d9%8a%d8%af%d8%a7%d9%81%d8%b9-%d8%b9%d9%86-%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d9%86%d8%b1%d9%8a%d9%83%d9%8a-%d9%88%d9%8a%d8%a4%d9%83%d8%af-%d8%ab-463331.html",
+    "feed_ids": [
+      "20261209-2150-1-fb-feed",
+      "20261209-2350-1-fb-feed",
+      "20261209-1945-1-fb-feed",
+      "20261209-1945-2-fb-feed",
+      "20261209-2150-2-fb-feed",
+      "20261209-2350-2-fb-feed"
+    ]
   }
 ]
