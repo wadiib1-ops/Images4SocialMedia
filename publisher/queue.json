@@ -26875,5 +26875,43 @@
     "status": "published",
     "meta_id": "18345138589274200",
     "published_at": "2026-12-09T10:49:51.673652+00:00"
+  },
+  {
+    "id": "20261209-sammel-1100-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T11:05:29+00:00",
+    "titel": "حكيمي يقود باريس أمام أستون فيلا، غضب في رحلة الرجاء، وكوكاكولا تعود راعيا للمنتخبات",
+    "quelle_url": "https://www.almountakhab.com/node/16233842",
+    "feed_ids": [
+      "20261209-0750-1-fb-feed",
+      "20261209-0946-1-fb-feed",
+      "20261209-1146-1-fb-feed",
+      "20261209-0750-2-fb-feed",
+      "20261209-1146-2-fb-feed",
+      "20261209-0946-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261209-sammel-1100-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T11:05:29+00:00",
+    "titel": "حكيمي يقود باريس أمام أستون فيلا، غضب في رحلة الرجاء، وكوكاكولا تعود راعيا للمنتخبات",
+    "quelle_url": "https://www.almountakhab.com/node/16233842",
+    "feed_ids": [
+      "20261209-0750-1-fb-feed",
+      "20261209-0946-1-fb-feed",
+      "20261209-1146-1-fb-feed",
+      "20261209-0750-2-fb-feed",
+      "20261209-1146-2-fb-feed",
+      "20261209-0946-2-fb-feed"
+    ]
   }
 ]
