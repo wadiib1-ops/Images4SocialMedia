@@ -27133,5 +27133,43 @@
     "status": "published",
     "meta_id": "18105715592378131",
     "published_at": "2026-12-09T16:51:31.773425+00:00"
+  },
+  {
+    "id": "20261209-sammel-1900-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-1900-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T17:05:58+00:00",
+    "titel": "تكريم منتخب قصار القامة، هدية الهلال لبونو، وأمرابط يشيد ببونيدا ووزان",
+    "quelle_url": "https://www.almountakhab.com/node/13233854",
+    "feed_ids": [
+      "20261209-1800-1-fb-feed",
+      "20261209-1400-1-fb-feed",
+      "20261209-1600-1-fb-feed",
+      "20261209-1600-2-fb-feed",
+      "20261209-1400-2-fb-feed",
+      "20261209-1800-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261209-sammel-1900-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261209-sammel-1900-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-09T17:05:58+00:00",
+    "titel": "تكريم منتخب قصار القامة، هدية الهلال لبونو، وأمرابط يشيد ببونيدا ووزان",
+    "quelle_url": "https://www.almountakhab.com/node/13233854",
+    "feed_ids": [
+      "20261209-1800-1-fb-feed",
+      "20261209-1400-1-fb-feed",
+      "20261209-1600-1-fb-feed",
+      "20261209-1600-2-fb-feed",
+      "20261209-1400-2-fb-feed",
+      "20261209-1800-2-fb-feed"
+    ]
   }
 ]
