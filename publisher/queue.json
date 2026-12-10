@@ -28171,7 +28171,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-2345-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T23:06:23+00:00",
     "titel": "الركراكي يقترب من رين، معمر يسجل أمام هوفنهايم، والعصبة تشتكي الوادني",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-21-06-81.html",
@@ -28182,7 +28182,9 @@
       "20261210-1940-1-fb-feed",
       "20261210-2155-2-fb-feed",
       "20261210-1940-2-fb-feed"
-    ]
+    ],
+    "meta_id": "3634463956725958",
+    "published_at": "2026-12-10T23:06:37.133546+00:00"
   },
   {
     "id": "20261210-sammel-2345-ig-reel",
@@ -28190,7 +28192,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-2345-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T23:06:23+00:00",
     "titel": "الركراكي يقترب من رين، معمر يسجل أمام هوفنهايم، والعصبة تشتكي الوادني",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-21-06-81.html",
@@ -28201,6 +28203,8 @@
       "20261210-1940-1-fb-feed",
       "20261210-2155-2-fb-feed",
       "20261210-1940-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17984225820141071",
+    "published_at": "2026-12-10T23:06:37.133546+00:00"
   }
 ]
