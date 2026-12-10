@@ -27913,7 +27913,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-1701-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T17:05:40+00:00",
     "titel": "أكرد يكشف حقيقة صفقة سوسيداد، زابيري السحلية يبهر مدربه، ورحيمي يعود إلى تداريب العين",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-12-55-595.html",
@@ -27924,7 +27924,9 @@
       "20261210-1500-1-fb-feed",
       "20261210-1745-2-fb-feed",
       "20261210-1345-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1160877603012001",
+    "published_at": "2026-12-10T17:06:00.182469+00:00"
   },
   {
     "id": "20261210-sammel-1701-ig-reel",
@@ -27932,7 +27934,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-1701-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T17:05:40+00:00",
     "titel": "أكرد يكشف حقيقة صفقة سوسيداد، زابيري السحلية يبهر مدربه، ورحيمي يعود إلى تداريب العين",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-12-55-595.html",
@@ -27943,6 +27945,8 @@
       "20261210-1500-1-fb-feed",
       "20261210-1745-2-fb-feed",
       "20261210-1345-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18126219173060254",
+    "published_at": "2026-12-10T17:06:00.182469+00:00"
   }
 ]
