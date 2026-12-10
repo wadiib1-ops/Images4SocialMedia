@@ -27655,7 +27655,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T11:04:49+00:00",
     "titel": "أسود القاعة يكتسحون الكويت، الزلزولي يتألق مع بيتيس، وجسيم يحلم بالكرة الذهبية",
     "quelle_url": "https://www.elbotola.com/article/2026-12-09-19-36-629.html",
@@ -27666,7 +27666,9 @@
       "20261210-0945-1-fb-feed",
       "20261210-1145-1-fb-feed",
       "20261210-1145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1146388048173090",
+    "published_at": "2026-12-10T11:05:06.786783+00:00"
   },
   {
     "id": "20261210-sammel-1100-ig-reel",
@@ -27674,7 +27676,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261210-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-10T11:04:49+00:00",
     "titel": "أسود القاعة يكتسحون الكويت، الزلزولي يتألق مع بيتيس، وجسيم يحلم بالكرة الذهبية",
     "quelle_url": "https://www.elbotola.com/article/2026-12-09-19-36-629.html",
@@ -27685,6 +27687,8 @@
       "20261210-0945-1-fb-feed",
       "20261210-1145-1-fb-feed",
       "20261210-1145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18659755336053789",
+    "published_at": "2026-12-10T11:05:06.786783+00:00"
   }
 ]
