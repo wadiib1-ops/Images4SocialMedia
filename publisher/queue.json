@@ -29068,7 +29068,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T23:05:56+00:00",
     "titel": "لبؤات الأطلس تعرف منافساتها في المونديال، الكوكب يتصدر، وعودة العلالي بقناع واق",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%84%d9%84%d8%b3%d9%8a%d8%af%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7-2-463525.html",
@@ -29079,7 +29079,9 @@
       "20261211-2135-2-fb-feed",
       "20261211-2335-2-fb-feed",
       "20261211-1935-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1504173135146925",
+    "published_at": "2026-12-11T23:07:31.198021+00:00"
   },
   {
     "id": "20261211-sammel-2300-ig-reel",
@@ -29087,7 +29089,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T23:05:56+00:00",
     "titel": "لبؤات الأطلس تعرف منافساتها في المونديال، الكوكب يتصدر، وعودة العلالي بقناع واق",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%84%d9%84%d8%b3%d9%8a%d8%af%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7-2-463525.html",
@@ -29098,6 +29100,8 @@
       "20261211-2135-2-fb-feed",
       "20261211-2335-2-fb-feed",
       "20261211-1935-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17958282699083011",
+    "published_at": "2026-12-11T23:07:31.198021+00:00"
   }
 ]
