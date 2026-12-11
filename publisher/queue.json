@@ -28283,7 +28283,8 @@
     "caption": "سجّل الدولي المغربي أمين عدلي هدفاً برأسية في الدقيقة 40 لصالح بورنموث أمام فيكتوريا بلزن التشيكي، ضمن الجولة السادسة من الدوري الأوروبي.\n\nلكن الفرحة لم تكتمل، إذ اكتشف اللاعب بعد الهدف أن جزءاً من أحد أسنانه انكسر خلال اللقطة.\n\nوخسر بورنموث اللقاء بثلاثة أهداف مقابل هدفين، بعدما عدّل الضيوف النتيجة في الدقيقة 46 وأضافوا الهدف الثالث في الدقيقة 66.\n\nكيف تقيّمون مردود عدلي مع بورنموث هذا الموسم؟\n\n#عدلي #بورنموث #الدوري_الأوروبي",
     "titel": "عدلي يسجل برأسية ويغادر بسن مكسور في خسارة بورنموث",
     "quelle_url": "https://www.hespress.com/أمين-عدلي-يسجل-ويغادر-بسن-مكسور-1853949.html",
-    "status": "now"
+    "status": "failed",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AbvegXm6riggW473NpQ4O7H\"}}"
   },
   {
     "id": "20261211-0745r-1-ig-feed",
@@ -28293,7 +28294,8 @@
     "caption": "⚽ هدف برأسية وثمنٌ غير متوقع!\n\nأمين عدلي يعيد التقدم لبورنموث في الدقيقة 40 أمام فيكتوريا بلزن، ثم يكتشف أن سنّاً من أسنانه تكسّرت أثناء الهدف 😬\n\nورغم ذلك سقط بورنموث بنتيجة 3-2 في الجولة السادسة من الدوري الأوروبي 🏟️\n\nهل يستحق عدلي مكاناً ثابتاً في تشكيلة بورنموث؟\n\n#أمين_عدلي #بورنموث #الدوري_الأوروبي #المحترفون_المغاربة #كرة_القدم_المغربية",
     "titel": "عدلي يسجل برأسية ويغادر بسن مكسور في خسارة بورنموث",
     "quelle_url": "https://www.hespress.com/أمين-عدلي-يسجل-ويغادر-بسن-مكسور-1853949.html",
-    "status": "now"
+    "status": "failed",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-0745-1-ed.jpg.Weitere Informationen findest du im Abschnitt „Einschränkungen“ in unserer Entwicklerdokumentation: https://developers.facebook.co"
   },
   {
     "id": "20261211-0745r-2-fb-feed",
@@ -28303,7 +28305,8 @@
     "caption": "تحدث الدولي المغربي نصير مزراوي، مدافع مانشستر يونايتد، عن جوانب من حياته الشخصية في تصريح للموقع الرسمي للنادي.\n\nوقال إن تلاوة القرآن الكريم تساعده على الابتعاد عن ضغوط الحياة، وإنه يخصص لها جزءاً كبيراً من وقته.\n\nوأوضح أن والديه حرصا على أن يتابع دراسته إلى جانب كرة القدم، لأنهما أدركا صعوبة الوصول إلى الاحتراف.\n\nواعتبر أن نجاحات المغرب الأخيرة جعلت حمل قميص المنتخب أكثر جاذبية للاعبين الشباب.\n\nما تقييمكم لدور الأسرة في مسيرة اللاعبين الشباب؟\n\n#مزراوي #مانشستر_يونايتد #أسود_الأطلس",
     "titel": "مزراوي: تلاوة القرآن تساعدني على الابتعاد عن ضغوط الحياة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-20-49-207.html",
-    "status": "now"
+    "status": "failed",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AUwPezdOLtcWGpZ38lwSRG6\"}}"
   },
   {
     "id": "20261211-0745r-2-ig-feed",
@@ -28313,6 +28316,7 @@
     "caption": "🌟 وراء النجم قصة والدين وإيمان!\n\nنصير مزراوي يكشف أن تلاوة القرآن تبعده عن ضغوط الحياة، وأنه يخصص لها جزءاً كبيراً من وقته 📖\n\nويؤكد أن والديه أصرّا على إكمال دراسته مع كرة القدم، لأن الوصول إلى الاحتراف صعب 🎓\n\nويرى أن نجاحات المغرب جعلت قميص المنتخب أكثر جاذبية للشباب 🦁\n\nهل تدعمون فكرة الجمع بين الدراسة وكرة القدم للاعبين الشباب؟\n\n#مزراوي #مانشستر_يونايتد #أسود_الأطلس #المحترفون_المغاربة #كرة_القدم_المغربية",
     "titel": "مزراوي: تلاوة القرآن تساعدني على الابتعاد عن ضغوط الحياة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-20-49-207.html",
-    "status": "now"
+    "status": "failed",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-0745-2-ed.jpg.Weitere Informationen findest du im Abschnitt „Einschränkungen“ in unserer Entwicklerdokumentation: https://developers.facebook.co"
   }
 ]
