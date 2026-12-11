@@ -28318,5 +28318,65 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-20-49-207.html",
     "status": "failed",
     "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-0745-2-ed.jpg.Weitere Informationen findest du im Abschnitt „Einschränkungen“ in unserer Entwicklerdokumentation: https://developers.facebook.co"
+  },
+  {
+    "id": "20261211-1000-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-1000-1-fb.jpg",
+    "caption": "أوباميانغ يشيد بأشرف حكيمي ويرى أنه يستحق جائزة أفضل لاعب في إفريقيا ⭐\n\nالمهاجم الغابوني وصف المدافع المغربي بأنه أحد أفضل اللاعبين في مركزه، وقال إنه يقدم مستويات رائعة وإنه شخص جيد أيضا.\n\nوأعرب عن سعادته بتتويجه بالجائزة للمرة الثانية على التوالي، مؤكدا أن اللقب من حقه رغم الموسم الرائع الذي قدمه منافس آخر.\n\nوتذكر أول مواجهة جمعته بحكيمي، وكانت بين منتخبي الغابون والمغرب.\n\nهل تتفقون مع رأي أوباميانغ؟\n\n#حكيمي #أسود_الأطلس #كرة_القدم_المغربية",
+    "titel": "أوباميانغ: حكيمي أحد أفضل اللاعبين في مركزه ويستحق جائزة أفضل لاعب في إفريقيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-19-37-722.html",
+    "status": "now"
+  },
+  {
+    "id": "20261211-1000-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-1000-1-ig.jpg",
+    "caption": "تصريح لافت من نجم غابوني عن حكيمي 🦁\n\nأوباميانغ يعتبر أن أشرف حكيمي من أبرز اللاعبين في مركزه، ويقول إنه يستحق لقب أفضل لاعب في إفريقيا للمرة الثانية تواليا 🏆\n\nويضيف أنه يعرفه من خلال مواجهات السنوات الماضية، وأن أولاها جمعت منتخبي الغابون والمغرب ⚽\n\nهل يستحق حكيمي اللقب مجددا؟\n\n#حكيمي #أشرف_حكيمي #أسود_الأطلس #باريس_سان_جيرمان #المحترفون_المغاربة",
+    "titel": "أوباميانغ: حكيمي أحد أفضل اللاعبين في مركزه ويستحق جائزة أفضل لاعب في إفريقيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-19-37-722.html",
+    "status": "now"
+  },
+  {
+    "id": "20261211-1000-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261211-1000-1-story-text.mp4",
+    "caption": "",
+    "titel": "أوباميانغ: حكيمي أحد أفضل اللاعبين في مركزه ويستحق جائزة أفضل لاعب في إفريقيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-19-37-722.html",
+    "status": "now"
+  },
+  {
+    "id": "20261211-1000-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-1000-2-fb.jpg",
+    "caption": "ملعب مولاي رشيد بالدار البيضاء يحتضن مواجهة أمل تيزنيت ونهضة الزمامرة 🏟️\n\nيستقبل اتحاد أمل تيزنيت ضيفه نهضة الزمامرة يوم السبت على الساعة الرابعة عصرا، لحساب الجولة العاشرة من البطولة الاحترافية.\n\nواختير ملعب مولاي رشيد بسبب الصعوبات التي يواجهها الفريق منذ بداية الموسم، إذ لا يتوفر على ملعب يستجيب لشروط احتضان مباريات البطولة.\n\nهل يؤثر غياب ملعب خاص على نتائج الفريق؟\n\n#البطولة_الاحترافية #أمل_تيزنيت #نهضة_الزمامرة",
+    "titel": "ملعب مولاي رشيد بالدار البيضاء يستضيف مباراة أمل تيزنيت ونهضة الزمامرة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-21-29-965.html",
+    "status": "now"
+  },
+  {
+    "id": "20261211-1000-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261211-1000-2-ig.jpg",
+    "caption": "مباراة بعيدة عن تيزنيت في الجولة العاشرة 🏟️\n\nأمل تيزنيت يستقبل نهضة الزمامرة بملعب مولاي رشيد بالدار البيضاء، يوم السبت على الرابعة عصرا ⏰\n\nالسبب أن الفريق لا يملك منذ بداية الموسم ملعبا يطابق شروط البطولة الاحترافية 📋\n\nكيف ترون وضع الأندية التي تفتقر إلى ملعب خاص؟\n\n#البطولة_الاحترافية #أمل_تيزنيت #نهضة_الزمامرة #الكرة_المغربية #البطولة_برو",
+    "titel": "ملعب مولاي رشيد بالدار البيضاء يستضيف مباراة أمل تيزنيت ونهضة الزمامرة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-21-29-965.html",
+    "status": "now"
+  },
+  {
+    "id": "20261211-1000-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261211-1000-2-story-text.mp4",
+    "caption": "",
+    "titel": "ملعب مولاي رشيد بالدار البيضاء يستضيف مباراة أمل تيزنيت ونهضة الزمامرة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-10-21-29-965.html",
+    "status": "now"
   }
 ]
