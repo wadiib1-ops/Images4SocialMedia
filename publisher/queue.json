@@ -28509,7 +28509,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T11:05:38+00:00",
     "titel": "أوباميانغ يشيد بحكيمي، عدلي يسجل بسن مكسور، وملعب مولاي عبد الله يتوج بجائزة فرساي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-19-37-722.html",
@@ -28522,7 +28522,9 @@
       "20261211-1000-2-fb-feed",
       "20261211-0745r-1-fb-feed",
       "20261211-0745r-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1136777362564632",
+    "published_at": "2026-12-11T11:05:52.230765+00:00"
   },
   {
     "id": "20261211-sammel-1100-ig-reel",
@@ -28530,7 +28532,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-11T11:05:38+00:00",
     "titel": "أوباميانغ يشيد بحكيمي، عدلي يسجل بسن مكسور، وملعب مولاي عبد الله يتوج بجائزة فرساي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-10-19-37-722.html",
@@ -28543,6 +28545,8 @@
       "20261211-1000-2-fb-feed",
       "20261211-0745r-1-fb-feed",
       "20261211-0745r-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18099641585677896",
+    "published_at": "2026-12-11T11:05:52.230765+00:00"
   }
 ]
