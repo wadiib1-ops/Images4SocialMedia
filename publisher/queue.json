@@ -28803,5 +28803,43 @@
     "status": "published",
     "meta_id": "18006287057800156",
     "published_at": "2026-12-11T16:40:22.795918+00:00"
+  },
+  {
+    "id": "20261211-sammel-1750-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-1750-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-11T17:06:32+00:00",
+    "titel": "أسود القاعة خامس العالم، كسر يبعد أوفقير، والرجاء يعين عبوب مديرا رياضيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-11-13-49-520.html",
+    "feed_ids": [
+      "20261211-1535-1-fb-feed",
+      "20261211-1355-1-fb-feed",
+      "20261211-1535-2-fb-feed",
+      "20261211-1740-1-fb-feed",
+      "20261211-1740-2-fb-feed",
+      "20261211-1355-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261211-sammel-1750-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261211-sammel-1750-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-11T17:06:32+00:00",
+    "titel": "أسود القاعة خامس العالم، كسر يبعد أوفقير، والرجاء يعين عبوب مديرا رياضيا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-11-13-49-520.html",
+    "feed_ids": [
+      "20261211-1535-1-fb-feed",
+      "20261211-1355-1-fb-feed",
+      "20261211-1535-2-fb-feed",
+      "20261211-1740-1-fb-feed",
+      "20261211-1740-2-fb-feed",
+      "20261211-1355-2-fb-feed"
+    ]
   }
 ]
