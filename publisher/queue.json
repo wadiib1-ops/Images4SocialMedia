@@ -28462,5 +28462,39 @@
     "quelle_url": "https://lematin.ma/sports/le-stade-prince-moulay-abdellah-gagne-prix-versailles-darchitecture-unesco/380480",
     "meta_id": "18113039909627941",
     "published_at": "2026-12-11T10:38:50.883486+00:00"
+  },
+  {
+    "id": "20261211-1145-botola-v10-fb-feed",
+    "platform": "facebook",
+    "type": "video",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde10.mp4",
+    "caption": "🔥 برنامج الجولة 10 من البطولة الاحترافية إنوي\n📅 من 11 إلى 13 دجنبر 2026 (بتوقيت المغرب)\n\nالجمعة 11 دجنبر\n⚽ 18:00 الكوكب المراكشي × المغرب التطواني\n⚽ 20:00 وداد تمارة × الفتح الرباطي\n\nالسبت 12 دجنبر\n⚽ 16:00 أمل تيزنيت × نهضة الزمامرة\n⚽ 18:00 الدفاع الحسني الجديدي × حسنية أكادير\n⚽ 20:00 النادي المكناسي × الرجاء الرياضي\n\nالأحد 13 دجنبر\n⚽ 16:00 اتحاد طنجة × نهضة بركان\n⚽ 18:00 الوداد الرياضي × المغرب الفاسي\n⚽ 20:00 اتحاد تواركة × الجيش الملكي\n\n💬 من سيفوز في قمة الوداد الرياضي والمغرب الفاسي؟ شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "برنامج الجولة 10 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.almountakhab.com/node/13233898",
+    "runde": 10
+  },
+  {
+    "id": "20261211-1145-botola-v10-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde10.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261211-1145-b1v.jpg",
+    "caption": "🔥 برنامج الجولة 10 من البطولة الاحترافية إنوي\n📅 من 11 إلى 13 دجنبر 2026 (بتوقيت المغرب)\n\nالجمعة 11 دجنبر\n⚽ 18:00 الكوكب المراكشي × المغرب التطواني\n⚽ 20:00 وداد تمارة × الفتح الرباطي\n\nالسبت 12 دجنبر\n⚽ 16:00 أمل تيزنيت × نهضة الزمامرة\n⚽ 18:00 الدفاع الحسني الجديدي × حسنية أكادير\n⚽ 20:00 النادي المكناسي × الرجاء الرياضي\n\nالأحد 13 دجنبر\n⚽ 16:00 اتحاد طنجة × نهضة بركان\n⚽ 18:00 الوداد الرياضي × المغرب الفاسي\n⚽ 20:00 اتحاد تواركة × الجيش الملكي\n\n💬 من سيفوز في قمة الوداد الرياضي والمغرب الفاسي؟ شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية #الدوري_المغربي #Botola",
+    "status": "now",
+    "titel": "برنامج الجولة 10 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.almountakhab.com/node/13233898",
+    "runde": 10
+  },
+  {
+    "id": "20261211-1150-botola-v10-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde10-story.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "برنامج الجولة 10 من البطولة الاحترافية إنوي",
+    "quelle_url": "https://www.almountakhab.com/node/13233898",
+    "runde": 10
   }
 ]
