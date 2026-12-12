@@ -29834,5 +29834,43 @@
     "status": "published",
     "meta_id": "18024919532957478",
     "published_at": "2026-12-12T22:43:04.252683+00:00"
+  },
+  {
+    "id": "20261212-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-12T23:06:15+00:00",
+    "titel": "لقجع لولاية رابعة، المكناسي يطيح بالرجاء، وأهداف رحيمي والزابيري",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-12-17-37-237.html",
+    "feed_ids": [
+      "20261212-1945-1-fb-feed",
+      "20261212-2358-1-fb-feed",
+      "20261212-1945-2-fb-feed",
+      "20261212-2134-1-fb-feed",
+      "20261212-2134-2-fb-feed",
+      "20261212-2358-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261212-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-12T23:06:15+00:00",
+    "titel": "لقجع لولاية رابعة، المكناسي يطيح بالرجاء، وأهداف رحيمي والزابيري",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-12-17-37-237.html",
+    "feed_ids": [
+      "20261212-1945-1-fb-feed",
+      "20261212-2358-1-fb-feed",
+      "20261212-1945-2-fb-feed",
+      "20261212-2134-1-fb-feed",
+      "20261212-2134-2-fb-feed",
+      "20261212-2358-2-fb-feed"
+    ]
   }
 ]
