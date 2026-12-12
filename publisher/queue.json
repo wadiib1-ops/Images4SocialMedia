@@ -29577,5 +29577,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-12-15-14-982.html",
     "meta_id": "17942151573409327",
     "published_at": "2026-12-12T16:39:01.609436+00:00"
+  },
+  {
+    "id": "20261212-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-12T17:05:55+00:00",
+    "titel": "الخنوس يهز الشباك، ثنائية لشاعر، وأرسنال يراقب الزلزولي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-12-16-30-726.html",
+    "feed_ids": [
+      "20261212-1745-1-fb-feed",
+      "20261212-1745-2-fb-feed",
+      "20261212-1540-1-fb-feed",
+      "20261212-1540-2-fb-feed",
+      "20261212-1335-1-fb-feed",
+      "20261212-1335-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261212-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-12T17:05:55+00:00",
+    "titel": "الخنوس يهز الشباك، ثنائية لشاعر، وأرسنال يراقب الزلزولي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-12-16-30-726.html",
+    "feed_ids": [
+      "20261212-1745-1-fb-feed",
+      "20261212-1745-2-fb-feed",
+      "20261212-1540-1-fb-feed",
+      "20261212-1540-2-fb-feed",
+      "20261212-1335-1-fb-feed",
+      "20261212-1335-2-fb-feed"
+    ]
   }
 ]
