@@ -29326,7 +29326,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-12T11:05:32+00:00",
     "titel": "الركراكي إلى رين، حبرون يختار أمريكا، وتعادل مثير في ديربي الرباط",
     "quelle_url": "https://www.almountakhab.com/node/16233929",
@@ -29337,7 +29337,9 @@
       "20261212-0936-2-fb-feed",
       "20261212-1143-1-fb-feed",
       "20261212-1143-2-fb-feed"
-    ]
+    ],
+    "meta_id": "4544279789220245",
+    "published_at": "2026-12-12T11:05:55.765610+00:00"
   },
   {
     "id": "20261212-sammel-1100-ig-reel",
@@ -29345,7 +29347,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261212-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-12T11:05:32+00:00",
     "titel": "الركراكي إلى رين، حبرون يختار أمريكا، وتعادل مثير في ديربي الرباط",
     "quelle_url": "https://www.almountakhab.com/node/16233929",
@@ -29356,6 +29358,8 @@
       "20261212-0936-2-fb-feed",
       "20261212-1143-1-fb-feed",
       "20261212-1143-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18073557971791600",
+    "published_at": "2026-12-12T11:05:55.765610+00:00"
   }
 ]
