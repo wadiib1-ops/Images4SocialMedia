@@ -30582,5 +30582,41 @@
     "quelle_url": "https://www.hibazoom.com/article-220607/",
     "meta_id": "18106130444555396",
     "published_at": "2026-12-13T22:38:40.329204+00:00"
+  },
+  {
+    "id": "20261213-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-13T23:07:28+00:00",
+    "titel": "تعادل الوداد والماص، فوز قاتل للجيش الملكي، وثلاثية بركان في طنجة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-13-20-11-958.html",
+    "feed_ids": [
+      "20261213-2145-1-fb-feed",
+      "20261213-2345-1-fb-feed",
+      "20261213-2145-2-fb-feed",
+      "20261213-1945-1-fb-feed",
+      "20261213-1945-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261213-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-13T23:07:28+00:00",
+    "titel": "تعادل الوداد والماص، فوز قاتل للجيش الملكي، وثلاثية بركان في طنجة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-13-20-11-958.html",
+    "feed_ids": [
+      "20261213-2145-1-fb-feed",
+      "20261213-2345-1-fb-feed",
+      "20261213-2145-2-fb-feed",
+      "20261213-1945-1-fb-feed",
+      "20261213-1945-2-fb-feed"
+    ]
   }
 ]
