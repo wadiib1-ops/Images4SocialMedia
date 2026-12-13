@@ -30367,7 +30367,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T17:05:04+00:00",
     "titel": "تتويج وادو مع أورلاندو بيراتس، أكرد باق في مارسيليا، وخرجة رئيسا للجنة المحترفين",
     "quelle_url": "https://ar.sport.le360.ma/football/autres-championnats/CMJLA5BKENA65E7EKA5IWLPAGI/",
@@ -30378,7 +30378,9 @@
       "20261213-1337-2-fb-feed",
       "20261213-1534-2-fb-feed",
       "20261213-1738-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1514027770633805",
+    "published_at": "2026-12-13T17:05:22.517294+00:00"
   },
   {
     "id": "20261213-sammel-1700-ig-reel",
@@ -30386,7 +30388,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T17:05:04+00:00",
     "titel": "تتويج وادو مع أورلاندو بيراتس، أكرد باق في مارسيليا، وخرجة رئيسا للجنة المحترفين",
     "quelle_url": "https://ar.sport.le360.ma/football/autres-championnats/CMJLA5BKENA65E7EKA5IWLPAGI/",
@@ -30397,6 +30399,8 @@
       "20261213-1337-2-fb-feed",
       "20261213-1534-2-fb-feed",
       "20261213-1738-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17978881746152717",
+    "published_at": "2026-12-13T17:05:22.517294+00:00"
   }
 ]
