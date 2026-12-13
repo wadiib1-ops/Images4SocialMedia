@@ -30099,7 +30099,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T11:06:42+00:00",
     "titel": "لبؤات الأطلس في المونديال، هدف الوزاني، وصلاح يقود أنتويرب للتعادل",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%81%d9%8a%d9%81%d8%a7-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7-463650.html",
@@ -30110,7 +30110,9 @@
       "20261213-0936-2-fb-feed",
       "20261213-1140-1-fb-feed",
       "20261213-1140-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1855699592330343",
+    "published_at": "2026-12-13T11:07:12.022536+00:00"
   },
   {
     "id": "20261213-sammel-1100-ig-reel",
@@ -30118,7 +30120,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T11:06:42+00:00",
     "titel": "لبؤات الأطلس في المونديال، هدف الوزاني، وصلاح يقود أنتويرب للتعادل",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%81%d9%8a%d9%81%d8%a7-%d9%8a%d9%83%d8%b4%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7-463650.html",
@@ -30129,6 +30131,8 @@
       "20261213-0936-2-fb-feed",
       "20261213-1140-1-fb-feed",
       "20261213-1140-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17921502954540041",
+    "published_at": "2026-12-13T11:07:12.022536+00:00"
   }
 ]
