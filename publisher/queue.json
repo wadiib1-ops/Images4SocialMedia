@@ -30553,9 +30553,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261213-2345-1-fb.jpg",
     "caption": "الجيش الملكي يخرج بانتصار ثمين من مواجهة الاتحاد الرياضي التوركي، بهدف دون رد، مساء الأحد بملعب المدينة في الرباط، ضمن ختام الجولة العاشرة من البطولة الاحترافية.\n\nالشوط الأول انتهى بالتعادل السلبي، وتواصلت المحاولات من الجانبين في الشوط الثاني دون فعالية كبيرة أمام المرمى.\n\nومع اقتراب صافرة النهاية، جاء هدف الحسم في الوقت بدل الضائع بعدما سجل آدم شاكر بالخطأ في مرماه، ليمنح الفريق العسكري ثلاث نقاط مهمة.\n\nهل ترون أن الجيش الملكي استحق الفوز في هذه المباراة؟\n\n#البطولة_الاحترافية #الجيش_الملكي #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "الجيش الملكي يتغلب على تواركة بهدف قاتل في الوقت بدل الضائع",
-    "quelle_url": "https://www.hibazoom.com/article-220607/"
+    "quelle_url": "https://www.hibazoom.com/article-220607/",
+    "meta_id": "122228327648577271",
+    "published_at": "2026-12-13T22:38:40.329204+00:00"
   },
   {
     "id": "20261213-2345-1-ig-feed",
@@ -30563,9 +30565,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261213-2345-1-ig.jpg",
     "caption": "⚽ هدف في الأنفاس الأخيرة يحسم المواجهة!\n\nالجيش الملكي يتغلب على اتحاد تواركة بهدف نظيف في ملعب المدينة بالرباط، بعد شوط أول سلبي ومحاولات كثيرة بلا نجاعة.\n\nالحسم جاء في الوقت بدل الضائع عبر هدف بالخطأ سجله آدم شاكر في مرماه 🔥\n\nثلاث نقاط ثمينة للفريق العسكري في ختام الجولة العاشرة 💪\n\n#الجيش_الملكي #البطولة_الاحترافية #اتحاد_تواركة #كرة_القدم_المغربية #المغرب",
-    "status": "now",
+    "status": "published",
     "titel": "الجيش الملكي يتغلب على تواركة بهدف قاتل في الوقت بدل الضائع",
-    "quelle_url": "https://www.hibazoom.com/article-220607/"
+    "quelle_url": "https://www.hibazoom.com/article-220607/",
+    "meta_id": "18119914004160741",
+    "published_at": "2026-12-13T22:38:40.329204+00:00"
   },
   {
     "id": "20261213-2345-1-ig-story",
@@ -30573,8 +30577,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261213-2345-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجيش الملكي يتغلب على تواركة بهدف قاتل في الوقت بدل الضائع",
-    "quelle_url": "https://www.hibazoom.com/article-220607/"
+    "quelle_url": "https://www.hibazoom.com/article-220607/",
+    "meta_id": "18106130444555396",
+    "published_at": "2026-12-13T22:38:40.329204+00:00"
   }
 ]
