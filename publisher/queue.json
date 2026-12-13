@@ -30589,7 +30589,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T23:07:28+00:00",
     "titel": "تعادل الوداد والماص، فوز قاتل للجيش الملكي، وثلاثية بركان في طنجة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-13-20-11-958.html",
@@ -30599,7 +30599,9 @@
       "20261213-2145-2-fb-feed",
       "20261213-1945-1-fb-feed",
       "20261213-1945-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1776888540042388",
+    "published_at": "2026-12-13T23:07:43.598250+00:00"
   },
   {
     "id": "20261213-sammel-2300-ig-reel",
@@ -30607,7 +30609,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261213-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-13T23:07:28+00:00",
     "titel": "تعادل الوداد والماص، فوز قاتل للجيش الملكي، وثلاثية بركان في طنجة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-13-20-11-958.html",
@@ -30617,6 +30619,8 @@
       "20261213-2145-2-fb-feed",
       "20261213-1945-1-fb-feed",
       "20261213-1945-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18095942894308252",
+    "published_at": "2026-12-13T23:07:43.598250+00:00"
   }
 ]
