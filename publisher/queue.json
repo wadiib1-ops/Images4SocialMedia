@@ -31178,7 +31178,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T17:05:05+00:00",
     "titel": "الركراكي إلى رين، بوعدي مرشح للفتى الذهبي، وجسيم ملك المراوغات",
     "quelle_url": "https://www.elbotola.com/article/2026-12-14-11-08-595.html",
@@ -31189,7 +31189,9 @@
       "20261214-1340-1-fb-feed",
       "20261214-1740-1-fb-feed",
       "20261214-1536-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1528865332713184",
+    "published_at": "2026-12-14T17:05:19.263250+00:00"
   },
   {
     "id": "20261214-sammel-1700-ig-reel",
@@ -31197,7 +31199,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T17:05:05+00:00",
     "titel": "الركراكي إلى رين، بوعدي مرشح للفتى الذهبي، وجسيم ملك المراوغات",
     "quelle_url": "https://www.elbotola.com/article/2026-12-14-11-08-595.html",
@@ -31208,6 +31210,8 @@
       "20261214-1340-1-fb-feed",
       "20261214-1740-1-fb-feed",
       "20261214-1536-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18088011815339779",
+    "published_at": "2026-12-14T17:05:19.263250+00:00"
   }
 ]
