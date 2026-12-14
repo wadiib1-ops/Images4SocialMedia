@@ -5009,3 +5009,4 @@
 {"zeit": "14.12.2026 06:54:04", "aktion": "fehlgeschlagen", "beitrag": "2026-12-14-botola2-ig-story", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AyKxNGoaW_a_VzT_fJYTrXk\"}}"}
 {"zeit": "14.12.2026 06:54:05", "aktion": "fehlgeschlagen", "beitrag": "2026-12-14-botola2-ig-reel", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AN1oThRx9OFkousZDkW7y9m\"}}"}
 {"zeit": "14.12.2026 06:54:05", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2393 Einträge geprüft"}
+{"zeit": "14.12.2026 06:54:20", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2393 Einträge geprüft"}
