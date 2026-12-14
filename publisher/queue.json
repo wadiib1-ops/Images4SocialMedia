@@ -30913,5 +30913,43 @@
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%86%d8%aa%d8%b5%d8%a7%d8%b1-%d8%b3%d8%a7%d8%ad%d9%82-%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d9%85%d9%83%d9%81%d9%88%d9%81%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d9%83%d8%a7%d9%86-463708.html",
     "meta_id": "18007890990039928",
     "published_at": "2026-12-14T10:40:41.344198+00:00"
+  },
+  {
+    "id": "20261214-sammel-1100-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-14T11:06:21+00:00",
+    "titel": "إصابة ترغالين، اكتساح منتخب المكفوفين، وهدف البركاوي مع الظفرة",
+    "quelle_url": "https://www.hesport.com/%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-%d9%85%d9%82%d9%84%d9%82%d8%a9-%d9%84%d8%aa%d8%b1%d8%ba%d8%a7%d9%84%d9%8a%d9%86-%d8%aa%d9%8f%d9%86%d9%87%d9%8a-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%aa%d9%87-%d9%85%d8%a8-463761.html",
+    "feed_ids": [
+      "20261214-0745-1-fb-feed",
+      "20261214-1137-2-fb-feed",
+      "20261214-0745-2-fb-feed",
+      "20261214-1137-1-fb-feed",
+      "20261214-0936-2-fb-feed",
+      "20261214-0936-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261214-sammel-1100-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-14T11:06:21+00:00",
+    "titel": "إصابة ترغالين، اكتساح منتخب المكفوفين، وهدف البركاوي مع الظفرة",
+    "quelle_url": "https://www.hesport.com/%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-%d9%85%d9%82%d9%84%d9%82%d8%a9-%d9%84%d8%aa%d8%b1%d8%ba%d8%a7%d9%84%d9%8a%d9%86-%d8%aa%d9%8f%d9%86%d9%87%d9%8a-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%aa%d9%87-%d9%85%d8%a8-463761.html",
+    "feed_ids": [
+      "20261214-0745-1-fb-feed",
+      "20261214-1137-2-fb-feed",
+      "20261214-0745-2-fb-feed",
+      "20261214-1137-1-fb-feed",
+      "20261214-0936-2-fb-feed",
+      "20261214-0936-1-fb-feed"
+    ]
   }
 ]
