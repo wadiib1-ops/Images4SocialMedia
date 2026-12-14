@@ -30629,10 +30629,12 @@
     "type": "video",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-14.mp4",
     "caption": "🏆 نتائج الجولة 10 من البطولة الاحترافية إنوي\n📅 الأحد 13 دجنبر 2026\n\n⚽ اتحاد طنجة 1 - 3 نهضة بركان\n⚽ الوداد الرياضي 0 - 0 المغرب الفاسي\n⚽ الجيش الملكي 1 - 0 اتحاد تواركة\n\n📊 الترتيب العام بعد الجولة 10 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10: بركان يكتسح طنجة والجيش الملكي يحسم ديربي الرباط",
     "quelle_url": "https://fr.hespress.com/500259-botola-pro-las-far-simpose-face-a-lunion-touarga.html",
-    "runde": 10
+    "runde": 10,
+    "meta_id": "3595311587334484",
+    "published_at": "2026-12-14T03:18:10.098599+00:00"
   },
   {
     "id": "20261214-botola-ig-reel",
@@ -30640,10 +30642,12 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-14.mp4",
     "caption": "🏆 نتائج الجولة 10 من البطولة الاحترافية إنوي\n📅 الأحد 13 دجنبر 2026\n\n⚽ اتحاد طنجة 1 - 3 نهضة بركان\n⚽ الوداد الرياضي 0 - 0 المغرب الفاسي\n⚽ الجيش الملكي 1 - 0 اتحاد تواركة\n\n📊 الترتيب العام بعد الجولة 10 في الفيديو\n💬 شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية #الدوري_المغربي #Botola",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10: بركان يكتسح طنجة والجيش الملكي يحسم ديربي الرباط",
     "quelle_url": "https://fr.hespress.com/500259-botola-pro-las-far-simpose-face-a-lunion-touarga.html",
-    "runde": 10
+    "runde": 10,
+    "meta_id": "18095645585305288",
+    "published_at": "2026-12-14T03:18:10.098599+00:00"
   },
   {
     "id": "20261214-botola-ig-story",
@@ -30651,9 +30655,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-2026-12-14-story.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "نتائج الجولة 10: بركان يكتسح طنجة والجيش الملكي يحسم ديربي الرباط",
     "quelle_url": "https://fr.hespress.com/500259-botola-pro-las-far-simpose-face-a-lunion-touarga.html",
-    "runde": 10
+    "runde": 10,
+    "meta_id": "18233669794331839",
+    "published_at": "2026-12-14T03:18:10.098599+00:00"
   }
 ]
