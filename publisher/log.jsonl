@@ -5010,3 +5010,10 @@
 {"zeit": "14.12.2026 06:54:05", "aktion": "fehlgeschlagen", "beitrag": "2026-12-14-botola2-ig-reel", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AN1oThRx9OFkousZDkW7y9m\"}}"}
 {"zeit": "14.12.2026 06:54:05", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2393 Einträge geprüft"}
 {"zeit": "14.12.2026 06:54:20", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2393 Einträge geprüft"}
+{"zeit": "14.12.2026 07:39:07", "aktion": "veröffentlicht", "beitrag": "20261214-0745-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122228353772577271"}
+{"zeit": "14.12.2026 07:39:26", "aktion": "veröffentlicht", "beitrag": "20261214-0745-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18416265007088434"}
+{"zeit": "14.12.2026 07:40:11", "aktion": "veröffentlicht", "beitrag": "20261214-0745-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17924650995467642"}
+{"zeit": "14.12.2026 07:40:15", "aktion": "veröffentlicht", "beitrag": "20261214-0745-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122228353880577271"}
+{"zeit": "14.12.2026 07:40:26", "aktion": "veröffentlicht", "beitrag": "20261214-0745-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18105785036437453"}
+{"zeit": "14.12.2026 07:41:45", "aktion": "veröffentlicht", "beitrag": "20261214-0745-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17906995629608756"}
+{"zeit": "14.12.2026 07:41:45", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "2399 Einträge geprüft"}
