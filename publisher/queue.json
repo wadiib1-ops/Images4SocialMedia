@@ -31448,7 +31448,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T23:05:04+00:00",
     "titel": "ست مباريات للأسود في شهرين، الزابيري باق في سانتاندير، وقمة الأهلي والرجاء",
     "quelle_url": "https://www.almountakhab.com/node/16234074",
@@ -31459,7 +31459,9 @@
       "20261214-2137-1-fb-feed",
       "20261214-1940-2-fb-feed",
       "20261214-2137-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1097085696684724",
+    "published_at": "2026-12-14T23:05:22.952701+00:00"
   },
   {
     "id": "20261214-sammel-2300-ig-reel",
@@ -31467,7 +31469,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261214-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-14T23:05:04+00:00",
     "titel": "ست مباريات للأسود في شهرين، الزابيري باق في سانتاندير، وقمة الأهلي والرجاء",
     "quelle_url": "https://www.almountakhab.com/node/16234074",
@@ -31478,6 +31480,8 @@
       "20261214-2137-1-fb-feed",
       "20261214-1940-2-fb-feed",
       "20261214-2137-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18116729987233892",
+    "published_at": "2026-12-14T23:05:22.952701+00:00"
   }
 ]
