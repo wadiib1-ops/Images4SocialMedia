@@ -32368,5 +32368,41 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html",
     "meta_id": "18613408783067613",
     "published_at": "2026-12-15T22:37:57.227327+00:00"
+  },
+  {
+    "id": "20261215-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-15T23:08:37+00:00",
+    "titel": "الرجاء يستعيد المكعازي قبل مواجهة الأهلي، مزراوي مرشح لمغادرة مانشستر يونايتد، والجامعة تعلن حكام الفيفا لسنة 2027",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-15-11-23-634.html",
+    "feed_ids": [
+      "20261215-1945-2-fb-feed",
+      "20261215-1945-1-fb-feed",
+      "20261215-2336-1-fb-feed",
+      "20261215-2135-1-fb-feed",
+      "20261215-2135-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261215-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-15T23:08:37+00:00",
+    "titel": "الرجاء يستعيد المكعازي قبل مواجهة الأهلي، مزراوي مرشح لمغادرة مانشستر يونايتد، والجامعة تعلن حكام الفيفا لسنة 2027",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-15-11-23-634.html",
+    "feed_ids": [
+      "20261215-1945-2-fb-feed",
+      "20261215-1945-1-fb-feed",
+      "20261215-2336-1-fb-feed",
+      "20261215-2135-1-fb-feed",
+      "20261215-2135-2-fb-feed"
+    ]
   }
 ]
