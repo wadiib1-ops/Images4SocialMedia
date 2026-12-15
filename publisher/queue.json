@@ -32339,9 +32339,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-2336-1-fb.jpg",
     "caption": "أعلنت المديرية التقنية الوطنية للتحكيم التابعة للجامعة الملكية المغربية لكرة القدم عن لائحة الحكام المغاربة المعتمدين لدى الفيفا برسم سنة 2027.\n\nتضم القائمة 11 حكم ساحة، من بينهم جلال جيد وحمزة الفارق ومصطفى كشاف، إضافة إلى 11 حكما مساعدا وسبعة حكام لتقنية الفيديو المساعد VAR.\n\nوتشمل اللائحة أيضا خمسة حكام لكرة القدم الشاطئية وستة حكام لكرة القدم داخل القاعة.\n\nكيف تقيّمون مستوى التحكيم المغربي في المنافسات الدولية؟\n\n#التحكيم_المغربي #الفيفا #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "الجامعة تعلن قائمة الحكام الدوليين المغاربة لسنة 2027",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html",
+    "meta_id": "122228581598577271",
+    "published_at": "2026-12-15T22:37:57.227327+00:00"
   },
   {
     "id": "20261215-2336-1-ig-feed",
@@ -32349,9 +32351,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-2336-1-ig.jpg",
     "caption": "🟨 الفيفا تعتمد حكاما مغاربة لسنة 2027!\n\nلائحة جديدة كشفت عنها الجامعة: 11 حكم ساحة و11 حكما مساعدا و7 حكام للـVAR 📋\n\nولا تقتصر القائمة على الملاعب الكبيرة، فهناك أيضا 5 حكام للشاطئية و6 حكام لكرة القدم داخل القاعة ⚽\n\n#التحكيم #الفيفا #المغرب #كرة_القدم #الحكام",
-    "status": "now",
+    "status": "published",
     "titel": "الجامعة تعلن قائمة الحكام الدوليين المغاربة لسنة 2027",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html",
+    "meta_id": "18002721564044225",
+    "published_at": "2026-12-15T22:37:57.227327+00:00"
   },
   {
     "id": "20261215-2336-1-ig-story",
@@ -32359,8 +32363,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261215-2336-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجامعة تعلن قائمة الحكام الدوليين المغاربة لسنة 2027",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-15-14-01-747.html",
+    "meta_id": "18613408783067613",
+    "published_at": "2026-12-15T22:37:57.227327+00:00"
   }
 ]
