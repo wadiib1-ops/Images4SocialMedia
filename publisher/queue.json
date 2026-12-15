@@ -32151,7 +32151,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T17:07:41+00:00",
     "titel": "أسود المكفوفين أبطال إفريقيا، بنشرقي يقود الأهلي لرباعية، والرجاء أمام أربع مباريات في عشرة أيام",
     "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%84%d9%84%d9%85%d9%83%d9%81%d9%88%d9%81%d9%8a%d9%86-%d8%a8%d8%b7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a-1856219.html",
@@ -32163,7 +32163,9 @@
       "20261215-1345-1-fb-feed",
       "20261215-1345-2-fb-feed",
       "20261215-1545-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1111224115265853",
+    "published_at": "2026-12-15T17:07:57.452364+00:00"
   },
   {
     "id": "20261215-sammel-1700-ig-reel",
@@ -32171,7 +32173,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T17:07:41+00:00",
     "titel": "أسود المكفوفين أبطال إفريقيا، بنشرقي يقود الأهلي لرباعية، والرجاء أمام أربع مباريات في عشرة أيام",
     "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%84%d9%84%d9%85%d9%83%d9%81%d9%88%d9%81%d9%8a%d9%86-%d8%a8%d8%b7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a-1856219.html",
@@ -32183,6 +32185,8 @@
       "20261215-1345-1-fb-feed",
       "20261215-1345-2-fb-feed",
       "20261215-1545-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17993893164086632",
+    "published_at": "2026-12-15T17:07:57.452364+00:00"
   }
 ]
