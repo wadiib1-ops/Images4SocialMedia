@@ -31849,7 +31849,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T11:07:59+00:00",
     "titel": "ديربي البيضاء يوم 24 دجنبر، الركراكي يتحدث بعد رين، وعرض العين للرجاء في ملف رحيمي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-14-21-19-751.html",
@@ -31864,7 +31864,9 @@
       "20261215-0950-1-fb-feed",
       "20261215-0950-2-fb-feed",
       "20261215-1140-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1711517534030904",
+    "published_at": "2026-12-15T11:08:10.313935+00:00"
   },
   {
     "id": "20261215-sammel-1100-ig-reel",
@@ -31872,7 +31874,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261215-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-15T11:07:59+00:00",
     "titel": "ديربي البيضاء يوم 24 دجنبر، الركراكي يتحدث بعد رين، وعرض العين للرجاء في ملف رحيمي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-14-21-19-751.html",
@@ -31887,6 +31889,8 @@
       "20261215-0950-1-fb-feed",
       "20261215-0950-2-fb-feed",
       "20261215-1140-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17879870238594603",
+    "published_at": "2026-12-15T11:08:10.313935+00:00"
   }
 ]
