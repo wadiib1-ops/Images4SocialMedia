@@ -31627,5 +31627,65 @@
     "status": "published",
     "meta_id": "18105251825429334",
     "published_at": "2026-12-15T00:59:42.442480+00:00"
+  },
+  {
+    "id": "20261215-0737-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-0737-1-fb.jpg",
+    "caption": "حددت العصبة الاحترافية يوم الأربعاء 30 دجنبر موعداً لمباراة الوداد والجيش الملكي.\n\nالمواجهة مؤجلة من الجولة الثامنة من البطولة الاحترافية.\n\nتقام المباراة بمركب محمد الخامس بالدار البيضاء ابتداءً من السادسة مساءً.\n\nوكان اللقاء قد تأجل بسبب مشاركة الجيش الملكي في كأس الكونفدرالية الإفريقية.\n\nما توقعكم لنتيجة هذه المواجهة؟\n\n#الوداد #الجيش_الملكي #البطولة_الاحترافية",
+    "titel": "العصبة تحدد موعد مباراة الوداد والجيش الملكي يوم 30 دجنبر",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-21-10-99.html",
+    "status": "now"
+  },
+  {
+    "id": "20261215-0737-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-0737-1-ig.jpg",
+    "caption": "كلاسيكو الوداد والجيش الملكي له موعد 🔥\n\nيوم الأربعاء 30 دجنبر على الساعة السادسة مساءً بمركب محمد الخامس بالدار البيضاء 🏟️\n\nالمباراة مؤجلة من الجولة الثامنة، بعدما انشغل الجيش الملكي بمشواره في كأس الكونفدرالية ⚽\n\n#الوداد #الجيش_الملكي #البطولة_الاحترافية #كرة_القدم_المغربية #الدار_البيضاء",
+    "titel": "العصبة تحدد موعد مباراة الوداد والجيش الملكي يوم 30 دجنبر",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-21-10-99.html",
+    "status": "now"
+  },
+  {
+    "id": "20261215-0737-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261215-0737-1-story-text.mp4",
+    "caption": "",
+    "titel": "العصبة تحدد موعد مباراة الوداد والجيش الملكي يوم 30 دجنبر",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-21-10-99.html",
+    "status": "now"
+  },
+  {
+    "id": "20261215-0737-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-0737-2-fb.jpg",
+    "caption": "توفي المشجع الرجاوي آدم الوحداني في أنغولا متأثراً بإصاباته.\n\nسقط من الحافلة التي كانت تقل جماهير الرجاء أثناء توجهها إلى الملعب.\n\nكانت المباراة أمام بريميرو دي أغوستو ضمن الجولة الثانية من كأس الكونفدرالية الإفريقية.\n\nنُقل إلى المستشفى لكن محاولات إنقاذه لم تنجح.\n\nرحم الله الفقيد وألهم أهله الصبر والسلوان.\n\n#الرجاء #كأس_الكونفدرالية #آدم_الوحداني",
+    "titel": "وفاة المشجع الرجاوي آدم الوحداني في أنغولا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-15-47-829.html",
+    "status": "now"
+  },
+  {
+    "id": "20261215-0737-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261215-0737-2-ig.jpg",
+    "caption": "رحيل مؤلم لأحد أنصار الرجاء 🖤\n\nآدم الوحداني توفي في أنغولا متأثراً بإصاباته بعد سقوطه من حافلة الجماهير في طريقها إلى ملعب مباراة بريميرو دي أغوستو في كأس الكونفدرالية.\n\nنُقل إلى المستشفى، غير أن محاولات إنقاذه لم تنجح 🕊️\n\nإنا لله وإنا إليه راجعون.\n\n#الرجاء #كأس_الكونفدرالية #آدم_الوحداني #الجماهير_المغربية #كرة_القدم_المغربية",
+    "titel": "وفاة المشجع الرجاوي آدم الوحداني في أنغولا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-15-47-829.html",
+    "status": "now"
+  },
+  {
+    "id": "20261215-0737-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261215-0737-2-story-text.mp4",
+    "caption": "",
+    "titel": "وفاة المشجع الرجاوي آدم الوحداني في أنغولا",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-14-15-47-829.html",
+    "status": "now"
   }
 ]
