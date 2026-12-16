@@ -33147,7 +33147,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T23:04:00+00:00",
     "titel": "حكيمي بطل الإنتركونتيننتال، مونديال 2030 بـ48 منتخبا، وأربعون ألف مشجع للأهلي أمام الرجاء",
     "quelle_url": "https://www.elbotola.com/article/2026-12-16-17-50-94.html",
@@ -33158,7 +33158,9 @@
       "20261216-2138-2-fb-feed",
       "20261216-2337-1-fb-feed",
       "20261216-2337-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2223202988588969",
+    "published_at": "2026-12-16T23:04:13.940385+00:00"
   },
   {
     "id": "20261216-sammel-2300-ig-reel",
@@ -33166,7 +33168,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T23:04:00+00:00",
     "titel": "حكيمي بطل الإنتركونتيننتال، مونديال 2030 بـ48 منتخبا، وأربعون ألف مشجع للأهلي أمام الرجاء",
     "quelle_url": "https://www.elbotola.com/article/2026-12-16-17-50-94.html",
@@ -33177,6 +33179,8 @@
       "20261216-2138-2-fb-feed",
       "20261216-2337-1-fb-feed",
       "20261216-2337-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17982055956006728",
+    "published_at": "2026-12-16T23:04:13.940385+00:00"
   }
 ]
