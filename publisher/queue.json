@@ -32624,5 +32624,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-15-22-53-326.html",
     "meta_id": "18102890447655600",
     "published_at": "2026-12-16T10:39:13.006657+00:00"
+  },
+  {
+    "id": "20261216-sammel-1100-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-16T11:06:57+00:00",
+    "titel": "المغرب يتمسك بملاعبه الستة لمونديال 2030، تيباس يعترف بصعوبة حسم النهائي، وقيمة الزبيري تلامس 40 مليون يورو",
+    "quelle_url": "https://www.hesport.com/%d9%85%d9%88%d9%86%d8%af%d9%8a%d8%a7%d9%84-2030-%d8%a2%d8%b3-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d8%b1%d9%81%d8%b9-463912.html",
+    "feed_ids": [
+      "20261216-0734-1-fb-feed",
+      "20261216-0734-2-fb-feed",
+      "20261216-1134-1-fb-feed",
+      "20261216-0934-1-fb-feed",
+      "20261216-1134-2-fb-feed",
+      "20261216-0934-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261216-sammel-1100-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-16T11:06:57+00:00",
+    "titel": "المغرب يتمسك بملاعبه الستة لمونديال 2030، تيباس يعترف بصعوبة حسم النهائي، وقيمة الزبيري تلامس 40 مليون يورو",
+    "quelle_url": "https://www.hesport.com/%d9%85%d9%88%d9%86%d8%af%d9%8a%d8%a7%d9%84-2030-%d8%a2%d8%b3-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%ad%d8%b1%d9%83%d8%a7%d8%aa-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d9%84%d8%b1%d9%81%d8%b9-463912.html",
+    "feed_ids": [
+      "20261216-0734-1-fb-feed",
+      "20261216-0734-2-fb-feed",
+      "20261216-1134-1-fb-feed",
+      "20261216-0934-1-fb-feed",
+      "20261216-1134-2-fb-feed",
+      "20261216-0934-2-fb-feed"
+    ]
   }
 ]
