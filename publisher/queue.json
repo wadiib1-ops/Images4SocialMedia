@@ -32889,7 +32889,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T17:08:30+00:00",
     "titel": "حجي في مانشستر لمتابعة بوعدي، رين يبقي الزابيري في سانتاندير، ورسالة حكيمي لجماهير باريس",
     "quelle_url": "https://www.hespress.com/وهبي-يوفد-حجي-لمتابعة-أيوب-بوعدي-1856687.html",
@@ -32900,7 +32900,9 @@
       "20261216-1738-2-fb-feed",
       "20261216-1338-2-fb-feed",
       "20261216-1738-1-fb-feed"
-    ]
+    ],
+    "meta_id": "2324293751801058",
+    "published_at": "2026-12-16T17:08:47.504312+00:00"
   },
   {
     "id": "20261216-sammel-1700-ig-reel",
@@ -32908,7 +32910,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261216-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-16T17:08:30+00:00",
     "titel": "حجي في مانشستر لمتابعة بوعدي، رين يبقي الزابيري في سانتاندير، ورسالة حكيمي لجماهير باريس",
     "quelle_url": "https://www.hespress.com/وهبي-يوفد-حجي-لمتابعة-أيوب-بوعدي-1856687.html",
@@ -32919,6 +32921,8 @@
       "20261216-1738-2-fb-feed",
       "20261216-1338-2-fb-feed",
       "20261216-1738-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18080166593474016",
+    "published_at": "2026-12-16T17:08:47.504312+00:00"
   }
 ]
