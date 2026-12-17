@@ -33700,9 +33700,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261217-2138-1-fb.jpg",
     "caption": "أعلن الاتحاد الدولي لكرة القدم اختيار السلفادور لاستضافة النسخة الرابعة عشرة من كأس العالم لكرة القدم الشاطئية، المقرر إقامتها في النصف الثاني من عام 2027.\n\nويشارك المنتخب المغربي في البطولة لأول مرة في تاريخه، ضمن المنتخبات التي ضمنت تأهلها، إلى جانب إيران واليابان وعمان والسنغال وتاهيتي، إضافة إلى البلد المضيف.\n\nوسيكتمل عدد المشاركين بتأهل منتخبين من الكونكاكاف وثلاثة منتخبات من أمريكا الجنوبية وأربعة من أوروبا.\n\nما تقييمكم لحظوظ أسود الشاطئية في أول مشاركة مونديالية؟\n\n#الكرة_الشاطئية #المنتخب_المغربي #كأس_العالم",
-    "status": "now",
+    "status": "published",
     "titel": "أسود الشاطئية يعرفون مسرح مونديال 2027: السلفادور",
-    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/"
+    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/",
+    "meta_id": "122228786798577271",
+    "published_at": "2026-12-17T20:42:39.175940+00:00"
   },
   {
     "id": "20261217-2138-1-ig-feed",
@@ -33710,9 +33712,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261217-2138-1-ig.jpg",
     "caption": "🏖️ أسود الشاطئية يعرفون وجهتهم المونديالية!\n\nالفيفا اختار السلفادور لاستضافة كأس العالم للكرة الشاطئية في النصف الثاني من 2027.\n\n📌 المغرب يشارك لأول مرة في تاريخه.\n📌 المتأهلون إلى الآن: إيران واليابان وعمان والسنغال وتاهيتي، إلى جانب السلفادور المضيفة.\n📌 سيحسم المقاعد المتبقية منتخبان من الكونكاكاف وثلاثة من أمريكا الجنوبية وأربعة من أوروبا.\n\n🗣️ كيف ترون حظوظ المغرب في هذه المشاركة التاريخية؟\n\n#الكرة_الشاطئية #أسود_الشاطئية #المنتخب_المغربي #كأس_العالم #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "أسود الشاطئية يعرفون مسرح مونديال 2027: السلفادور",
-    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/"
+    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/",
+    "meta_id": "17925162174244046",
+    "published_at": "2026-12-17T20:42:39.175940+00:00"
   },
   {
     "id": "20261217-2138-1-ig-story",
@@ -33720,8 +33724,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261217-2138-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "أسود الشاطئية يعرفون مسرح مونديال 2027: السلفادور",
-    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/"
+    "quelle_url": "https://ar.sport.le360.ma/football/K7BNAY7IFBEXHFBHAEZV6RS2TQ/",
+    "meta_id": "18028927304948672",
+    "published_at": "2026-12-17T20:42:39.175940+00:00"
   }
 ]
