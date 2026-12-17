@@ -33808,7 +33808,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261217-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T23:06:26+00:00",
     "titel": "ثنائية النصيري مع الاتحاد، خمس غيابات للرجاء أمام الأهلي، ودورتموند يراقب وزان",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%86%d8%b5%d9%8a%d8%b1%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d8%a8%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d9%88%d9%8a%d8%b2%d8%a7%d8%ad%d9%85-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-464076.html",
@@ -33818,7 +33818,9 @@
       "20261217-2337-1-fb-feed",
       "20261217-2138-1-fb-feed",
       "20261217-1940-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1198299772568322",
+    "published_at": "2026-12-17T23:08:14.737270+00:00"
   },
   {
     "id": "20261217-sammel-2300-ig-reel",
@@ -33826,7 +33828,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261217-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-17T23:06:26+00:00",
     "titel": "ثنائية النصيري مع الاتحاد، خمس غيابات للرجاء أمام الأهلي، ودورتموند يراقب وزان",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%86%d8%b5%d9%8a%d8%b1%d9%8a-%d9%8a%d8%aa%d8%a3%d9%84%d9%82-%d8%a8%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d9%88%d9%8a%d8%b2%d8%a7%d8%ad%d9%85-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-464076.html",
@@ -33836,6 +33838,8 @@
       "20261217-2337-1-fb-feed",
       "20261217-2138-1-fb-feed",
       "20261217-1940-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17967296031000096",
+    "published_at": "2026-12-17T23:08:14.737270+00:00"
   }
 ]
