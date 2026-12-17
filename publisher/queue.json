@@ -33579,5 +33579,43 @@
     "status": "published",
     "meta_id": "18141810121634445",
     "published_at": "2026-12-17T16:46:18.320082+00:00"
+  },
+  {
+    "id": "20261217-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261217-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T17:08:13+00:00",
+    "titel": "ديربي الرجاء والوداد بجمهور واحد، كاس ترفض طلب الجامعة، وغياب الطالبي عن سندرلاند",
+    "quelle_url": "https://www.almountakhab.com/node/13234172",
+    "feed_ids": [
+      "20261217-1752-1-fb-feed",
+      "20261217-1334-1-fb-feed",
+      "20261217-1536-1-fb-feed",
+      "20261217-1536-2-fb-feed",
+      "20261217-1752-2-fb-feed",
+      "20261217-1334-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261217-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261217-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-17T17:08:13+00:00",
+    "titel": "ديربي الرجاء والوداد بجمهور واحد، كاس ترفض طلب الجامعة، وغياب الطالبي عن سندرلاند",
+    "quelle_url": "https://www.almountakhab.com/node/13234172",
+    "feed_ids": [
+      "20261217-1752-1-fb-feed",
+      "20261217-1334-1-fb-feed",
+      "20261217-1536-1-fb-feed",
+      "20261217-1536-2-fb-feed",
+      "20261217-1752-2-fb-feed",
+      "20261217-1334-2-fb-feed"
+    ]
   }
 ]
