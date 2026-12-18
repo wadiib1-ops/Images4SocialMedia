@@ -34491,5 +34491,43 @@
     "titel": "فصيل بلاك آرمي: أزمة الجيش الملكي تتجاوز تغيير المدرب",
     "quelle_url": "https://www.elbotola.com/article/2026-12-18-11-03-273.html",
     "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261218-1745-1-ig.jpg.Weitere Informationen findest du im Abschnitt „Einschränkungen“ in unserer Entwicklerdokumentation: https://developers.facebook.co"
+  },
+  {
+    "id": "20261218-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-18T17:04:57+00:00",
+    "titel": "رفض تأجيل الديربي، الرجاء في القاهرة، وهدف جديد لسنادي مع بيلباو",
+    "quelle_url": "https://www.almountakhab.com/node/16234190",
+    "feed_ids": [
+      "20261218-1745-2-fb-feed",
+      "20261218-1540-2-fb-feed",
+      "20261218-1340-1-fb-feed",
+      "20261218-1745-1-fb-feed",
+      "20261218-1540-1-fb-feed",
+      "20261218-1340-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261218-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-18T17:04:57+00:00",
+    "titel": "رفض تأجيل الديربي، الرجاء في القاهرة، وهدف جديد لسنادي مع بيلباو",
+    "quelle_url": "https://www.almountakhab.com/node/16234190",
+    "feed_ids": [
+      "20261218-1745-2-fb-feed",
+      "20261218-1540-2-fb-feed",
+      "20261218-1340-1-fb-feed",
+      "20261218-1745-1-fb-feed",
+      "20261218-1540-1-fb-feed",
+      "20261218-1340-2-fb-feed"
+    ]
   }
 ]
