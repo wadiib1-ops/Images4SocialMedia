@@ -34498,7 +34498,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T17:04:57+00:00",
     "titel": "رفض تأجيل الديربي، الرجاء في القاهرة، وهدف جديد لسنادي مع بيلباو",
     "quelle_url": "https://www.almountakhab.com/node/16234190",
@@ -34509,7 +34509,9 @@
       "20261218-1745-1-fb-feed",
       "20261218-1540-1-fb-feed",
       "20261218-1340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1029086406339404",
+    "published_at": "2026-12-18T17:05:23.109992+00:00"
   },
   {
     "id": "20261218-sammel-1700-ig-reel",
@@ -34517,7 +34519,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1700-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T17:04:57+00:00",
     "titel": "رفض تأجيل الديربي، الرجاء في القاهرة، وهدف جديد لسنادي مع بيلباو",
     "quelle_url": "https://www.almountakhab.com/node/16234190",
@@ -34528,6 +34530,8 @@
       "20261218-1745-1-fb-feed",
       "20261218-1540-1-fb-feed",
       "20261218-1340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17959514850342192",
+    "published_at": "2026-12-18T17:05:23.109992+00:00"
   }
 ]
