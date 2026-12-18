@@ -34756,7 +34756,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T23:04:38+00:00",
     "titel": "البارودي يدير الديربي البيضاوي، الركراكي يطوي صفحة الكان، وإنريكي يرى حكيمي مدربا مستقبلا",
     "quelle_url": "https://www.hesport.com/تعيين-البارودي-حكما-للديربي-البيضاوي-464137.html",
@@ -34767,7 +34767,9 @@
       "20261218-2136-1-fb-feed",
       "20261218-1934-2-fb-feed",
       "20261218-2136-2-fb-feed"
-    ]
+    ],
+    "meta_id": "998356406377128",
+    "published_at": "2026-12-18T23:05:00.340276+00:00"
   },
   {
     "id": "20261218-sammel-2300-ig-reel",
@@ -34775,7 +34777,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T23:04:38+00:00",
     "titel": "البارودي يدير الديربي البيضاوي، الركراكي يطوي صفحة الكان، وإنريكي يرى حكيمي مدربا مستقبلا",
     "quelle_url": "https://www.hesport.com/تعيين-البارودي-حكما-للديربي-البيضاوي-464137.html",
@@ -34786,6 +34788,8 @@
       "20261218-2136-1-fb-feed",
       "20261218-1934-2-fb-feed",
       "20261218-2136-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18219124573368667",
+    "published_at": "2026-12-18T23:05:00.340276+00:00"
   }
 ]
