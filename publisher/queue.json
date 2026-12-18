@@ -34468,5 +34468,27 @@
     "quelle_url": "https://www.almountakhab.com/node/16234190",
     "meta_id": "18137554165768637",
     "published_at": "2026-12-18T16:42:44.163424+00:00"
+  },
+  {
+    "id": "20261218-1745-1-fb-feed-2",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261218-1745-1-fb.jpg",
+    "caption": "فصيل «بلاك آرمي» يكسر صمته بشأن وضعية الجيش الملكي، ويؤكد في بلاغ جديد أن الأزمة التي يعيشها الفريق أعمق من مجرد تغيير المدرب.\n\nأوضح الفصيل أن امتناعه عن الحديث في الفترة الماضية لم يكن تغاضيا عما يجري، بل رغبة في ألا يُقرأ موقفه كرد فعل على تقلب النتائج.\n\nويرى أن الحل في إصلاح شامل لمنظومة التسيير، بعيدا عن الحلول الترقيعية. واعتبر أن ملف المدرب يعكس الارتجال في اتخاذ القرار، وأن المسؤولية الأكبر تقع على من اختار وتعاقد.\n\nوشدد البلاغ على أن المطالبة برحيل المدرب ليست سقف المطالب، وأن المعركة مع المنظومة لا مع الأسماء.\n\nهل ترى أن تغيير المدرب وحده كافٍ لتصحيح مسار الجيش الملكي؟\n\n#الجيش_الملكي #البطولة_الاحترافية #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "فصيل بلاك آرمي: أزمة الجيش الملكي تتجاوز تغيير المدرب",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-18-11-03-273.html",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"A1DuU9bQSZ-qrk18Lm6P8qa\"}}"
+  },
+  {
+    "id": "20261218-1745-1-ig-feed-2",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261218-1745-1-ig.jpg",
+    "caption": "🔴 أنصار الجيش الملكي يرفعون الصوت: الأزمة أكبر من اسم مدرب!\n\nفصيل «بلاك آرمي» أصدر بلاغا يطالب فيه بإصلاح جذري لطريقة التسيير داخل النادي بدل الحلول الظرفية.\n\n📌 يرى الفصيل أن الارتجال حاضر في القرارات، وأن المسؤولية الأكبر على من اختار وتعاقد.\n📌 ويؤكد أن رحيل المدرب ليس نهاية المطاف.\n\nما رأيكم؟ 👇\n\n#الجيش_الملكي #بلاك_آرمي #البطولة_الاحترافية #كرة_القدم_المغربية #الرباط",
+    "status": "now",
+    "titel": "فصيل بلاك آرمي: أزمة الجيش الملكي تتجاوز تغيير المدرب",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-18-11-03-273.html",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261218-1745-1-ig.jpg.Weitere Informationen findest du im Abschnitt „Einschränkungen“ in unserer Entwicklerdokumentation: https://developers.facebook.co"
   }
 ]
