@@ -34176,7 +34176,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T11:07:35+00:00",
     "titel": "الخنوس يقترب من نيوكاسل، إساءة لبانون في القاهرة، وتمريرة حاسمة لدياز في كأس الملك",
     "quelle_url": "https://www.elbotola.com/article/2026-12-17-20-56-636.html",
@@ -34189,7 +34189,9 @@
       "20261218-1137-2-fb-feed",
       "20261218-0745-2-fb-feed",
       "20261218-0225-2-fb-feed"
-    ]
+    ],
+    "meta_id": "4591411207783562",
+    "published_at": "2026-12-18T11:07:58.718439+00:00"
   },
   {
     "id": "20261218-sammel-1100-ig-reel",
@@ -34197,7 +34199,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261218-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-18T11:07:35+00:00",
     "titel": "الخنوس يقترب من نيوكاسل، إساءة لبانون في القاهرة، وتمريرة حاسمة لدياز في كأس الملك",
     "quelle_url": "https://www.elbotola.com/article/2026-12-17-20-56-636.html",
@@ -34210,6 +34212,8 @@
       "20261218-1137-2-fb-feed",
       "20261218-0745-2-fb-feed",
       "20261218-0225-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17919448461477352",
+    "published_at": "2026-12-18T11:07:58.718439+00:00"
   }
 ]
