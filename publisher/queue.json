@@ -34057,5 +34057,39 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-17-20-56-636.html",
     "meta_id": "18080758790774184",
     "published_at": "2026-12-18T08:39:40.678998+00:00"
+  },
+  {
+    "id": "20261218-vorschau-r11-fb-feed",
+    "platform": "facebook",
+    "type": "video",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde11.mp4",
+    "caption": "🔥 برنامج الجولة 11 من البطولة الاحترافية إنوي\n📅 من 18 إلى 24 دجنبر 2026 (بتوقيت المغرب)\n\nالجمعة 18 دجنبر\n⚽ 20:00 الفتح الرباطي × الدفاع الحسني الجديدي\n\nالسبت 19 دجنبر\n⚽ 16:00 اتحاد طنجة × اتحاد تواركة\n\nالأحد 20 دجنبر\n⚽ 16:00 حسنية أكادير × النادي المكناسي\n⚽ 18:00 نهضة الزمامرة × الكوكب المراكشي\n\nالأربعاء 23 دجنبر\n⚽ 16:00 نهضة بركان × وداد تمارة\n⚽ 18:00 المغرب الفاسي × المغرب التطواني\n⚽ 20:00 الجيش الملكي × أمل تيزنيت\n\nالخميس 24 دجنبر\n⚽ 18:00 الرجاء الرياضي × الوداد الرياضي\n\n💬 من سيفوز في قمة الرجاء الرياضي والوداد الرياضي؟ شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية",
+    "titel": "مواعيد مباريات الجولة 11 من إنوي بتوقيت المغرب والديربي البيضاوي الخميس",
+    "quelle_url": "https://anwarpress.com/749696/",
+    "runde": 11,
+    "status": "now"
+  },
+  {
+    "id": "20261218-vorschau-r11-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde11-reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20261218-vorschau-r11.jpg",
+    "caption": "🔥 برنامج الجولة 11 من البطولة الاحترافية إنوي\n📅 من 18 إلى 24 دجنبر 2026 (بتوقيت المغرب)\n\nالجمعة 18 دجنبر\n⚽ 20:00 الفتح الرباطي × الدفاع الحسني الجديدي\n\nالسبت 19 دجنبر\n⚽ 16:00 اتحاد طنجة × اتحاد تواركة\n\nالأحد 20 دجنبر\n⚽ 16:00 حسنية أكادير × النادي المكناسي\n⚽ 18:00 نهضة الزمامرة × الكوكب المراكشي\n\nالأربعاء 23 دجنبر\n⚽ 16:00 نهضة بركان × وداد تمارة\n⚽ 18:00 المغرب الفاسي × المغرب التطواني\n⚽ 20:00 الجيش الملكي × أمل تيزنيت\n\nالخميس 24 دجنبر\n⚽ 18:00 الرجاء الرياضي × الوداد الرياضي\n\n💬 من سيفوز في قمة الرجاء الرياضي والوداد الرياضي؟ شاركونا توقعاتكم في التعليقات\n\n#البطولة_الاحترافية #البطولة_الاحترافية_إنوي #كرة_القدم_المغربية #الدوري_المغربي #Botola",
+    "titel": "مواعيد مباريات الجولة 11 من إنوي بتوقيت المغرب والديربي البيضاوي الخميس",
+    "quelle_url": "https://anwarpress.com/749696/",
+    "runde": 11,
+    "status": "now"
+  },
+  {
+    "id": "20261218-vorschau-r11-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola-vorschau-runde11-story.mp4",
+    "caption": "",
+    "titel": "مواعيد مباريات الجولة 11 من إنوي بتوقيت المغرب والديربي البيضاوي الخميس",
+    "quelle_url": "https://anwarpress.com/749696/",
+    "runde": 11,
+    "status": "now"
   }
 ]
