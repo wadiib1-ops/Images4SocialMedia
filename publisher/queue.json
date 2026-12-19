@@ -35014,7 +35014,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-19T11:06:11+00:00",
     "titel": "رحيمي يهز شباك السد في نهائي السوبر، الفتح يُسقط الجديدي، ومواهب مغربية تتألق مع موناكو",
     "quelle_url": "https://ar.sport.le360.ma/football/ZP4YSWJCIZF35OSXAPM73VANQ4/",
@@ -35025,7 +35025,9 @@
       "20261219-1135-2-fb-feed",
       "20261219-0740-2-fb-feed",
       "20261219-0740-1-fb-feed"
-    ]
+    ],
+    "meta_id": "4629655780638594",
+    "published_at": "2026-12-19T11:09:08.813193+00:00"
   },
   {
     "id": "20261219-sammel-1100-ig-reel",
@@ -35033,7 +35035,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-1100-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-19T11:06:11+00:00",
     "titel": "رحيمي يهز شباك السد في نهائي السوبر، الفتح يُسقط الجديدي، ومواهب مغربية تتألق مع موناكو",
     "quelle_url": "https://ar.sport.le360.ma/football/ZP4YSWJCIZF35OSXAPM73VANQ4/",
@@ -35044,6 +35046,8 @@
       "20261219-1135-2-fb-feed",
       "20261219-0740-2-fb-feed",
       "20261219-0740-1-fb-feed"
-    ]
+    ],
+    "meta_id": "17939144208141817",
+    "published_at": "2026-12-19T11:09:08.813193+00:00"
   }
 ]
