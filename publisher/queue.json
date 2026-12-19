@@ -35265,5 +35265,43 @@
     "status": "published",
     "meta_id": "18125069074987242",
     "published_at": "2026-12-19T16:39:54.517142+00:00"
+  },
+  {
+    "id": "20261219-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T17:05:50+00:00",
+    "titel": "الرباط تقترب من قرعة مونديال 2030، الرجاء يتحدى الأهلي، والزابيري والخنوس وبوعدي في دائرة الإشادة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-18-22-26-990.html",
+    "feed_ids": [
+      "20261219-1340-1-fb-feed",
+      "20261219-1538-2-fb-feed",
+      "20261219-1340-2-fb-feed",
+      "20261219-1637-1-fb-feed",
+      "20261219-1637-2-fb-feed",
+      "20261219-1538-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261219-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T17:05:50+00:00",
+    "titel": "الرباط تقترب من قرعة مونديال 2030، الرجاء يتحدى الأهلي، والزابيري والخنوس وبوعدي في دائرة الإشادة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-18-22-26-990.html",
+    "feed_ids": [
+      "20261219-1340-1-fb-feed",
+      "20261219-1538-2-fb-feed",
+      "20261219-1340-2-fb-feed",
+      "20261219-1637-1-fb-feed",
+      "20261219-1637-2-fb-feed",
+      "20261219-1538-1-fb-feed"
+    ]
   }
 ]
