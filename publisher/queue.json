@@ -35487,5 +35487,41 @@
     "status": "published",
     "meta_id": "18112270502366439",
     "published_at": "2026-12-19T22:43:20.900595+00:00"
+  },
+  {
+    "id": "20261219-sammel-2300-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T23:05:44+00:00",
+    "titel": "رباعية المغرب الفاسي أمام حوريا، بركان يعزز الصدارة، طنجة ثالثا والوزاني يتألق مع أنجي",
+    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%af%d9%83-%d8%ad%d8%b5%d9%88%d9%86-%d8%ad%d9%88%d8%b1%d9%8a%d8%a7-%d9%83%d9%88%d9%86%d8%a7%d9%83%d8%b1%d9%8a-%d8%a7%d9%84%d8%ba%d9%8a%d9%86%d9%8a-%d9%81%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-1858382.html",
+    "feed_ids": [
+      "20261219-2345-1-fb-feed",
+      "20261219-2345-2-fb-feed",
+      "20261219-2138-2-fb-feed",
+      "20261219-2138-1-fb-feed",
+      "20261219-1936-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261219-sammel-2300-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-2300-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-19T23:05:44+00:00",
+    "titel": "رباعية المغرب الفاسي أمام حوريا، بركان يعزز الصدارة، طنجة ثالثا والوزاني يتألق مع أنجي",
+    "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%af%d9%83-%d8%ad%d8%b5%d9%88%d9%86-%d8%ad%d9%88%d8%b1%d9%8a%d8%a7-%d9%83%d9%88%d9%86%d8%a7%d9%83%d8%b1%d9%8a-%d8%a7%d9%84%d8%ba%d9%8a%d9%86%d9%8a-%d9%81%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-1858382.html",
+    "feed_ids": [
+      "20261219-2345-1-fb-feed",
+      "20261219-2345-2-fb-feed",
+      "20261219-2138-2-fb-feed",
+      "20261219-2138-1-fb-feed",
+      "20261219-1936-1-fb-feed"
+    ]
   }
 ]
