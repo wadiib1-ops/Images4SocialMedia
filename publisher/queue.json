@@ -35494,7 +35494,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-19T23:05:44+00:00",
     "titel": "رباعية المغرب الفاسي أمام حوريا، بركان يعزز الصدارة، طنجة ثالثا والوزاني يتألق مع أنجي",
     "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%af%d9%83-%d8%ad%d8%b5%d9%88%d9%86-%d8%ad%d9%88%d8%b1%d9%8a%d8%a7-%d9%83%d9%88%d9%86%d8%a7%d9%83%d8%b1%d9%8a-%d8%a7%d9%84%d8%ba%d9%8a%d9%86%d9%8a-%d9%81%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-1858382.html",
@@ -35504,7 +35504,9 @@
       "20261219-2138-2-fb-feed",
       "20261219-2138-1-fb-feed",
       "20261219-1936-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1133815589478301",
+    "published_at": "2026-12-19T23:06:01.756436+00:00"
   },
   {
     "id": "20261219-sammel-2300-ig-reel",
@@ -35512,7 +35514,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261219-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-19T23:05:44+00:00",
     "titel": "رباعية المغرب الفاسي أمام حوريا، بركان يعزز الصدارة، طنجة ثالثا والوزاني يتألق مع أنجي",
     "quelle_url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d9%81%d8%a7%d8%b3%d9%8a-%d9%8a%d8%af%d9%83-%d8%ad%d8%b5%d9%88%d9%86-%d8%ad%d9%88%d8%b1%d9%8a%d8%a7-%d9%83%d9%88%d9%86%d8%a7%d9%83%d8%b1%d9%8a-%d8%a7%d9%84%d8%ba%d9%8a%d9%86%d9%8a-%d9%81%d9%8a-%d8%a3%d8%a8%d8%b7%d8%a7%d9%84-%d8%a5%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-1858382.html",
@@ -35522,6 +35524,8 @@
       "20261219-2138-2-fb-feed",
       "20261219-2138-1-fb-feed",
       "20261219-1936-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18059804444812025",
+    "published_at": "2026-12-19T23:06:01.756436+00:00"
   }
 ]
