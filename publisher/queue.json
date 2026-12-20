@@ -36266,7 +36266,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-20T23:04:52+00:00",
     "titel": "سداسية الركراكي مع رين، سقوط الرجاء بالقاهرة، تمديد الزمراوي، عثرة المكناسي وتألق بلمختار",
     "quelle_url": "https://ar.sport.le360.ma/football/2VUKU3BUO5HY5G2CXF5FFTDSBY/",
@@ -36277,7 +36277,9 @@
       "20261220-2136-1-fb-feed",
       "20261220-2335-1-fb-feed",
       "20261220-2335-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1822810758974346",
+    "published_at": "2026-12-20T23:05:19.603714+00:00"
   },
   {
     "id": "20261220-sammel-2300-ig-reel",
@@ -36285,7 +36287,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-20T23:04:52+00:00",
     "titel": "سداسية الركراكي مع رين، سقوط الرجاء بالقاهرة، تمديد الزمراوي، عثرة المكناسي وتألق بلمختار",
     "quelle_url": "https://ar.sport.le360.ma/football/2VUKU3BUO5HY5G2CXF5FFTDSBY/",
@@ -36296,6 +36298,8 @@
       "20261220-2136-1-fb-feed",
       "20261220-2335-1-fb-feed",
       "20261220-2335-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18661207408056130",
+    "published_at": "2026-12-20T23:05:19.603714+00:00"
   }
 ]
