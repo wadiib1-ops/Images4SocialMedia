@@ -35743,5 +35743,43 @@
     "status": "published",
     "meta_id": "18185829856449548",
     "published_at": "2026-12-20T10:39:06.588961+00:00"
+  },
+  {
+    "id": "20261220-sammel-1100-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T11:06:40+00:00",
+    "titel": "فوز قاتل للجيش الملكي، أول أهداف إيدير مع سان جيرمان، تألق العيناوي والواحدي واحتجاج الجديدي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-19-20-58-322.html",
+    "feed_ids": [
+      "20261220-0737-1-fb-feed",
+      "20261220-1137-2-fb-feed",
+      "20261220-0737-2-fb-feed",
+      "20261220-0937-1-fb-feed",
+      "20261220-0937-2-fb-feed",
+      "20261220-1137-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261220-sammel-1100-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T11:06:40+00:00",
+    "titel": "فوز قاتل للجيش الملكي، أول أهداف إيدير مع سان جيرمان، تألق العيناوي والواحدي واحتجاج الجديدي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-19-20-58-322.html",
+    "feed_ids": [
+      "20261220-0737-1-fb-feed",
+      "20261220-1137-2-fb-feed",
+      "20261220-0737-2-fb-feed",
+      "20261220-0937-1-fb-feed",
+      "20261220-0937-2-fb-feed",
+      "20261220-1137-1-fb-feed"
+    ]
   }
 ]
