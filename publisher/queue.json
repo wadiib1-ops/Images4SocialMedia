@@ -36001,5 +36001,43 @@
     "quelle_url": "https://www.hesport.com/%D8%A8%D9%86%D9%82%D8%B7%D9%8A%D8%A8-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D9%83%D9%86%D8%A7%D8%B3%D9%8A-464296.html",
     "meta_id": "17977959207190257",
     "published_at": "2026-12-20T16:44:03.850879+00:00"
+  },
+  {
+    "id": "20261220-sammel-1700-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T17:07:43+00:00",
+    "titel": "صدارة بركان، تعادل الوداد الودي، طموح الجيش الملكي القاري، وفاء لاعبي طنجة وعودة بنقطيب إلى المكناسي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-19-23-09-23.html",
+    "feed_ids": [
+      "20261220-1545-2-fb-feed",
+      "20261220-1738-1-fb-feed",
+      "20261220-1340-1-fb-feed",
+      "20261220-1340-2-fb-feed",
+      "20261220-1545-1-fb-feed",
+      "20261220-1738-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261220-sammel-1700-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261220-sammel-1700-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-20T17:07:43+00:00",
+    "titel": "صدارة بركان، تعادل الوداد الودي، طموح الجيش الملكي القاري، وفاء لاعبي طنجة وعودة بنقطيب إلى المكناسي",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-19-23-09-23.html",
+    "feed_ids": [
+      "20261220-1545-2-fb-feed",
+      "20261220-1738-1-fb-feed",
+      "20261220-1340-1-fb-feed",
+      "20261220-1340-2-fb-feed",
+      "20261220-1545-1-fb-feed",
+      "20261220-1738-2-fb-feed"
+    ]
   }
 ]
