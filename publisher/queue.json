@@ -35680,7 +35680,9 @@
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261220-1137-1-fb.jpg",
     "titel": "العيناوي يتألق في فوز لايبزيغ على دورتموند بثنائية نظيفة",
     "quelle_url": "https://www.almountakhab.com/node/13234272",
-    "status": "now"
+    "status": "published",
+    "meta_id": "122229059174577271",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   },
   {
     "id": "20261220-1137-1-ig-feed",
@@ -35690,7 +35692,9 @@
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261220-1137-1-ig.jpg",
     "titel": "العيناوي يتألق في فوز لايبزيغ على دورتموند بثنائية نظيفة",
     "quelle_url": "https://www.almountakhab.com/node/13234272",
-    "status": "now"
+    "status": "published",
+    "meta_id": "17920733577558726",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   },
   {
     "id": "20261220-1137-1-ig-story",
@@ -35700,7 +35704,9 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261220-1137-1-story-text.mp4",
     "titel": "العيناوي يتألق في فوز لايبزيغ على دورتموند بثنائية نظيفة",
     "quelle_url": "https://www.almountakhab.com/node/13234272",
-    "status": "now"
+    "status": "published",
+    "meta_id": "18123739223095293",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   },
   {
     "id": "20261220-1137-2-fb-feed",
@@ -35710,7 +35716,9 @@
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261220-1137-2-fb.jpg",
     "titel": "يونس إيدير يسجل أول أهدافه مع باريس سان جيرمان في كأس فرنسا",
     "quelle_url": "https://www.almountakhab.com/node/13234277",
-    "status": "now"
+    "status": "published",
+    "meta_id": "122229059348577271",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   },
   {
     "id": "20261220-1137-2-ig-feed",
@@ -35720,7 +35728,9 @@
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261220-1137-2-ig.jpg",
     "titel": "يونس إيدير يسجل أول أهدافه مع باريس سان جيرمان في كأس فرنسا",
     "quelle_url": "https://www.almountakhab.com/node/13234277",
-    "status": "now"
+    "status": "published",
+    "meta_id": "18206355127347901",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   },
   {
     "id": "20261220-1137-2-ig-story",
@@ -35730,6 +35740,8 @@
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261220-1137-2-story-text.mp4",
     "titel": "يونس إيدير يسجل أول أهدافه مع باريس سان جيرمان في كأس فرنسا",
     "quelle_url": "https://www.almountakhab.com/node/13234277",
-    "status": "now"
+    "status": "published",
+    "meta_id": "18185829856449548",
+    "published_at": "2026-12-20T10:39:06.588961+00:00"
   }
 ]
