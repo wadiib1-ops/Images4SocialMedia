@@ -37079,7 +37079,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T23:06:09+00:00",
     "titel": "النصيري يلحق برونالدو، برشلونة ينسحب من صفقة الحيداوي، إشادة بالركراكي وموعد الماص وبيراميدز",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%86%d8%b5%d9%8a%d8%b1%d9%8a-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d9%87%d8%b2-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%83-%d9%88%d9%8a%d8%ac%d8%a7%d9%88%d8%b1-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af-464497.html",
@@ -37090,7 +37090,9 @@
       "20261221-1937-1-fb-feed",
       "20261221-1937-2-fb-feed",
       "20261221-2140-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2367911847293199",
+    "published_at": "2026-12-21T23:06:26.530507+00:00"
   },
   {
     "id": "20261221-sammel-2300-ig-reel",
@@ -37098,7 +37100,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-2300-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T23:06:09+00:00",
     "titel": "النصيري يلحق برونالدو، برشلونة ينسحب من صفقة الحيداوي، إشادة بالركراكي وموعد الماص وبيراميدز",
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d9%86%d8%b5%d9%8a%d8%b1%d9%8a-%d9%8a%d9%88%d8%a7%d8%b5%d9%84-%d9%87%d8%b2-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d9%83-%d9%88%d9%8a%d8%ac%d8%a7%d9%88%d8%b1-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af-464497.html",
@@ -37109,6 +37111,8 @@
       "20261221-1937-1-fb-feed",
       "20261221-1937-2-fb-feed",
       "20261221-2140-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18161244529520671",
+    "published_at": "2026-12-21T23:06:26.530507+00:00"
   }
 ]
