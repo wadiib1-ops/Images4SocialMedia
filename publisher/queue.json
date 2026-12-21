@@ -36311,7 +36311,9 @@
     "titel": "نتائج الجولة 13 من القسم الثاني: الدشيرة والخميسات يتقاسمان الصدارة بـ27 نقطة",
     "quelle_url": "https://www.flashscore.de/fussball/marokko/botola-2/ergebnisse/",
     "runde": 13,
-    "status": "now"
+    "status": "published",
+    "meta_id": "2254087998470979",
+    "published_at": "2026-12-21T05:53:38.799377+00:00"
   },
   {
     "id": "2026-12-21-botola2-ig-story",
@@ -36322,7 +36324,9 @@
     "titel": "نتائج الجولة 13 من القسم الثاني: الدشيرة والخميسات يتقاسمان الصدارة بـ27 نقطة",
     "quelle_url": "https://www.flashscore.de/fussball/marokko/botola-2/ergebnisse/",
     "runde": 13,
-    "status": "now"
+    "status": "published",
+    "meta_id": "18140119238499433",
+    "published_at": "2026-12-21T05:53:38.799377+00:00"
   },
   {
     "id": "2026-12-21-botola2-ig-reel",
@@ -36333,6 +36337,8 @@
     "titel": "نتائج الجولة 13 من القسم الثاني: الدشيرة والخميسات يتقاسمان الصدارة بـ27 نقطة",
     "quelle_url": "https://www.flashscore.de/fussball/marokko/botola-2/ergebnisse/",
     "runde": 13,
-    "status": "now"
+    "status": "published",
+    "meta_id": "18101979290398769",
+    "published_at": "2026-12-21T05:53:38.799377+00:00"
   }
 ]
