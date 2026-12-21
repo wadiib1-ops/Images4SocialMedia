@@ -36821,7 +36821,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T17:08:08+00:00",
     "titel": "بوعدي الأفضل في السيتي، جائزة لوزان في هولندا، الزابيري ويامال بالدارجة وتجديد مرتقب لبنشرقي",
     "quelle_url": "https://www.almountakhab.com/node/13234333",
@@ -36832,7 +36832,9 @@
       "202612211340-2-fb-feed",
       "20261221-1555-2-fb-feed",
       "202612211340-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1055940550140623",
+    "published_at": "2026-12-21T17:08:50.135049+00:00"
   },
   {
     "id": "20261221-sammel-1800-ig-reel",
@@ -36840,7 +36842,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-21T17:08:08+00:00",
     "titel": "بوعدي الأفضل في السيتي، جائزة لوزان في هولندا، الزابيري ويامال بالدارجة وتجديد مرتقب لبنشرقي",
     "quelle_url": "https://www.almountakhab.com/node/13234333",
@@ -36851,6 +36853,8 @@
       "202612211340-2-fb-feed",
       "20261221-1555-2-fb-feed",
       "202612211340-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18116266034274271",
+    "published_at": "2026-12-21T17:08:50.135049+00:00"
   }
 ]
