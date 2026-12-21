@@ -36556,5 +36556,43 @@
     "status": "published",
     "meta_id": "18018644633761323",
     "published_at": "2026-12-21T10:43:13.910263+00:00"
+  },
+  {
+    "id": "20261221-sammel-1100-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T11:07:26+00:00",
+    "titel": "الخنوس على رادار مانشستر يونايتد، حارث يتألق في خماسية مارسيليا، هدف ليونس طه وبنجديدة يتحدث عن الرجاء",
+    "quelle_url": "https://www.almountakhab.com/node/13234314",
+    "feed_ids": [
+      "20261221-0745-1-fb-feed",
+      "202612211135-1-fb-feed",
+      "20261221-0745-2-fb-feed",
+      "20261221-0940-1-fb-feed",
+      "20261221-0940-2-fb-feed",
+      "202612211135-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261221-sammel-1100-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261221-sammel-1100-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-21T11:07:26+00:00",
+    "titel": "الخنوس على رادار مانشستر يونايتد، حارث يتألق في خماسية مارسيليا، هدف ليونس طه وبنجديدة يتحدث عن الرجاء",
+    "quelle_url": "https://www.almountakhab.com/node/13234314",
+    "feed_ids": [
+      "20261221-0745-1-fb-feed",
+      "202612211135-1-fb-feed",
+      "20261221-0745-2-fb-feed",
+      "20261221-0940-1-fb-feed",
+      "20261221-0940-2-fb-feed",
+      "202612211135-2-fb-feed"
+    ]
   }
 ]
