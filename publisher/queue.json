@@ -37626,5 +37626,43 @@
     "status": "published",
     "meta_id": "18109687178017878",
     "published_at": "2026-12-22T16:42:14.712828+00:00"
+  },
+  {
+    "id": "20261222-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261222-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T17:06:46+00:00",
+    "titel": "ديربي الرجاء والوداد بجمهور واحد، حكيمي وتمديد العقد، الزلزولي باق في بيتيس ومارسيليا يتمسك بأكرد",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-11-51-91.html",
+    "feed_ids": [
+      "20261222-1740-1-fb-feed",
+      "20261222-1537-2-fb-feed",
+      "20261222-1236-1-fb-feed",
+      "20261222-1740-2-fb-feed",
+      "20261222-1537-1-fb-feed",
+      "20261222-1236-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261222-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261222-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T17:06:46+00:00",
+    "titel": "ديربي الرجاء والوداد بجمهور واحد، حكيمي وتمديد العقد، الزلزولي باق في بيتيس ومارسيليا يتمسك بأكرد",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-11-51-91.html",
+    "feed_ids": [
+      "20261222-1740-1-fb-feed",
+      "20261222-1537-2-fb-feed",
+      "20261222-1236-1-fb-feed",
+      "20261222-1740-2-fb-feed",
+      "20261222-1537-1-fb-feed",
+      "20261222-1236-2-fb-feed"
+    ]
   }
 ]
