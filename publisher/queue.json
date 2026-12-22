@@ -37554,5 +37554,65 @@
     "status": "published",
     "meta_id": "18123099224061249",
     "published_at": "2026-12-22T14:40:40.143080+00:00"
+  },
+  {
+    "id": "20261222-1740-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261222-1740-1-fb.jpg",
+    "caption": "أعلن الرجاء الرياضي أن بيع تذاكر مباراة الديربي أمام الوداد الرياضي سيقتصر على جماهيره فقط، تطبيقا لما ورد في بلاغ العصبة الوطنية لكرة القدم الاحترافية.\n\nوتقام المواجهة يوم الخميس المقبل على أرضية مركب محمد الخامس، بحضور أنصار الرجاء وحدهم.\n\nوبهذا القرار ينتهي الجدل الذي سبق اللقاء بشأن إمكانية السماح بحضور جماهير الفريقين معا.\n\nهل تعتبرون قرار حضور جماهير الرجاء فقط مناسبا لهذه المباراة؟\n\n#الرجاء #الوداد #الديربي",
+    "titel": "الرجاء يعلن: ديربي الوداد بحضور جماهير الرجاء فقط",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-11-51-91.html",
+    "status": "now"
+  },
+  {
+    "id": "20261222-1740-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261222-1740-1-ig.jpg",
+    "caption": "الديربي البيضاوي بجمهور واحد! 🏟️\n\nالرجاء يؤكد رسميا أن تذاكر مواجهة الوداد ستباع لأنصاره فقط، وفق بلاغ العصبة الاحترافية.\n\nالموعد الخميس المقبل في مركب محمد الخامس، وبذلك يُطوى الجدل حول حضور الجمهورين. ⚽🔥\n\n#الرجاء #الوداد #الديربي #البطولة_الاحترافية #كرة_القدم_المغربية",
+    "titel": "الرجاء يعلن: ديربي الوداد بحضور جماهير الرجاء فقط",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-11-51-91.html",
+    "status": "now"
+  },
+  {
+    "id": "20261222-1740-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261222-1740-1-story-text.mp4",
+    "caption": "",
+    "titel": "الرجاء يعلن: ديربي الوداد بحضور جماهير الرجاء فقط",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-11-51-91.html",
+    "status": "now"
+  },
+  {
+    "id": "20261222-1740-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261222-1740-2-fb.jpg",
+    "caption": "يريد أولمبيك مارسيليا الحفاظ على خدمات المدافع الدولي المغربي نايف أكرد خلال فترة الانتقالات الشتوية المقبلة.\n\nوأكد مدرب الفريق تمسكه ببقاء اللاعب، مشيرا إلى أن أكرد يرغب بدوره في مواصلة مشواره مع النادي، وكذلك زميله بيير إيميل هويبيرغ.\n\nويرتبط أكرد بعقد مع مارسيليا يمتد حتى 30 يونيو 2030.\n\nهل ترون أن البقاء في مارسيليا هو الخيار الأنسب لأكرد؟\n\n#أكرد #مارسيليا #المنتخب_المغربي",
+    "titel": "مارسيليا يتمسك بالاحتفاظ بنايف أكرد",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-12-38-760.html",
+    "status": "now"
+  },
+  {
+    "id": "20261222-1740-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261222-1740-2-ig.jpg",
+    "caption": "مارسيليا لا يريد التفريط في أكرد! 🔵\n\nمدرب النادي الفرنسي يؤكد رغبته في بقاء المدافع المغربي خلال الميركاتو الشتوي، ويشير إلى أن اللاعب يريد الاستمرار بدوره. ⚽\n\nعقد أكرد يمتد حتى منتصف 2030. 🔥\n\n#أكرد #مارسيليا #الدوري_الفرنسي #المنتخب_المغربي #الميركاتو",
+    "titel": "مارسيليا يتمسك بالاحتفاظ بنايف أكرد",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-12-38-760.html",
+    "status": "now"
+  },
+  {
+    "id": "20261222-1740-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261222-1740-3-story-text.mp4",
+    "caption": "",
+    "titel": "مارسيليا يتمسك بالاحتفاظ بنايف أكرد",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-12-38-760.html",
+    "status": "now"
   }
 ]
