@@ -37258,5 +37258,35 @@
     "status": "published",
     "meta_id": "18119324342335228",
     "published_at": "2026-12-22T06:44:08.959479+00:00"
+  },
+  {
+    "id": "20261222-0835-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261222-0835-1-fb.jpg",
+    "caption": "أكدت مصادر قريبة من مجلس إدارة الرجاء الرياضي أن النادي لا يفكر في إقالة مدربه عبد الكريم الجيناني بعد الخسارة أمام الأهلي المصري في كأس الكونفدرالية الإفريقية.\n\nووفق المعطيات المتداولة، يتجه المسؤولون إلى الحفاظ على الاستقرار التقني وعدم تغيير الطاقم في هذه المرحلة، على أن يواصل المدرب مهامه إلى نهاية الموسم الجاري.\n\nويستعد الفريق الأخضر لمواجهة الوداد في الديربي يوم الخميس المقبل ضمن البطولة الاحترافية.\n\nهل ترون أن الاستقرار التقني هو الخيار الأنسب للرجاء في هذه المرحلة؟\n\n#الرجاء_الرياضي #الجيناني #البطولة_الاحترافية",
+    "titel": "الرجاء يتمسك بالجيناني ولا نية لإقالته بعد الخسارة أمام الأهلي",
+    "quelle_url": "https://ar.sport.le360.ma/football/IJPEU3BMPJHWFES7ITYA4BRNYI/",
+    "status": "now"
+  },
+  {
+    "id": "20261222-0835-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261222-0835-1-ig.jpg",
+    "caption": "⚽ الرجاء يضع الثقة في الجيناني!\n\nرغم الخسارة أمام الأهلي المصري، لا تفكر الإدارة في الانفصال عن المدرب.\n\n🔒 الهدف الحفاظ على الاستقرار التقني حتى نهاية الموسم.\n\n🔥 والديربي أمام الوداد ينتظر الفريق يوم الخميس المقبل.\n\n#الرجاء #الجيناني #الديربي #البطولة_الاحترافية #كرة_القدم_المغربية",
+    "titel": "الرجاء يتمسك بالجيناني ولا نية لإقالته بعد الخسارة أمام الأهلي",
+    "quelle_url": "https://ar.sport.le360.ma/football/IJPEU3BMPJHWFES7ITYA4BRNYI/",
+    "status": "now"
+  },
+  {
+    "id": "20261222-0835-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261222-0835-1-story-text.mp4",
+    "caption": "",
+    "titel": "الرجاء يتمسك بالجيناني ولا نية لإقالته بعد الخسارة أمام الأهلي",
+    "quelle_url": "https://ar.sport.le360.ma/football/IJPEU3BMPJHWFES7ITYA4BRNYI/",
+    "status": "now"
   }
 ]
