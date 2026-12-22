@@ -37883,5 +37883,43 @@
     "status": "published",
     "meta_id": "18086871443355705",
     "published_at": "2026-12-22T22:39:45.716823+00:00"
+  },
+  {
+    "id": "20261222-sammel-2359-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261222-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T23:04:45+00:00",
+    "titel": "مقاطعة جماهيرية للديربي البيضاوي، ثلاثي مغربي في فوربس، إيقاف الوادني وفافا، ثورة عبوب في الرجاء",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-17-35-261.html",
+    "feed_ids": [
+      "20261222-1935-2-fb-feed",
+      "20261222-1935-1-fb-feed",
+      "20261222-2345-1-fb-feed",
+      "20261222-2140-1-fb-feed",
+      "20261222-2345-2-fb-feed",
+      "20261222-2140-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261222-sammel-2359-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261222-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-22T23:04:45+00:00",
+    "titel": "مقاطعة جماهيرية للديربي البيضاوي، ثلاثي مغربي في فوربس، إيقاف الوادني وفافا، ثورة عبوب في الرجاء",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-22-17-35-261.html",
+    "feed_ids": [
+      "20261222-1935-2-fb-feed",
+      "20261222-1935-1-fb-feed",
+      "20261222-2345-1-fb-feed",
+      "20261222-2140-1-fb-feed",
+      "20261222-2345-2-fb-feed",
+      "20261222-2140-2-fb-feed"
+    ]
   }
 ]
