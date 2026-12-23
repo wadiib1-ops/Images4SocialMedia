@@ -38425,5 +38425,39 @@
     "quelle_url": "https://www.hesport.com/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a-%d9%8a%d9%83%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%ac-%d9%84%d8%a3%d9%8a%d9%88%d8%a8-%d8%a7%d9%84-464531.html",
     "meta_id": "18430783618159472",
     "published_at": "2026-12-23T16:43:07.378427+00:00"
+  },
+  {
+    "id": "20261223-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261223-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-23T17:04:10+00:00",
+    "titel": "الوداد بدون ناسي والرجاء بدون قنيديل قبل الديربي، سامرفيل يكشف سر تصدي بونو، وأيوب الهلالي يتألق في لاماسيا",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/5QJCGQYQLRB6PC32GCSPIXDDMA/",
+    "feed_ids": [
+      "20261223-1346-1-fb-feed",
+      "20261223-1740-1-fb-feed",
+      "20261223-1346-2-fb-feed",
+      "20261223-1740-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261223-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261223-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-23T17:04:10+00:00",
+    "titel": "الوداد بدون ناسي والرجاء بدون قنيديل قبل الديربي، سامرفيل يكشف سر تصدي بونو، وأيوب الهلالي يتألق في لاماسيا",
+    "quelle_url": "https://ar.sport.le360.ma/football/botola/5QJCGQYQLRB6PC32GCSPIXDDMA/",
+    "feed_ids": [
+      "20261223-1346-1-fb-feed",
+      "20261223-1740-1-fb-feed",
+      "20261223-1346-2-fb-feed",
+      "20261223-1740-2-fb-feed"
+    ]
   }
 ]
