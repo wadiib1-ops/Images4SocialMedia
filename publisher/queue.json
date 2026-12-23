@@ -38686,7 +38686,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261223-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-23T23:05:37+00:00",
     "titel": "ريال مدريد يهدد بسحب برنابيو من المونديال، هييرو يشيد بالملف المغربي، فوز المغرب الفاسي وتعادل نهضة بركان",
     "quelle_url": "https://www.hesport.com/%d9%85%d9%84%d8%b9%d8%a8-%d8%a7%d9%84%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%8a%d9%8f%d8%b1%d8%b9%d8%a8-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7-464573.html",
@@ -38697,7 +38697,9 @@
       "20261223-2035-2-fb-feed",
       "20261223-1950-1-fb-feed",
       "20261223-2340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2236996250244894",
+    "published_at": "2026-12-23T23:05:55.437214+00:00"
   },
   {
     "id": "20261223-sammel-2359-ig-reel",
@@ -38705,7 +38707,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261223-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-23T23:05:37+00:00",
     "titel": "ريال مدريد يهدد بسحب برنابيو من المونديال، هييرو يشيد بالملف المغربي، فوز المغرب الفاسي وتعادل نهضة بركان",
     "quelle_url": "https://www.hesport.com/%d9%85%d9%84%d8%b9%d8%a8-%d8%a7%d9%84%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%8a%d9%8f%d8%b1%d8%b9%d8%a8-%d8%a7%d9%84%d8%a5%d8%b3%d8%a8%d8%a7%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7-464573.html",
@@ -38716,6 +38718,8 @@
       "20261223-2035-2-fb-feed",
       "20261223-1950-1-fb-feed",
       "20261223-2340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18146996200613806",
+    "published_at": "2026-12-23T23:05:55.437214+00:00"
   }
 ]
