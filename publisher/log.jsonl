@@ -5806,3 +5806,10 @@
 {"zeit": "24.12.2026 07:43:24", "aktion": "fehlgeschlagen", "beitrag": "20261224-0739-2-ig-feed", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht werden\",\"fbtrace_id\":\"ABRsV49soLHngEsOLP6XCjz\"}}"}
 {"zeit": "24.12.2026 07:44:56", "aktion": "veröffentlicht", "beitrag": "20261224-0739-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17983401477176219"}
 {"zeit": "24.12.2026 07:44:56", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3020 Einträge geprüft"}
+{"zeit": "24.12.2026 09:41:36", "aktion": "veröffentlicht", "beitrag": "20261224-0934-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229527798577271"}
+{"zeit": "24.12.2026 09:41:45", "aktion": "veröffentlicht", "beitrag": "20261224-0934-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18107742686411162"}
+{"zeit": "24.12.2026 09:43:21", "aktion": "veröffentlicht", "beitrag": "20261224-0934-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18125001878324635"}
+{"zeit": "24.12.2026 09:43:26", "aktion": "veröffentlicht", "beitrag": "20261224-0934-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229528038577271"}
+{"zeit": "24.12.2026 09:43:37", "aktion": "veröffentlicht", "beitrag": "20261224-0934-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18127335431286142"}
+{"zeit": "24.12.2026 09:44:10", "aktion": "veröffentlicht", "beitrag": "20261224-0934-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18005098230018751"}
+{"zeit": "24.12.2026 09:44:10", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3026 Einträge geprüft"}
