@@ -39475,5 +39475,43 @@
     "quelle_url": "https://www.hesport.com/%D9%84%D9%82%D8%AC%D8%B9-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%B9%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B3%D8%A7%D9%86%D8%AF-%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%B3-464667.html",
     "meta_id": "18105615947394423",
     "published_at": "2026-12-24T22:43:43.388945+00:00"
+  },
+  {
+    "id": "20261224-sammel-2359-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261224-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T23:06:05+00:00",
+    "titel": "الرجاء يهزم الوداد بهدف قاتل، حكيمي في تشكيلة ترانسفير ماركت، المغرب ومونديال الأندية 2029، السودان ولقجع، حيداوي وإصابة حمودان",
+    "quelle_url": "https://ar.sport.le360.ma/football/RSWSAD7UR5G6RCNEDBZM22MOFA/",
+    "feed_ids": [
+      "20261224-2140-1-fb-feed",
+      "20261224-2340-1-fb-feed",
+      "20261224-1945-2-fb-feed",
+      "20261224-2340-2-fb-feed",
+      "20261224-1945-1-fb-feed",
+      "20261224-2140-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261224-sammel-2359-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261224-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T23:06:05+00:00",
+    "titel": "الرجاء يهزم الوداد بهدف قاتل، حكيمي في تشكيلة ترانسفير ماركت، المغرب ومونديال الأندية 2029، السودان ولقجع، حيداوي وإصابة حمودان",
+    "quelle_url": "https://ar.sport.le360.ma/football/RSWSAD7UR5G6RCNEDBZM22MOFA/",
+    "feed_ids": [
+      "20261224-2140-1-fb-feed",
+      "20261224-2340-1-fb-feed",
+      "20261224-1945-2-fb-feed",
+      "20261224-2340-2-fb-feed",
+      "20261224-1945-1-fb-feed",
+      "20261224-2140-2-fb-feed"
+    ]
   }
 ]
