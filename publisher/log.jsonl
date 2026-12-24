@@ -5851,3 +5851,10 @@
 {"zeit": "24.12.2026 18:05:41", "aktion": "veröffentlicht", "beitrag": "20261224-sammel-1800-fb-reel", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 1220427910660992"}
 {"zeit": "24.12.2026 18:06:39", "aktion": "veröffentlicht", "beitrag": "20261224-sammel-1800-ig-reel", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18123076322588324"}
 {"zeit": "24.12.2026 18:06:40", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3055 Einträge geprüft"}
+{"zeit": "24.12.2026 19:40:05", "aktion": "fehlgeschlagen", "beitrag": "20261224-1945-1-fb-feed", "plattform": "facebook", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"ALO4kSFhlNthmB-GUsqR-Ed\"}}"}
+{"zeit": "24.12.2026 19:40:22", "aktion": "veröffentlicht", "beitrag": "20261224-1945-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18094198796292048"}
+{"zeit": "24.12.2026 19:40:59", "aktion": "veröffentlicht", "beitrag": "20261224-1945-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18347694919256041"}
+{"zeit": "24.12.2026 19:41:05", "aktion": "veröffentlicht", "beitrag": "20261224-1945-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229577370577271"}
+{"zeit": "24.12.2026 19:41:20", "aktion": "veröffentlicht", "beitrag": "20261224-1945-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18350422846254257"}
+{"zeit": "24.12.2026 19:41:58", "aktion": "veröffentlicht", "beitrag": "20261224-1945-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18427088812159924"}
+{"zeit": "24.12.2026 19:41:58", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3061 Einträge geprüft"}
