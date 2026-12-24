@@ -39206,5 +39206,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-24-15-48-180.html",
     "meta_id": "18420149956092785",
     "published_at": "2026-12-24T16:43:48.522257+00:00"
+  },
+  {
+    "id": "20261224-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261224-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T17:05:16+00:00",
+    "titel": "حكيمي وبوعدي والصيباري بين أفضل 100 لاعب، قائمة الوداد للديربي، نهاية مهام فيلدا، رحيل هلال الفردوسي، بونو مع يامال وسادل إلى طنجة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-24-14-06-276.html",
+    "feed_ids": [
+      "20261224-1535-1-fb-feed",
+      "20261224-1740-1-fb-feed",
+      "20261224-1345-1-fb-feed",
+      "20261224-1345-2-fb-feed",
+      "20261224-1535-2-fb-feed",
+      "20261224-1740-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261224-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261224-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-24T17:05:16+00:00",
+    "titel": "حكيمي وبوعدي والصيباري بين أفضل 100 لاعب، قائمة الوداد للديربي، نهاية مهام فيلدا، رحيل هلال الفردوسي، بونو مع يامال وسادل إلى طنجة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-24-14-06-276.html",
+    "feed_ids": [
+      "20261224-1535-1-fb-feed",
+      "20261224-1740-1-fb-feed",
+      "20261224-1345-1-fb-feed",
+      "20261224-1345-2-fb-feed",
+      "20261224-1535-2-fb-feed",
+      "20261224-1740-2-fb-feed"
+    ]
   }
 ]
