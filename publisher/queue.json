@@ -39742,7 +39742,8 @@
     "titel": "مواعيد الجولة 12 من إنوي بتوقيت المغرب: الكوكب والفتح يفتتحان الجمعة وقمة المكناسي والمغرب الفاسي السبت",
     "quelle_url": "https://www.kooora.com/كرة-قدم/القوائم/جدول-مباريات-الدوري-المغربي-2026-2027-القنوات-الناقلة-والترتيب/blt0e67d00da3b963dd",
     "runde": 12,
-    "status": "now"
+    "status": "failed",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Unable to fetch video file from URL.\",\"type\":\"OAuthException\",\"code\":389,\"error_subcode\":1363057,\"is_transient\":false,\"error_user_title\":\"Video konnte nicht von der URL abgerufen werden\",\"error_user_msg\":\"Das Video konnte nicht von der URL abgerufen werden.\",\"fbtrace_id\":\"A65uBupTUHCqrIkmUC2vhzC\"}}"
   },
   {
     "id": "20261225-vorschau-r12-ig-reel",
@@ -39754,7 +39755,9 @@
     "titel": "مواعيد الجولة 12 من إنوي بتوقيت المغرب: الكوكب والفتح يفتتحان الجمعة وقمة المكناسي والمغرب الفاسي السبت",
     "quelle_url": "https://www.kooora.com/كرة-قدم/القوائم/جدول-مباريات-الدوري-المغربي-2026-2027-القنوات-الناقلة-والترتيب/blt0e67d00da3b963dd",
     "runde": 12,
-    "status": "now"
+    "status": "published",
+    "meta_id": "18120721556046391",
+    "published_at": "2026-12-25T10:43:57.874017+00:00"
   },
   {
     "id": "20261225-vorschau-r12-ig-story",
@@ -39765,6 +39768,8 @@
     "titel": "مواعيد الجولة 12 من إنوي بتوقيت المغرب: الكوكب والفتح يفتتحان الجمعة وقمة المكناسي والمغرب الفاسي السبت",
     "quelle_url": "https://www.kooora.com/كرة-قدم/القوائم/جدول-مباريات-الدوري-المغربي-2026-2027-القنوات-الناقلة-والترتيب/blt0e67d00da3b963dd",
     "runde": 12,
-    "status": "now"
+    "status": "published",
+    "meta_id": "18255244651311754",
+    "published_at": "2026-12-25T10:43:57.874017+00:00"
   }
 ]
