@@ -40346,7 +40346,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T23:05:23+00:00",
     "titel": "أندية أوروبية تلاحق بلحيان، تعادل الكوكب والفتح، بنرقية يقود مباراة الوداد، تخفيف عقوبة الوداني، حصيلة مؤسسة المغرب 2030، العصبة ترفض طلب الفتح",
     "quelle_url": "https://www.elbotola.com/article/2026-12-25-17-52-309.html",
@@ -40357,7 +40357,9 @@
       "20261225-2140-2-fb-feed",
       "20261225-1938-1-fb-feed",
       "20261225-1938-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1154115994284800",
+    "published_at": "2026-12-25T23:05:48.685436+00:00"
   },
   {
     "id": "20261225-sammel-2359-ig-reel",
@@ -40365,7 +40367,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T23:05:23+00:00",
     "titel": "أندية أوروبية تلاحق بلحيان، تعادل الكوكب والفتح، بنرقية يقود مباراة الوداد، تخفيف عقوبة الوداني، حصيلة مؤسسة المغرب 2030، العصبة ترفض طلب الفتح",
     "quelle_url": "https://www.elbotola.com/article/2026-12-25-17-52-309.html",
@@ -40376,6 +40378,8 @@
       "20261225-2140-2-fb-feed",
       "20261225-1938-1-fb-feed",
       "20261225-1938-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18444676645178401",
+    "published_at": "2026-12-25T23:05:48.685436+00:00"
   }
 ]
