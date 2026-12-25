@@ -39791,7 +39791,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T11:06:15+00:00",
     "titel": "بنشرقي ينقذ الأهلي بثنائية، آيت بودلال مع رين حتى 2030، منحة الديربي لأسرة الفردوسي، برشلونة وبونيدا، أمل تيزنيت والرجاء، الصديقي يغادر طنجة",
     "quelle_url": "https://www.hespress.com/%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a8%d9%86%d8%b4%d8%b1%d9%82%d9%8a-%d8%aa%d9%86%d9%82%d8%b0-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%87%d8%b2%d9%8a%d9%85%d8%a9-1861154.html",
@@ -39802,7 +39802,9 @@
       "20261225-0937-2-fb-feed",
       "20261225-1145-1-fb-feed",
       "20261225-1145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "3347208868822787",
+    "published_at": "2026-12-25T11:06:36.443973+00:00"
   },
   {
     "id": "20261225-sammel-1200-ig-reel",
@@ -39810,7 +39812,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T11:06:15+00:00",
     "titel": "بنشرقي ينقذ الأهلي بثنائية، آيت بودلال مع رين حتى 2030، منحة الديربي لأسرة الفردوسي، برشلونة وبونيدا، أمل تيزنيت والرجاء، الصديقي يغادر طنجة",
     "quelle_url": "https://www.hespress.com/%d8%ab%d9%86%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a8%d9%86%d8%b4%d8%b1%d9%82%d9%8a-%d8%aa%d9%86%d9%82%d8%b0-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%85%d9%86-%d8%a7%d9%84%d9%87%d8%b2%d9%8a%d9%85%d8%a9-1861154.html",
@@ -39821,6 +39823,8 @@
       "20261225-0937-2-fb-feed",
       "20261225-1145-1-fb-feed",
       "20261225-1145-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18093941303302233",
+    "published_at": "2026-12-25T11:06:36.443973+00:00"
   }
 ]
