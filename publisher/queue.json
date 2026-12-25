@@ -40088,7 +40088,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T17:07:06+00:00",
     "titel": "زبيري على رادار أتلتيكو مدريد، الهلالي ورفض برشلونة، أوناحي يصلح مدرستين، تصنيف العصبة للأندية، بكراوي وكبار البرتغال، الجيلاني يدرب القنيطري",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%B1%D8%A7%D9%82%D8%A8%D9%87--%D9%8A%D8%A7%D8%B3%D8%B1-%D8%B2%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%82%D9%81%D8%B2%D8%A9-%D9%83%D8%A8%D8%B1%D9%89/bltc3f14666cbcf0189",
@@ -40099,7 +40099,9 @@
       "20261225-1345-2-fb-feed",
       "20261225-1745-2-fb-feed",
       "20261225-1540-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1725800295634664",
+    "published_at": "2026-12-25T17:07:32.157048+00:00"
   },
   {
     "id": "20261225-sammel-1800-ig-reel",
@@ -40107,7 +40109,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261225-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-25T17:07:06+00:00",
     "titel": "زبيري على رادار أتلتيكو مدريد، الهلالي ورفض برشلونة، أوناحي يصلح مدرستين، تصنيف العصبة للأندية، بكراوي وكبار البرتغال، الجيلاني يدرب القنيطري",
     "quelle_url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%B1%D8%A7%D9%82%D8%A8%D9%87--%D9%8A%D8%A7%D8%B3%D8%B1-%D8%B2%D8%A8%D9%8A%D8%B1%D9%8A-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%82%D9%81%D8%B2%D8%A9-%D9%83%D8%A8%D8%B1%D9%89/bltc3f14666cbcf0189",
@@ -40118,6 +40120,8 @@
       "20261225-1345-2-fb-feed",
       "20261225-1745-2-fb-feed",
       "20261225-1540-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17901846444413420",
+    "published_at": "2026-12-25T17:07:32.157048+00:00"
   }
 ]
