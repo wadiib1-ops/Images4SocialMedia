@@ -40974,9 +40974,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-1-fb.jpg",
     "caption": "حقق الجيش الملكي فوزا خارج ملعبه على المغرب التطواني بهدفين دون رد، اليوم السبت بملعب سانية الرمل بتطوان، ضمن الجولة الـ12 من البطولة الاحترافية.\n\nافتتح أنس باش التسجيل مبكرا في الدقيقة السابعة، ثم أضاف الهدف الثاني في الدقيقة 57 مع بداية الشوط الثاني.\n\nبهذا الانتصار ارتقى الفريق العسكري إلى المركز الثاني برصيد 20 نقطة، فيما تجمد رصيد التطواني عند 7 نقاط في المركز الـ15.\n\nكيف تقيّمون أداء الجيش الملكي في هذه المباراة؟\n\n#الجيش_الملكي #المغرب_التطواني #البطولة_الاحترافية",
-    "status": "now",
+    "status": "failed",
     "titel": "الجيش الملكي يهزم المغرب التطواني بثنائية ويرتقي إلى وصافة الترتيب",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"ASFATkUWh2h3enjCZmU6_K7\"}}"
   },
   {
     "id": "20261226-2140-1-ig-feed",
@@ -40984,9 +40985,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-1-ig.jpg",
     "caption": "⚽ ثنائية أنس باش تقود الجيش الملكي إلى الوصافة!\n\nالفريق العسكري يتفوق على المغرب التطواني (2-0) في تطوان ضمن الجولة الـ12 🔥\nباش يسجل في الدقيقة 7 ثم في الدقيقة 57، ليصل الجيش إلى 20 نقطة، بينما يبقى التطواني في المركز الـ15 بسبع نقاط 📊\n\nكيف تقيّمون أداء الجيش الملكي في هذه المباراة؟\n\n#الجيش_الملكي #أنس_باش #المغرب_التطواني #البطولة_برو #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "الجيش الملكي يهزم المغرب التطواني بثنائية ويرتقي إلى وصافة الترتيب",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html",
+    "meta_id": "17923312983556741",
+    "published_at": "2026-12-26T20:40:42.825634+00:00"
   },
   {
     "id": "20261226-2140-1-ig-story",
@@ -40994,9 +40997,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261226-2140-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الجيش الملكي يهزم المغرب التطواني بثنائية ويرتقي إلى وصافة الترتيب",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html",
+    "meta_id": "18003619821109801",
+    "published_at": "2026-12-26T20:40:42.825634+00:00"
   },
   {
     "id": "20261226-2140-2-fb-feed",
@@ -41004,9 +41009,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-2-fb.jpg",
     "caption": "من المرتقب أن تستدعي اللجنة التأديبية لنادي الرجاء الرياضي لاعبيه عز الدين لفتح ومحمد أبو زريق «شرارة» للاستماع إليهما بشأن ما بدر منهما خلال مباراة الديربي أمام الوداد.\n\nوحسب المعطيات المتداولة، تأتي الخطوة بعد رفض اللاعبين تنفيذ قرار الطاقم التقني بالدخول إلى أرضية الملعب خلال الشوط الثاني.\n\nكما غاب اسما لفتح وشرارة عن قائمة الرجاء المستدعاة لمباراة أمل تيزنيت، المقررة غدا الأحد في الساعة الرابعة عصرا.\n\nكيف تقيّمون هذه الخطوة من إدارة الرجاء؟\n\n#الرجاء_الرياضي #عز_الدين_لفتح #البطولة_الاحترافية",
-    "status": "now",
+    "status": "published",
     "titel": "لجنة الرجاء التأديبية تستدعي لفتح وشرارة بعد الديربي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html",
+    "meta_id": "122229804224577271",
+    "published_at": "2026-12-26T20:40:42.825634+00:00"
   },
   {
     "id": "20261226-2140-2-ig-feed",
@@ -41014,9 +41021,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-2-ig.jpg",
     "caption": "🦅 لفتح وشرارة أمام اللجنة التأديبية للرجاء!\n\nالنادي يعتزم الاستماع إلى توضيحاتهما حول ما حدث خلال ديربي الوداد، بعد رفضهما دخول الملعب في الشوط الثاني وفق المعطيات المتداولة 📋\nوغاب الاسمان عن قائمة الرجاء لمباراة أمل تيزنيت غدا الأحد ⏰\n\nكيف تقيّمون قرار الاستدعاء أمام اللجنة التأديبية؟\n\n#الرجاء_الرياضي #عز_الدين_لفتح #شرارة #ديربي_الدار_البيضاء #البطولة_برو",
-    "status": "now",
+    "status": "published",
     "titel": "لجنة الرجاء التأديبية تستدعي لفتح وشرارة بعد الديربي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html",
+    "meta_id": "18170091148493849",
+    "published_at": "2026-12-26T20:40:42.825634+00:00"
   },
   {
     "id": "20261226-2140-2-ig-story",
@@ -41024,8 +41033,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261226-2140-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "لجنة الرجاء التأديبية تستدعي لفتح وشرارة بعد الديربي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-19-11-973.html",
+    "meta_id": "18162741106514002",
+    "published_at": "2026-12-26T20:40:42.825634+00:00"
   }
 ]
