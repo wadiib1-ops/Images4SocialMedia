@@ -40860,7 +40860,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T17:07:00+00:00",
     "titel": "المغرب سابع العالم في حصد النقاط، مبادرة لاعبي الفتح لأسرة الفردوسي، غضب السفري، أوحدادي وخيتافي، توريس وحكيمي، ثلاثة عقود في حسنية أكادير",
     "quelle_url": "https://www.hesport.com/المغرب-سابعا-عالميا-في-قائمة-المنتخبا-464895.html",
@@ -40871,7 +40871,9 @@
       "20261226-1540-2-fb-feed",
       "20261226-1340-2-fb-feed",
       "20261226-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1806452997119731",
+    "published_at": "2026-12-26T17:07:29.983414+00:00"
   },
   {
     "id": "20261226-sammel-1800-ig-reel",
@@ -40879,7 +40881,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-26T17:07:00+00:00",
     "titel": "المغرب سابع العالم في حصد النقاط، مبادرة لاعبي الفتح لأسرة الفردوسي، غضب السفري، أوحدادي وخيتافي، توريس وحكيمي، ثلاثة عقود في حسنية أكادير",
     "quelle_url": "https://www.hesport.com/المغرب-سابعا-عالميا-في-قائمة-المنتخبا-464895.html",
@@ -40890,6 +40892,8 @@
       "20261226-1540-2-fb-feed",
       "20261226-1340-2-fb-feed",
       "20261226-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18131983978931552",
+    "published_at": "2026-12-26T17:07:29.983414+00:00"
   }
 ]
