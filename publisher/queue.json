@@ -40596,5 +40596,43 @@
     "status": "published",
     "meta_id": "18083254211774979",
     "published_at": "2026-12-26T10:45:39.352114+00:00"
+  },
+  {
+    "id": "20261226-sammel-1200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-26T11:05:40+00:00",
+    "titel": "زياش معروض على بطل بلاروسيا، ليفركوزن وإعارة بنصغير، عبيدة خارج حسابات مالقا، عودة سعدان، لكرد يغادر المستشفى والتمسماني حكما للرجاء",
+    "quelle_url": "https://www.hesport.com/وكلاء-زياش-يعرضون-خدماته-على-بطل-الدور-464831.html",
+    "feed_ids": [
+      "20261226-1140-2-fb-feed",
+      "20261226-0945-2-fb-feed",
+      "20261226-1140-1-fb-feed",
+      "20261226-0945-1-fb-feed",
+      "20261226-0735-1-fb-feed",
+      "20261226-0735-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261226-sammel-1200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-26T11:05:40+00:00",
+    "titel": "زياش معروض على بطل بلاروسيا، ليفركوزن وإعارة بنصغير، عبيدة خارج حسابات مالقا، عودة سعدان، لكرد يغادر المستشفى والتمسماني حكما للرجاء",
+    "quelle_url": "https://www.hesport.com/وكلاء-زياش-يعرضون-خدماته-على-بطل-الدور-464831.html",
+    "feed_ids": [
+      "20261226-1140-2-fb-feed",
+      "20261226-0945-2-fb-feed",
+      "20261226-1140-1-fb-feed",
+      "20261226-0945-1-fb-feed",
+      "20261226-0735-1-fb-feed",
+      "20261226-0735-2-fb-feed"
+    ]
   }
 ]
