@@ -6001,3 +6001,10 @@
 {"zeit": "26.12.2026 13:44:33", "aktion": "veröffentlicht", "beitrag": "20261226-1340-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18111748781573779"}
 {"zeit": "26.12.2026 13:44:33", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3169 Einträge geprüft"}
 {"zeit": "26.12.2026 14:50:57", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3169 Einträge geprüft"}
+{"zeit": "26.12.2026 15:39:14", "aktion": "veröffentlicht", "beitrag": "20261226-1540-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229776102577271"}
+{"zeit": "26.12.2026 15:39:29", "aktion": "veröffentlicht", "beitrag": "20261226-1540-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17891178654502914"}
+{"zeit": "26.12.2026 15:40:06", "aktion": "veröffentlicht", "beitrag": "20261226-1540-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17967110673079687"}
+{"zeit": "26.12.2026 15:40:11", "aktion": "veröffentlicht", "beitrag": "20261226-1540-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229776474577271"}
+{"zeit": "26.12.2026 15:40:16", "aktion": "fehlgeschlagen", "beitrag": "20261226-1540-2-ig-feed", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht werden\",\"fbtrace_id\":\"AoWLRVeVyXj-BvcNAMfUg8f\"}}"}
+{"zeit": "26.12.2026 15:40:52", "aktion": "veröffentlicht", "beitrag": "20261226-1540-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18035077142691214"}
+{"zeit": "26.12.2026 15:40:52", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3175 Einträge geprüft"}
