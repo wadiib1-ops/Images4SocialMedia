@@ -40853,5 +40853,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-25-20-50-931.html",
     "meta_id": "17924598918523875",
     "published_at": "2026-12-26T16:39:34.752512+00:00"
+  },
+  {
+    "id": "20261226-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-26T17:07:00+00:00",
+    "titel": "المغرب سابع العالم في حصد النقاط، مبادرة لاعبي الفتح لأسرة الفردوسي، غضب السفري، أوحدادي وخيتافي، توريس وحكيمي، ثلاثة عقود في حسنية أكادير",
+    "quelle_url": "https://www.hesport.com/المغرب-سابعا-عالميا-في-قائمة-المنتخبا-464895.html",
+    "feed_ids": [
+      "20261226-1340-1-fb-feed",
+      "20261226-1540-1-fb-feed",
+      "20261226-1745-1-fb-feed",
+      "20261226-1540-2-fb-feed",
+      "20261226-1340-2-fb-feed",
+      "20261226-1745-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261226-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261226-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-26T17:07:00+00:00",
+    "titel": "المغرب سابع العالم في حصد النقاط، مبادرة لاعبي الفتح لأسرة الفردوسي، غضب السفري، أوحدادي وخيتافي، توريس وحكيمي، ثلاثة عقود في حسنية أكادير",
+    "quelle_url": "https://www.hesport.com/المغرب-سابعا-عالميا-في-قائمة-المنتخبا-464895.html",
+    "feed_ids": [
+      "20261226-1340-1-fb-feed",
+      "20261226-1540-1-fb-feed",
+      "20261226-1745-1-fb-feed",
+      "20261226-1540-2-fb-feed",
+      "20261226-1340-2-fb-feed",
+      "20261226-1745-2-fb-feed"
+    ]
   }
 ]
