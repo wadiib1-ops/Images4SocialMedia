@@ -41351,7 +41351,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261227-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-27T11:06:07+00:00",
     "titel": "حكيمي أفضل ظهير أيمن في استفتاء ليكيب، الرباج لا يريد التمديد مع تشيلسي، بوعدي يتألق أمام نيوكاسل، شبان الرجاء يحسمون الديربي، تسعة أهداف في شباك يوسفية برشيد",
     "quelle_url": "https://www.almountakhab.com/node/13234532",
@@ -41361,7 +41361,9 @@
       "20261227-0933-2-fb-feed",
       "20261227-1135-1-fb-feed",
       "20261227-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2979763642398625",
+    "published_at": "2026-12-27T11:06:25.123620+00:00"
   },
   {
     "id": "20261227-sammel-1200-ig-reel",
@@ -41369,7 +41371,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261227-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-27T11:06:07+00:00",
     "titel": "حكيمي أفضل ظهير أيمن في استفتاء ليكيب، الرباج لا يريد التمديد مع تشيلسي، بوعدي يتألق أمام نيوكاسل، شبان الرجاء يحسمون الديربي، تسعة أهداف في شباك يوسفية برشيد",
     "quelle_url": "https://www.almountakhab.com/node/13234532",
@@ -41379,6 +41381,8 @@
       "20261227-0933-2-fb-feed",
       "20261227-1135-1-fb-feed",
       "20261227-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18125511932279760",
+    "published_at": "2026-12-27T11:06:25.123620+00:00"
   }
 ]
