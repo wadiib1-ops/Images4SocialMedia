@@ -41160,9 +41160,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-0735-1-fb.jpg",
     "caption": "بات مستقبل إبراهيم الرباج مع تشيلسي مفتوحا على كل الاحتمالات، فالدولي المغربي الشاب لا يبدو متحمسا لتمديد عقده مع النادي الإنجليزي.\n\nبحسب ما نقلته صحيفة ذا أثليتيك، تتابع أندية أوروبية وضعية اللاعب البالغ 17 سنة في انتظار بلوغه الثامنة عشرة يوم 3 يناير. عقده الحالي يمتد إلى صيف 2028، ويبحث عن فرص أكبر مع الفريق الأول، بينما يتمسك تشيلسي به ولم يتلق أي عرض رسمي.\n\nهل الأفضل للرباج البقاء في تشيلسي أم خوض تجربة جديدة؟\n\n#الرباج #تشيلسي #المنتخب_المغربي",
-    "status": "now",
+    "status": "failed",
     "titel": "الرباج يرفض تجديد عقده مع تشيلسي وسط اهتمام أوروبي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AxHT9FmFkzOOqoE_e6beC6D\"}}"
   },
   {
     "id": "20261227-0735-1-ig-feed",
@@ -41170,9 +41171,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-0735-1-ig.jpg",
     "caption": "⚽ مستقبل الرباج مع تشيلسي على المحك!\n\nالموهبة المغربية البالغة 17 سنة لا تميل حاليا إلى توقيع عقد جديد، وأندية أوروبية تراقب الموقف قبل عيد ميلاده الثامن عشر في 3 يناير 🔍\n\nعقده مع البلوز ينتهي صيف 2028، لكنه يريد دقائق لعب أكثر مع الفريق الأول، وتشيلسي ما زال متمسكا به دون أي عرض رسمي حتى الآن 🔵\n\nما تقييمك لموقف اللاعب؟ 👇\n\n#الرباج #تشيلسي #المنتخب_المغربي #الأشبال #كرة_القدم",
-    "status": "now",
+    "status": "published",
     "titel": "الرباج يرفض تجديد عقده مع تشيلسي وسط اهتمام أوروبي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html",
+    "meta_id": "17982461795934857",
+    "published_at": "2026-12-27T06:43:18.457110+00:00"
   },
   {
     "id": "20261227-0735-1-ig-story",
@@ -41180,9 +41183,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261227-0735-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الرباج يرفض تجديد عقده مع تشيلسي وسط اهتمام أوروبي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-21-35-409.html",
+    "meta_id": "18041503979851435",
+    "published_at": "2026-12-27T06:43:18.457110+00:00"
   },
   {
     "id": "20261227-0735-2-fb-feed",
@@ -41190,9 +41195,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-0735-2-fb.jpg",
     "caption": "تلقى يوسفية برشيد هزيمة ثقيلة أمام مضيفه اتحاد تارودانت بتسعة أهداف دون مقابل، ضمن قسم الهواة شطر الجنوب.\n\nالنتيجة تعكس الوضع الصعب للفريق الحريزي الذي كان قبل سنوات ينافس في القسم الاحترافي الأول. وقبل السفر إلى تارودانت احتج اللاعبون بسبب غياب مصاريف التنقل، فيما يعيش النادي وضعا ماليا وتسييريا معقدا، وتطالب جماهيره بتدخل عاجل لإنقاذه.\n\nهل يستطيع يوسفية برشيد تجاوز أزمته الحالية؟\n\n#يوسفية_برشيد #قسم_الهواة #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "يوسفية برشيد يسقط 0-9 أمام اتحاد تارودانت في قسم الهواة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html",
+    "meta_id": "122229843908577271",
+    "published_at": "2026-12-27T06:43:18.457110+00:00"
   },
   {
     "id": "20261227-0735-2-ig-feed",
@@ -41200,9 +41207,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-0735-2-ig.jpg",
     "caption": "😮 تسعة أهداف دون رد!\n\nيوسفية برشيد سقط في تارودانت بنتيجة ثقيلة، في مباراة ضمن قسم الهواة شطر الجنوب ⚽\n\nالفريق الذي كان ينافس قبل سنوات بين كبار القسم الاحترافي الأول يعيش اليوم أزمة مالية وتسييرية، واللاعبون احتجوا قبل السفر بسبب غياب مصاريف التنقل 💔\n\nجماهير النادي تنتظر تدخلا عاجلا لإنقاذ الفريق. ما رأيك في مستقبل يوسفية برشيد؟ 👇\n\n#يوسفية_برشيد #اتحاد_تارودانت #قسم_الهواة #البطولة #كرة_القدم",
-    "status": "now",
+    "status": "published",
     "titel": "يوسفية برشيد يسقط 0-9 أمام اتحاد تارودانت في قسم الهواة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html",
+    "meta_id": "18049978013899986",
+    "published_at": "2026-12-27T06:43:18.457110+00:00"
   },
   {
     "id": "20261227-0735-2-ig-story",
@@ -41210,8 +41219,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261227-0735-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "يوسفية برشيد يسقط 0-9 أمام اتحاد تارودانت في قسم الهواة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-23-49-285.html",
+    "meta_id": "17988783101898103",
+    "published_at": "2026-12-27T06:43:18.457110+00:00"
   }
 ]

@@ -6049,3 +6049,10 @@
 {"zeit": "27.12.2026 01:44:45", "aktion": "veröffentlicht", "beitrag": "20261226-2140-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229820622577271"}
 {"zeit": "27.12.2026 01:44:45", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3203 Einträge geprüft"}
 {"zeit": "27.12.2026 02:44:03", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3203 Einträge geprüft"}
+{"zeit": "27.12.2026 07:43:18", "aktion": "fehlgeschlagen", "beitrag": "20261227-0735-1-fb-feed", "plattform": "facebook", "ergebnis": "fehler", "details": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"AxHT9FmFkzOOqoE_e6beC6D\"}}"}
+{"zeit": "27.12.2026 07:43:34", "aktion": "veröffentlicht", "beitrag": "20261227-0735-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17982461795934857"}
+{"zeit": "27.12.2026 07:44:11", "aktion": "veröffentlicht", "beitrag": "20261227-0735-1-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18041503979851435"}
+{"zeit": "27.12.2026 07:44:16", "aktion": "veröffentlicht", "beitrag": "20261227-0735-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229843908577271"}
+{"zeit": "27.12.2026 07:44:28", "aktion": "veröffentlicht", "beitrag": "20261227-0735-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18049978013899986"}
+{"zeit": "27.12.2026 07:45:06", "aktion": "veröffentlicht", "beitrag": "20261227-0735-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17988783101898103"}
+{"zeit": "27.12.2026 07:45:06", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3209 Einträge geprüft"}
