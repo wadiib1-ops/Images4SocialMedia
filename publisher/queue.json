@@ -41782,5 +41782,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-27-20-03-547.html",
     "meta_id": "17949990417089674",
     "published_at": "2026-12-27T22:40:59.687410+00:00"
+  },
+  {
+    "id": "20261227-sammel-2359-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261227-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-27T23:04:13+00:00",
+    "titel": "أمل تزنيت يسقط الرجاء، الوداد يعود بالتعادل أمام حسنية أكادير، السفري يغادر الكوكب المراكشي، سبورتينغ يراقب أكرد، 14 مغربيا مهددون بالهبوط، أبردين يفوز بمشاركة مولوع",
+    "quelle_url": "https://www.hespress.com/%D8%A8%D9%87%D8%AF%D9%81%D9%8A%D9%86-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AF%D9%81-%D9%88%D8%A7%D8%AD%D8%AF-%D8%A3%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-%D9%8A%D8%B0%D9%8A%D9%82-%D8%A7-1862491.html",
+    "feed_ids": [
+      "20261227-1940-1-fb-feed",
+      "20261227-2337-1-fb-feed",
+      "20261227-2337-2-fb-feed",
+      "20261227-1940-2-fb-feed",
+      "20261227-2137-2-fb-feed",
+      "20261227-2137-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261227-sammel-2359-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261227-sammel-2359-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-27T23:04:13+00:00",
+    "titel": "أمل تزنيت يسقط الرجاء، الوداد يعود بالتعادل أمام حسنية أكادير، السفري يغادر الكوكب المراكشي، سبورتينغ يراقب أكرد، 14 مغربيا مهددون بالهبوط، أبردين يفوز بمشاركة مولوع",
+    "quelle_url": "https://www.hespress.com/%D8%A8%D9%87%D8%AF%D9%81%D9%8A%D9%86-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AF%D9%81-%D9%88%D8%A7%D8%AD%D8%AF-%D8%A3%D9%85%D9%84-%D8%AA%D8%B2%D9%86%D9%8A%D8%AA-%D9%8A%D8%B0%D9%8A%D9%82-%D8%A7-1862491.html",
+    "feed_ids": [
+      "20261227-1940-1-fb-feed",
+      "20261227-2337-1-fb-feed",
+      "20261227-2337-2-fb-feed",
+      "20261227-1940-2-fb-feed",
+      "20261227-2137-2-fb-feed",
+      "20261227-2137-1-fb-feed"
+    ]
   }
 ]
