@@ -41315,9 +41315,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261227-1135-1-fb.jpg",
     "caption": "فاز الرجاء الرياضي لأقل من 21 سنة على نظيره الوداد الرياضي بثلاثة أهداف مقابل هدفين، في ديربي الشبان الذي احتضنه ملعب ويلنس صباح السبت.\n\nتابع المباراة زكرياء عبوب، المدير الرياضي للفريق الأخضر.\n\nوبهذه النتيجة كرر شبان الرجاء نتيجة ديربي الكبار، الذي حسمه فريق المدرب عبد الكريم الجيناني أمام الوداد بالنتيجة نفسها يوم الخميس الماضي.\n\nما تقييمكم لنتيجة ديربي الشبان؟\n\n#الرجاء #الوداد #ديربي",
-    "status": "now",
+    "status": "published",
     "titel": "الرجاء يتفوق على الوداد في ديربي الشبان",
-    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/",
+    "meta_id": "122229858692577271",
+    "published_at": "2026-12-27T10:40:50.047070+00:00"
   },
   {
     "id": "20261227-1135-1-ig-feed",
@@ -41325,9 +41327,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261227-1135-1-ig.jpg",
     "caption": "⚡ الرجاء يفرض نفسه في ديربي الشبان!\n\nشبان الرجاء لأقل من 21 سنة يتغلبون على الوداد (3-2) صباح السبت بملعب ويلنس ⚽\n\n👀 المدير الرياضي زكرياء عبوب كان حاضرا في المدرجات.\n\n🟢 والنتيجة نفسها التي حققها فريق الجيناني على الوداد في ديربي الكبار يوم الخميس الماضي.\n\nما رأيكم في أداء شبان الرجاء؟ 👇\n\n#الرجاء_الرياضي #الوداد #ديربي #كرة_القدم #البطولة",
-    "status": "now",
+    "status": "published",
     "titel": "الرجاء يتفوق على الوداد في ديربي الشبان",
-    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/",
+    "meta_id": "18129956836698645",
+    "published_at": "2026-12-27T10:40:50.047070+00:00"
   },
   {
     "id": "20261227-1135-1-ig-story",
@@ -41335,8 +41339,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261227-1135-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الرجاء يتفوق على الوداد في ديربي الشبان",
-    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/"
+    "quelle_url": "https://ar.sport.le360.ma/football/3JRD7BJZCFB6PHCQ6OVCAAKROM/",
+    "meta_id": "18225176101358920",
+    "published_at": "2026-12-27T10:40:50.047070+00:00"
   }
 ]
