@@ -40972,12 +40972,11 @@
     "id": "20261226-2140-1-fb-feed",
     "platform": "facebook",
     "type": "photo",
-    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-1-fb.jpg",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261226-2140-1-fb-v2.jpg",
     "caption": "حقق الجيش الملكي فوزا خارج ملعبه على المغرب التطواني بهدفين دون رد، اليوم السبت بملعب سانية الرمل بتطوان، ضمن الجولة الـ12 من البطولة الاحترافية.\n\nافتتح أنس باش التسجيل مبكرا في الدقيقة السابعة، ثم أضاف الهدف الثاني في الدقيقة 57 مع بداية الشوط الثاني.\n\nبهذا الانتصار ارتقى الفريق العسكري إلى المركز الثاني برصيد 20 نقطة، فيما تجمد رصيد التطواني عند 7 نقاط في المركز الـ15.\n\nكيف تقيّمون أداء الجيش الملكي في هذه المباراة؟\n\n#الجيش_الملكي #المغرب_التطواني #البطولة_الاحترافية",
-    "status": "failed",
+    "status": "now",
     "titel": "الجيش الملكي يهزم المغرب التطواني بثنائية ويرتقي إلى وصافة الترتيب",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html",
-    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"Bild erforderlich\",\"error_user_msg\":\"Stelle sicher, dass dein Seitenbeitrag ein Bild enth\\u00e4lt, das in einer Anzeige verwendet werden kann.\",\"fbtrace_id\":\"A984EJTbNn_Vqct-Xf-25p_\"}}"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-26-20-01-806.html"
   },
   {
     "id": "20261226-2140-1-ig-feed",
