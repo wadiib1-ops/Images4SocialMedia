@@ -41384,5 +41384,65 @@
     ],
     "meta_id": "18125511932279760",
     "published_at": "2026-12-27T11:06:25.123620+00:00"
+  },
+  {
+    "id": "20261227-1335-1-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-1335-1-fb.jpg",
+    "caption": "ثنائية جديدة للدولي المغربي وليد اشديرة في الدوري الإيطالي الثاني.\n\nسجل المهاجم هدفين في الدقيقتين 36 و44 خلال فوز أفيلينو الكبير على جوفي ستابيا بستة أهداف دون رد.\n\nبهذه الثنائية رفع اشديرة رصيده إلى 12 هدفا في البطولة، ليحتل المركز الثاني في ترتيب الهدافين.\n\nكيف تقيمون مستوى اشديرة هذا الموسم؟\n\n#وليد_اشديرة #أفيلينو #أسود_الأطلس",
+    "status": "now",
+    "titel": "اشديرة يسجل ثنائية في سداسية أفيلينو",
+    "quelle_url": "https://www.almountakhab.com/node/13234541"
+  },
+  {
+    "id": "20261227-1335-1-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-1335-1-ig.jpg",
+    "caption": "🔥 اشديرة لا يتوقف عن التسجيل!\n\nهدفان في الدقيقتين 36 و44 قادا أفيلينو إلى اكتساح جوفي ستابيا 6-0 في السيري باء ⚽\n\nالدولي المغربي بات يملك 12 هدفا هذا الموسم ويطارد صدارة الهدافين من المركز الثاني 💪\n\n#اشديرة #أفيلينو #السيري_باء #المنتخب_المغربي #أسود_الأطلس",
+    "status": "now",
+    "titel": "اشديرة يسجل ثنائية في سداسية أفيلينو",
+    "quelle_url": "https://www.almountakhab.com/node/13234541"
+  },
+  {
+    "id": "20261227-1335-1-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261227-1335-1-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "اشديرة يسجل ثنائية في سداسية أفيلينو",
+    "quelle_url": "https://www.almountakhab.com/node/13234541"
+  },
+  {
+    "id": "20261227-1335-2-fb-feed",
+    "platform": "facebook",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-1335-2-fb.jpg",
+    "caption": "قدم المدافع المغربي عيسى ديوب مباراة منضبطة مع إيبسويتش تاون أمام برينتفورد في الدوري الإنجليزي الممتاز.\n\nانتهت المواجهة بالتعادل السلبي في «بوكسينغ داي»، ونجح الفريق في إغلاق العمق وتقليص المساحات أمام خصمه.\n\nنال ديوب تقييم 6.7، وهو ثاني أفضل تقييم في الخط الخلفي، بعد أن مرر نحو 25 تمريرة دون ارتكاب أي خطأ.\n\nبهذه النتيجة يحتل إيبسويتش المركز 18 مؤقتا برصيد 13 نقطة.\n\nكيف تقيمون أداء ديوب في هذه المباراة؟\n\n#عيسى_ديوب #إيبسويتش #أسود_الأطلس",
+    "status": "now",
+    "titel": "ديوب يمنح إيبسويتش نقطة أمام برينتفورد",
+    "quelle_url": "https://www.almountakhab.com/node/13234527"
+  },
+  {
+    "id": "20261227-1335-2-ig-feed",
+    "platform": "instagram",
+    "type": "photo",
+    "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/20261227-1335-2-ig.jpg",
+    "caption": "🛡️ ديوب يصمد في «بوكسينغ داي»!\n\nتعادل سلبي لإيبسويتش أمام برينتفورد، والمدافع المغربي كان عنصرا منضبطا في الخط الخلفي بتقييم 6.7 ⚽\n\nالفريق يواصل البحث عن الاستقرار في المركز 18 برصيد 13 نقطة 💪\n\n#عيسى_ديوب #إيبسويتش #البريمرليغ #المنتخب_المغربي #أسود_الأطلس",
+    "status": "now",
+    "titel": "ديوب يمنح إيبسويتش نقطة أمام برينتفورد",
+    "quelle_url": "https://www.almountakhab.com/node/13234527"
+  },
+  {
+    "id": "20261227-1335-2-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261227-1335-2-story-text.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "ديوب يمنح إيبسويتش نقطة أمام برينتفورد",
+    "quelle_url": "https://www.almountakhab.com/node/13234527"
   }
 ]
