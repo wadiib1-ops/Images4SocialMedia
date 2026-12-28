@@ -42343,7 +42343,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T17:07:26+00:00",
     "titel": "الكورفا سود تطالب برحيل الزيات، حكيمي يؤدي العمرة، النابي يرفض الانتدابات العشوائية، بيتيس يدرس ضم بن الصغير، بنسلام مرشح لجائزة عالمية، الهلالي يتحدى برشلونة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-27-23-00-244.html",
@@ -42354,7 +42354,9 @@
       "20261228-1540-1-fb-feed",
       "20261228-1540-2-fb-feed",
       "20261228-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2958767721158584",
+    "published_at": "2026-12-28T17:07:43.122527+00:00"
   },
   {
     "id": "20261228-sammel-1800-ig-reel",
@@ -42362,7 +42364,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T17:07:26+00:00",
     "titel": "الكورفا سود تطالب برحيل الزيات، حكيمي يؤدي العمرة، النابي يرفض الانتدابات العشوائية، بيتيس يدرس ضم بن الصغير، بنسلام مرشح لجائزة عالمية، الهلالي يتحدى برشلونة",
     "quelle_url": "https://www.elbotola.com/article/2026-12-27-23-00-244.html",
@@ -42373,6 +42375,8 @@
       "20261228-1540-1-fb-feed",
       "20261228-1540-2-fb-feed",
       "20261228-1745-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18121855049614568",
+    "published_at": "2026-12-28T17:07:43.122527+00:00"
   }
 ]
