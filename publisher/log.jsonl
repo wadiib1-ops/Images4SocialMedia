@@ -6137,3 +6137,10 @@
 {"zeit": "28.12.2026 09:42:47", "aktion": "veröffentlicht", "beitrag": "20261228-0933-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17926213422540405"}
 {"zeit": "28.12.2026 09:43:20", "aktion": "veröffentlicht", "beitrag": "20261228-0933-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18132549178916678"}
 {"zeit": "28.12.2026 09:43:20", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3270 Einträge geprüft"}
+{"zeit": "28.12.2026 11:42:01", "aktion": "veröffentlicht", "beitrag": "20261228-1135-1-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229955964577271"}
+{"zeit": "28.12.2026 11:42:09", "aktion": "veröffentlicht", "beitrag": "20261228-1135-1-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18134665210854893"}
+{"zeit": "28.12.2026 11:42:21", "aktion": "fehlgeschlagen", "beitrag": "20261228-1135-1-ig-story", "plattform": "instagram", "ergebnis": "fehler", "details": "RuntimeError: Instagram-Verarbeitung: ERROR (Error: Media upload has failed with error code 2207077)"}
+{"zeit": "28.12.2026 11:42:25", "aktion": "veröffentlicht", "beitrag": "20261228-1135-2-fb-feed", "plattform": "facebook", "ergebnis": "erfolg", "details": "Meta-ID 122229956084577271"}
+{"zeit": "28.12.2026 11:42:35", "aktion": "veröffentlicht", "beitrag": "20261228-1135-2-ig-feed", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 17928335007224241"}
+{"zeit": "28.12.2026 11:43:11", "aktion": "veröffentlicht", "beitrag": "20261228-1135-2-ig-story", "plattform": "instagram", "ergebnis": "erfolg", "details": "Meta-ID 18113459651526525"}
+{"zeit": "28.12.2026 11:43:11", "aktion": "lauf", "beitrag": "", "plattform": "", "ergebnis": "", "details": "3276 Einträge geprüft"}
