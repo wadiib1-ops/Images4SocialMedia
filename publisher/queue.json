@@ -42529,7 +42529,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T23:05:19+00:00",
     "titel": "حكيمي أفضل مدافع في غلوب سوكر، ريفر بليت يستعد لضم بونو، كان المغرب يحطم أرقام المشاهدة، خيتافي يخطط للتخلص من عبقار",
     "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-08-878.html",
@@ -42538,7 +42538,9 @@
       "20261228-2334-1-fb-feed",
       "20261228-2140-2-fb-feed",
       "20261228-2334-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1736626451403680",
+    "published_at": "2026-12-28T23:05:36.600974+00:00"
   },
   {
     "id": "20261228-sammel-2359-ig-reel",
@@ -42546,7 +42548,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T23:05:19+00:00",
     "titel": "حكيمي أفضل مدافع في غلوب سوكر، ريفر بليت يستعد لضم بونو، كان المغرب يحطم أرقام المشاهدة، خيتافي يخطط للتخلص من عبقار",
     "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-08-878.html",
@@ -42555,6 +42557,8 @@
       "20261228-2334-1-fb-feed",
       "20261228-2140-2-fb-feed",
       "20261228-2334-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17989266719902155",
+    "published_at": "2026-12-28T23:05:36.600974+00:00"
   }
 ]
