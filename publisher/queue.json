@@ -42085,7 +42085,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T11:04:46+00:00",
     "titel": "الكعبي يتعافى بوتيرة أفضل من المتوقع، أخوماش على أبواب فالنسيا، الدكيك ضمن أفضل مدربي العالم، قندار يقود الكوكب مؤقتا، تعادل وداد تمارة وطنجة، بركان والجديدة بلا أهداف",
     "quelle_url": "https://www.hespress.com/%D9%86%D8%A7%D8%AF%D9%8A-%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A7%D9%83%D9%88%D8%B3-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B9%D8%A8%D9%8A-1862568.html",
@@ -42096,7 +42096,9 @@
       "20261228-1135-2-fb-feed",
       "20261228-1135-1-fb-feed",
       "20261228-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "3398536337008207",
+    "published_at": "2026-12-28T11:05:15.297089+00:00"
   },
   {
     "id": "20261228-sammel-1200-ig-reel",
@@ -42104,7 +42106,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261228-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-28T11:04:46+00:00",
     "titel": "الكعبي يتعافى بوتيرة أفضل من المتوقع، أخوماش على أبواب فالنسيا، الدكيك ضمن أفضل مدربي العالم، قندار يقود الكوكب مؤقتا، تعادل وداد تمارة وطنجة، بركان والجديدة بلا أهداف",
     "quelle_url": "https://www.hespress.com/%D9%86%D8%A7%D8%AF%D9%8A-%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A7%D9%83%D9%88%D8%B3-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D8%B9%D8%A8%D9%8A-1862568.html",
@@ -42115,6 +42117,8 @@
       "20261228-1135-2-fb-feed",
       "20261228-1135-1-fb-feed",
       "20261228-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17910726339355507",
+    "published_at": "2026-12-28T11:05:15.297089+00:00"
   }
 ]
