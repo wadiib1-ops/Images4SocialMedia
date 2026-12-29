@@ -43034,5 +43034,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-29-14-56-1000.html",
     "meta_id": "18107550350422785",
     "published_at": "2026-12-29T16:46:50.941003+00:00"
+  },
+  {
+    "id": "20261229-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T17:07:28+00:00",
+    "titel": "زياش خارج قائمة البيع في بوتافوغو، ليل يتريث في عودة إيغامان، غيابات تضرب الوداد، الفارق يقود الكلاسيكو، حسنية أكادير يحتج على التحكيم، الرجاء يسقط أمام تواركة في الفوتسال",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-29-14-56-1000.html",
+    "feed_ids": [
+      "20261229-1745-2-fb-feed",
+      "20261229-1745-1-fb-feed",
+      "20261229-1535-1-fb-feed",
+      "20261229-1340-2-fb-feed",
+      "20261229-1340-1-fb-feed",
+      "20261229-1535-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261229-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T17:07:28+00:00",
+    "titel": "زياش خارج قائمة البيع في بوتافوغو، ليل يتريث في عودة إيغامان، غيابات تضرب الوداد، الفارق يقود الكلاسيكو، حسنية أكادير يحتج على التحكيم، الرجاء يسقط أمام تواركة في الفوتسال",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-29-14-56-1000.html",
+    "feed_ids": [
+      "20261229-1745-2-fb-feed",
+      "20261229-1745-1-fb-feed",
+      "20261229-1535-1-fb-feed",
+      "20261229-1340-2-fb-feed",
+      "20261229-1340-1-fb-feed",
+      "20261229-1535-2-fb-feed"
+    ]
   }
 ]
