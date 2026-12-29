@@ -42783,7 +42783,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T11:04:19+00:00",
     "titel": "الزيات يقترب من مغادرة الرجاء، موتسيبي يفضل المغرب لكان 2028، شيبا يخلف السفري في الكوكب، مفيد جاهز للكلاسيكو، تذاكر الوداد والجيش، حارس هولندا يتذكر مرارة الإقصاء",
     "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-44-262.html",
@@ -42794,7 +42794,9 @@
       "20261229-1139-2-fb-feed",
       "20261229-0735-1-fb-feed",
       "20261229-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "4681495835399016",
+    "published_at": "2026-12-29T11:04:33.584252+00:00"
   },
   {
     "id": "20261229-sammel-1200-ig-reel",
@@ -42802,7 +42804,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T11:04:19+00:00",
     "titel": "الزيات يقترب من مغادرة الرجاء، موتسيبي يفضل المغرب لكان 2028، شيبا يخلف السفري في الكوكب، مفيد جاهز للكلاسيكو، تذاكر الوداد والجيش، حارس هولندا يتذكر مرارة الإقصاء",
     "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-44-262.html",
@@ -42813,6 +42815,8 @@
       "20261229-1139-2-fb-feed",
       "20261229-0735-1-fb-feed",
       "20261229-0735-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18140016424704828",
+    "published_at": "2026-12-29T11:04:33.584252+00:00"
   }
 ]
