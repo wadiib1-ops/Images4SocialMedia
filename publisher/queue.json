@@ -42776,5 +42776,43 @@
     "status": "published",
     "meta_id": "17925541296536853",
     "published_at": "2026-12-29T10:42:24.740369+00:00"
+  },
+  {
+    "id": "20261229-sammel-1200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T11:04:19+00:00",
+    "titel": "الزيات يقترب من مغادرة الرجاء، موتسيبي يفضل المغرب لكان 2028، شيبا يخلف السفري في الكوكب، مفيد جاهز للكلاسيكو، تذاكر الوداد والجيش، حارس هولندا يتذكر مرارة الإقصاء",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-44-262.html",
+    "feed_ids": [
+      "20261229-1139-1-fb-feed",
+      "20261229-0940-2-fb-feed",
+      "20261229-0940-1-fb-feed",
+      "20261229-1139-2-fb-feed",
+      "20261229-0735-1-fb-feed",
+      "20261229-0735-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261229-sammel-1200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261229-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-29T11:04:19+00:00",
+    "titel": "الزيات يقترب من مغادرة الرجاء، موتسيبي يفضل المغرب لكان 2028، شيبا يخلف السفري في الكوكب، مفيد جاهز للكلاسيكو، تذاكر الوداد والجيش، حارس هولندا يتذكر مرارة الإقصاء",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-28-17-44-262.html",
+    "feed_ids": [
+      "20261229-1139-1-fb-feed",
+      "20261229-0940-2-fb-feed",
+      "20261229-0940-1-fb-feed",
+      "20261229-1139-2-fb-feed",
+      "20261229-0735-1-fb-feed",
+      "20261229-0735-2-fb-feed"
+    ]
   }
 ]
