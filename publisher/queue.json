@@ -43299,7 +43299,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-0000-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T23:06:30+00:00",
     "titel": "ملعب الحسن الثاني يتقدم على البيرنابيو، إشبيلية يريد ترغالين، خالد بابا في اتحاد طنجة، أرقام بوعدي الدفاعية، بركان يفسخ عقدي الحدادي وسديل، قنديل يعود إلى التداريب",
     "quelle_url": "https://www.elbotola.com/article/2026-12-29-15-03-554.html",
@@ -43310,7 +43310,9 @@
       "20261229-2000-1-fb-feed",
       "20261229-2333-1-fb-feed",
       "20261229-2000-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2137080640118207",
+    "published_at": "2026-12-29T23:06:54.829729+00:00"
   },
   {
     "id": "20261230-sammel-0000-ig-reel",
@@ -43318,7 +43320,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-0000-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-29T23:06:30+00:00",
     "titel": "ملعب الحسن الثاني يتقدم على البيرنابيو، إشبيلية يريد ترغالين، خالد بابا في اتحاد طنجة، أرقام بوعدي الدفاعية، بركان يفسخ عقدي الحدادي وسديل، قنديل يعود إلى التداريب",
     "quelle_url": "https://www.elbotola.com/article/2026-12-29-15-03-554.html",
@@ -43329,6 +43331,8 @@
       "20261229-2000-1-fb-feed",
       "20261229-2333-1-fb-feed",
       "20261229-2000-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18197582803410173",
+    "published_at": "2026-12-29T23:06:54.829729+00:00"
   }
 ]
