@@ -43808,5 +43808,43 @@
     "quelle_url": "https://www.attasiaa.com/سامي-أوعيسى-يبقي-الباب-مفتوحا-أمام-الم/",
     "meta_id": "17957510337360801",
     "published_at": "2026-12-30T16:40:06.567931+00:00"
+  },
+  {
+    "id": "20261230-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-30T17:08:40+00:00",
+    "titel": "كورتوا يختار بونو، نيوكاسل يريد الخنوس، ملقا يستغني عن أزنو، إشادة بالزابيري في راسينغ، أوعيسى يؤجل خياره الدولي، أياكس يتدرج مع وزان",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-14-30-698.html",
+    "feed_ids": [
+      "20261230-1537-1-fb-feed",
+      "20261230-1537-2-fb-feed",
+      "20261230-1740-1-fb-feed",
+      "20261230-1340-1-fb-feed",
+      "20261230-1740-2-fb-feed",
+      "20261230-1340-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20261230-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-30T17:08:40+00:00",
+    "titel": "كورتوا يختار بونو، نيوكاسل يريد الخنوس، ملقا يستغني عن أزنو، إشادة بالزابيري في راسينغ، أوعيسى يؤجل خياره الدولي، أياكس يتدرج مع وزان",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-14-30-698.html",
+    "feed_ids": [
+      "20261230-1537-1-fb-feed",
+      "20261230-1537-2-fb-feed",
+      "20261230-1740-1-fb-feed",
+      "20261230-1340-1-fb-feed",
+      "20261230-1740-2-fb-feed",
+      "20261230-1340-2-fb-feed"
+    ]
   }
 ]
