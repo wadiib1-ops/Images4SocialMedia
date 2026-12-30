@@ -43550,5 +43550,43 @@
     "status": "published",
     "meta_id": "18125941576976111",
     "published_at": "2026-12-30T10:40:06.280587+00:00"
+  },
+  {
+    "id": "20261230-sammel-1200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-30T11:08:00+00:00",
+    "titel": "قائمة الجيش الملكي للكلاسيكو، أخوماش إلى فالنسيا رسميا، بوعدي أساسي أمام إيفرتون، مديرية التحكيم ترد على حسنية أكادير، كاردوزو يفضل موسيماني على الركراكي، بن صغير يؤدي العمرة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-29-23-15-444.html",
+    "feed_ids": [
+      "20261230-1140-1-fb-feed",
+      "20261230-0936-1-fb-feed",
+      "20261230-0936-2-fb-feed",
+      "20261230-1140-2-fb-feed",
+      "20261230-0740-2-fb-feed",
+      "20261230-0740-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261230-sammel-1200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-30T11:08:00+00:00",
+    "titel": "قائمة الجيش الملكي للكلاسيكو، أخوماش إلى فالنسيا رسميا، بوعدي أساسي أمام إيفرتون، مديرية التحكيم ترد على حسنية أكادير، كاردوزو يفضل موسيماني على الركراكي، بن صغير يؤدي العمرة",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-29-23-15-444.html",
+    "feed_ids": [
+      "20261230-1140-1-fb-feed",
+      "20261230-0936-1-fb-feed",
+      "20261230-0936-2-fb-feed",
+      "20261230-1140-2-fb-feed",
+      "20261230-0740-2-fb-feed",
+      "20261230-0740-1-fb-feed"
+    ]
   }
 ]
