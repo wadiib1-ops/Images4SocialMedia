@@ -43815,7 +43815,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T17:08:40+00:00",
     "titel": "كورتوا يختار بونو، نيوكاسل يريد الخنوس، ملقا يستغني عن أزنو، إشادة بالزابيري في راسينغ، أوعيسى يؤجل خياره الدولي، أياكس يتدرج مع وزان",
     "quelle_url": "https://www.elbotola.com/article/2026-12-30-14-30-698.html",
@@ -43826,7 +43826,9 @@
       "20261230-1340-1-fb-feed",
       "20261230-1740-2-fb-feed",
       "20261230-1340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1873460953580624",
+    "published_at": "2026-12-30T17:08:56.458215+00:00"
   },
   {
     "id": "20261230-sammel-1800-ig-reel",
@@ -43834,7 +43836,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261230-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2026-12-30T17:08:40+00:00",
     "titel": "كورتوا يختار بونو، نيوكاسل يريد الخنوس، ملقا يستغني عن أزنو، إشادة بالزابيري في راسينغ، أوعيسى يؤجل خياره الدولي، أياكس يتدرج مع وزان",
     "quelle_url": "https://www.elbotola.com/article/2026-12-30-14-30-698.html",
@@ -43845,6 +43847,8 @@
       "20261230-1340-1-fb-feed",
       "20261230-1740-2-fb-feed",
       "20261230-1340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18002563341110531",
+    "published_at": "2026-12-30T17:08:56.458215+00:00"
   }
 ]
