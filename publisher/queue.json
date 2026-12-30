@@ -43857,9 +43857,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261230-1940-1-fb.jpg",
     "caption": "تعادل الرجاء الرياضي مع مضيفه وداد تمارة بهدف لمثله، في مباراة مؤجلة عن الجولة الثامنة من البطولة الاحترافية.\n\nافتتح فهد الكعبة التسجيل لأصحاب الأرض في الدقيقة 41، وأدرك ماتياس أيوسيي التعادل للرجاء في الدقيقة 56.\n\nوبهذه النتيجة يحتل الرجاء المركز السادس برصيد 16 نقطة، بينما يأتي وداد تمارة في المركز الرابع عشر بـ10 نقاط.\n\nكيف تقيمون أداء الرجاء في هذه المباراة؟\n\n#الرجاء #وداد_تمارة #البطولة_الاحترافية",
-    "status": "now",
+    "status": "published",
     "titel": "الرجاء يتعادل مع وداد تمارة (1-1) في مؤجل الجولة الثامنة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html",
+    "meta_id": "122230199636577271",
+    "published_at": "2026-12-30T18:40:27.207020+00:00"
   },
   {
     "id": "20261230-1940-1-ig-feed",
@@ -43867,9 +43869,10 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261230-1940-1-ig.jpg",
     "caption": "🤝 الرجاء يعود بنقطة من تمارة!\n\nفهد الكعبة يمنح وداد تمارة التقدم في الدقيقة 41، وماتياس أيوسيي يرد للرجاء في الدقيقة 56. ⚽\n\nنتيجة 1-1 ترفع رصيد الرجاء إلى 16 نقطة في المركز السادس، فيما يملك وداد تمارة 10 نقاط. 📊\n\n#الرجاء #وداد_تمارة #البطولة_الاحترافية #الرجاء_الرياضي #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "failed",
     "titel": "الرجاء يتعادل مع وداد تمارة (1-1) في مؤجل الجولة الثامنة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html",
+    "error": "RuntimeError: Meta-Fehler HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht werden\",\"fbtrace_id\":\"AkAMPylteNfzvgZkrQev6xb\"}}"
   },
   {
     "id": "20261230-1940-1-ig-story",
@@ -43877,9 +43880,11 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261230-1940-1-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "الرجاء يتعادل مع وداد تمارة (1-1) في مؤجل الجولة الثامنة",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-18-06-179.html",
+    "meta_id": "18078288905498583",
+    "published_at": "2026-12-30T18:40:27.207020+00:00"
   },
   {
     "id": "20261230-1940-2-fb-feed",
@@ -43887,9 +43892,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261230-1940-2-fb.jpg",
     "caption": "أعلن نصر الدين النابي، مدرب الوداد الرياضي، عن التشكيلة الرسمية لفريقه في مواجهة \"الكلاسيكو\" أمام الجيش الملكي، المؤجلة عن الجولة الثامنة من البطولة الاحترافية.\n\nيقف بنعبيد في حراسة المرمى، مع حضور أساسي للرشدان وناسي، وتقام المباراة اليوم الأربعاء على ملعب محمد الخامس بالدار البيضاء، انطلاقا من السادسة مساء بتوقيت غرينيتش.\n\nما تقييمكم لاختيارات مدرب الوداد في هذه التشكيلة؟\n\n#الوداد #الجيش_الملكي #الكلاسيكو",
-    "status": "now",
+    "status": "published",
     "titel": "تشكيلة الوداد في الكلاسيكو: بنعبيد في الحراسة وحضور أساسي للرشدان وناسي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html",
+    "meta_id": "122230199804577271",
+    "published_at": "2026-12-30T18:40:27.207020+00:00"
   },
   {
     "id": "20261230-1940-2-ig-feed",
@@ -43897,9 +43904,11 @@
     "type": "photo",
     "image_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/mkn-20261230-1940-2-ig.jpg",
     "caption": "🔴 تشكيلة الوداد جاهزة للكلاسيكو!\n\nالنابي يعتمد على بنعبيد في حراسة المرمى، ويمنح الرشدان وناسي مكانا في التشكيلة الأساسية أمام الجيش الملكي. 👀\n\nالمواجهة اليوم على ملعب محمد الخامس بالدار البيضاء. ⚽\n\n#الوداد #الجيش_الملكي #الكلاسيكو #البطولة_الاحترافية #كرة_القدم_المغربية",
-    "status": "now",
+    "status": "published",
     "titel": "تشكيلة الوداد في الكلاسيكو: بنعبيد في الحراسة وحضور أساسي للرشدان وناسي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html",
+    "meta_id": "18354804826249446",
+    "published_at": "2026-12-30T18:40:27.207020+00:00"
   },
   {
     "id": "20261230-1940-2-ig-story",
@@ -43907,8 +43916,10 @@
     "type": "story",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/musik-20261230-1940-2-story-text.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "titel": "تشكيلة الوداد في الكلاسيكو: بنعبيد في الحراسة وحضور أساسي للرشدان وناسي",
-    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html"
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-17-25-96.html",
+    "meta_id": "18124373839954048",
+    "published_at": "2026-12-30T18:40:27.207020+00:00"
   }
 ]
