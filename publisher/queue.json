@@ -44580,5 +44580,43 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-30-22-43-642.html",
     "meta_id": "18136991161702386",
     "published_at": "2026-12-31T16:43:42.147913+00:00"
+  },
+  {
+    "id": "20261231-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261231-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-31T17:05:01+00:00",
+    "titel": "النابي يحذر لاعبي الوداد من سهرة رأس السنة، قفزة كبيرة في قيمة بوعدي، جسيم أفضل لاعب في ستراسبورغ، غونسالفيس يشرح خسارة الجيش الملكي، الجيناني يطالب بتعزيز الرجاء، شنايدر وفان دير فارت ينتقدان اختيار المغرب",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-21-42-684.html",
+    "feed_ids": [
+      "20261231-1745-1-fb-feed",
+      "20261231-1335-1-fb-feed",
+      "20261231-1545-2-fb-feed",
+      "20261231-1745-2-fb-feed",
+      "20261231-1335-2-fb-feed",
+      "20261231-1545-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261231-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261231-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-31T17:05:01+00:00",
+    "titel": "النابي يحذر لاعبي الوداد من سهرة رأس السنة، قفزة كبيرة في قيمة بوعدي، جسيم أفضل لاعب في ستراسبورغ، غونسالفيس يشرح خسارة الجيش الملكي، الجيناني يطالب بتعزيز الرجاء، شنايدر وفان دير فارت ينتقدان اختيار المغرب",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-30-21-42-684.html",
+    "feed_ids": [
+      "20261231-1745-1-fb-feed",
+      "20261231-1335-1-fb-feed",
+      "20261231-1545-2-fb-feed",
+      "20261231-1745-2-fb-feed",
+      "20261231-1335-2-fb-feed",
+      "20261231-1545-1-fb-feed"
+    ]
   }
 ]
