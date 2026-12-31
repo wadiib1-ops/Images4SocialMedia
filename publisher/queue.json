@@ -44323,5 +44323,43 @@
     "quelle_url": "https://www.hespress.com/بكراوي-يهز-الشباك-بدوري-البرتغال-1864511.html",
     "meta_id": "17993711651881567",
     "published_at": "2026-12-31T10:39:43.793749+00:00"
+  },
+  {
+    "id": "20261231-sammel-1200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261231-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-31T11:04:25+00:00",
+    "titel": "النابي يطالب باستعادة مكانة الوداد، الرجاء يريد توضيحات تحكيمية، لايبزيغ يؤجل شراء العيناوي، فيلدا ونهائي مونديال 2030، بكراوي يسجل هدفه الخامس، الحدادي يشيد بنهضة بركان",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-31-00-04-679.html",
+    "feed_ids": [
+      "20261231-1040-1-fb-feed",
+      "20261231-0742-1-fb-feed",
+      "20261231-0742-2-fb-feed",
+      "20261231-0945-2-fb-feed",
+      "20261231-1040-2-fb-feed",
+      "20261231-0945-1-fb-feed"
+    ]
+  },
+  {
+    "id": "20261231-sammel-1200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20261231-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2026-12-31T11:04:25+00:00",
+    "titel": "النابي يطالب باستعادة مكانة الوداد، الرجاء يريد توضيحات تحكيمية، لايبزيغ يؤجل شراء العيناوي، فيلدا ونهائي مونديال 2030، بكراوي يسجل هدفه الخامس، الحدادي يشيد بنهضة بركان",
+    "quelle_url": "https://www.elbotola.com/article/2026-12-31-00-04-679.html",
+    "feed_ids": [
+      "20261231-1040-1-fb-feed",
+      "20261231-0742-1-fb-feed",
+      "20261231-0742-2-fb-feed",
+      "20261231-0945-2-fb-feed",
+      "20261231-1040-2-fb-feed",
+      "20261231-0945-1-fb-feed"
+    ]
   }
 ]
