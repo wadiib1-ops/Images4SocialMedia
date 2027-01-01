@@ -45249,5 +45249,39 @@
     "quelle_url": "https://www.elbotola.com/article/2026-12-31-20-22-374.html",
     "meta_id": "18117572093610005",
     "published_at": "2027-01-01T12:43:49.290194+00:00"
+  },
+  {
+    "id": "20270101-botola2-vorschau-r15-fb-feed",
+    "platform": "facebook",
+    "type": "video",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola2-vorschau-runde15.mp4",
+    "caption": "🔥 برنامج الجولة 15 من البطولة الاحترافية إنوي للقسم الثاني\n📅 السبت 2 والأحد 3 يناير 2027\n\nالسبت 2 يناير\n⚽ 14:30 شباب المحمدية × أولمبيك الدشيرة\n⚽ 14:30 أولمبيك خريبكة × الاتحاد الإسلامي الوجدي\n⚽ 14:30 سطاد المغربي × اتحاد يعقوب المنصور\n⚽ 17:00 الاتحاد الزموري للخميسات × شباب المسيرة\n\nالأحد 3 يناير\n⚽ 14:30 شباب أطلس خنيفرة × شباب بن جرير\n⚽ 14:30 مولودية وجدة × وداد فاس\n⚽ 14:30 الشباب السالمي × اتحاد أبي الجعد\n⚽ 17:00 أولمبيك آسفي × النادي القنيطري\n\n💬 من سيفوز؟ شاركونا توقعاتكم في التعليقات\n\n#القسم_الثاني #البطولة_الاحترافية_2 #البطولة_الاحترافية_إنوي",
+    "status": "now",
+    "titel": "مواعيد الجولة 15 من القسم الثاني: الدشيرة في المحمدية والخميسات أمام المسيرة",
+    "quelle_url": "https://arabic.pressbee.net/show11204637.html",
+    "runde": 15
+  },
+  {
+    "id": "20270101-botola2-vorschau-r15-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola2-vorschau-runde15.mp4",
+    "cover_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/main/images/cover-20270101-vorschau-b2-r15.jpg",
+    "caption": "🔥 برنامج الجولة 15 من البطولة الاحترافية إنوي للقسم الثاني\n📅 السبت 2 والأحد 3 يناير 2027\n\nالسبت 2 يناير\n⚽ 14:30 شباب المحمدية × أولمبيك الدشيرة\n⚽ 14:30 أولمبيك خريبكة × الاتحاد الإسلامي الوجدي\n⚽ 14:30 سطاد المغربي × اتحاد يعقوب المنصور\n⚽ 17:00 الاتحاد الزموري للخميسات × شباب المسيرة\n\nالأحد 3 يناير\n⚽ 14:30 شباب أطلس خنيفرة × شباب بن جرير\n⚽ 14:30 مولودية وجدة × وداد فاس\n⚽ 14:30 الشباب السالمي × اتحاد أبي الجعد\n⚽ 17:00 أولمبيك آسفي × النادي القنيطري\n\n💬 من سيفوز؟ شاركونا توقعاتكم في التعليقات\n\n#القسم_الثاني #البطولة_الاحترافية_2 #البطولة_الاحترافية_إنوي #الدوري_المغربي #كرة_القدم_المغربية",
+    "status": "now",
+    "titel": "مواعيد الجولة 15 من القسم الثاني: الدشيرة في المحمدية والخميسات أمام المسيرة",
+    "quelle_url": "https://arabic.pressbee.net/show11204637.html",
+    "runde": 15
+  },
+  {
+    "id": "20270101-botola2-vorschau-r15-ig-story",
+    "platform": "instagram",
+    "type": "story",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/botola2-vorschau-runde15-story.mp4",
+    "caption": "",
+    "status": "now",
+    "titel": "مواعيد الجولة 15 من القسم الثاني: الدشيرة في المحمدية والخميسات أمام المسيرة",
+    "quelle_url": "https://arabic.pressbee.net/show11204637.html",
+    "runde": 15
   }
 ]
