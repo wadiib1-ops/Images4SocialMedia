@@ -45698,7 +45698,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T23:03:47+00:00",
     "titel": "بونو يتألق في ديربي الرياض، عرض سعودي لبن شرقي، الحويضري يدير قمة بركان والوداد، إيغامان في قائمة ليل الأوروبية، الركراكي يفتح المنافسة أمام آيت بودلال، أندرلخت يتخلى عن معسكر المعمورة",
     "quelle_url": "https://www.elbotola.com/article/2027-01-01-18-49-357.html",
@@ -45709,7 +45709,9 @@
       "20270101-2140-2-fb-feed",
       "20270101-1933-2-fb-feed",
       "20270101-2340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "2858461267883699",
+    "published_at": "2027-01-01T23:03:58.471940+00:00"
   },
   {
     "id": "20270101-sammel-2359-ig-reel",
@@ -45717,7 +45719,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-2359-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T23:03:47+00:00",
     "titel": "بونو يتألق في ديربي الرياض، عرض سعودي لبن شرقي، الحويضري يدير قمة بركان والوداد، إيغامان في قائمة ليل الأوروبية، الركراكي يفتح المنافسة أمام آيت بودلال، أندرلخت يتخلى عن معسكر المعمورة",
     "quelle_url": "https://www.elbotola.com/article/2027-01-01-18-49-357.html",
@@ -45728,6 +45730,8 @@
       "20270101-2140-2-fb-feed",
       "20270101-1933-2-fb-feed",
       "20270101-2340-2-fb-feed"
-    ]
+    ],
+    "meta_id": "18424934341086106",
+    "published_at": "2027-01-01T23:03:58.471940+00:00"
   }
 ]
