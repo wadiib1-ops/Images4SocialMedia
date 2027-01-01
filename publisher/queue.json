@@ -45440,7 +45440,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T17:05:22+00:00",
     "titel": "النصيري يرفع رصيده إلى 14 هدفا، مزراوي يفضل البقاء في مانشستر يونايتد، بولكسوت يغيب أمام الكوكب، متولي يحلم بختام مشواره في الرجاء، المليوي يوضح حركته المثيرة للجدل، ريال خايين يضم صديقي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-31-19-13-212.html",
@@ -45451,7 +45451,9 @@
       "20270101-1545-1-fb-feed",
       "20270101-1345-2-fb-feed",
       "20270101-1345-1-fb-feed"
-    ]
+    ],
+    "meta_id": "1521524419928057",
+    "published_at": "2027-01-01T17:05:36.075420+00:00"
   },
   {
     "id": "20270101-sammel-1800-ig-reel",
@@ -45459,7 +45461,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-1800-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T17:05:22+00:00",
     "titel": "النصيري يرفع رصيده إلى 14 هدفا، مزراوي يفضل البقاء في مانشستر يونايتد، بولكسوت يغيب أمام الكوكب، متولي يحلم بختام مشواره في الرجاء، المليوي يوضح حركته المثيرة للجدل، ريال خايين يضم صديقي",
     "quelle_url": "https://www.elbotola.com/article/2026-12-31-19-13-212.html",
@@ -45470,6 +45472,8 @@
       "20270101-1545-1-fb-feed",
       "20270101-1345-2-fb-feed",
       "20270101-1345-1-fb-feed"
-    ]
+    ],
+    "meta_id": "18196418287364389",
+    "published_at": "2027-01-01T17:05:36.075420+00:00"
   }
 ]
