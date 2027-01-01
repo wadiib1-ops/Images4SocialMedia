@@ -45142,7 +45142,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T11:04:44+00:00",
     "titel": "عموتة يعتذر عن تدريب الجيش الملكي، الوداد يستعيد كوفي وعطية الله، كدمة الزابيري لا تقلق راسينغ، أسود الشاطئ في المركز 12 عالميا، حسنية أكادير يدرس تأجيل ديربي سوس، توقف القسم الثاني",
     "quelle_url": "https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86-%D8%B9%D9%85%D9%88%D8%AA%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D8%A9-%D9%88%D8%B1%D9%81-1865020.html",
@@ -45153,7 +45153,9 @@
       "20270101-0934-2-fb-feed",
       "20270101-0740-2-fb-feed",
       "20270101-1135-2-fb-feed"
-    ]
+    ],
+    "meta_id": "1205259701917742",
+    "published_at": "2027-01-01T11:04:55.643499+00:00"
   },
   {
     "id": "20270101-sammel-1200-ig-reel",
@@ -45161,7 +45163,7 @@
     "type": "reel",
     "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270101-sammel-1200-reel.mp4",
     "caption": "",
-    "status": "now",
+    "status": "published",
     "publish_at": "2027-01-01T11:04:44+00:00",
     "titel": "عموتة يعتذر عن تدريب الجيش الملكي، الوداد يستعيد كوفي وعطية الله، كدمة الزابيري لا تقلق راسينغ، أسود الشاطئ في المركز 12 عالميا، حسنية أكادير يدرس تأجيل ديربي سوس، توقف القسم الثاني",
     "quelle_url": "https://www.hespress.com/%D8%A7%D9%84%D9%85%D8%BA%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86-%D8%B9%D9%85%D9%88%D8%AA%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D8%A9-%D9%88%D8%B1%D9%81-1865020.html",
@@ -45172,6 +45174,8 @@
       "20270101-0934-2-fb-feed",
       "20270101-0740-2-fb-feed",
       "20270101-1135-2-fb-feed"
-    ]
+    ],
+    "meta_id": "17961261987029710",
+    "published_at": "2027-01-01T11:04:55.643499+00:00"
   }
 ]
