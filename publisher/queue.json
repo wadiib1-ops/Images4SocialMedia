@@ -46207,5 +46207,43 @@
     "quelle_url": "https://www.elbotola.com/article/2027-01-02-12-30-814.html",
     "meta_id": "18154738813545204",
     "published_at": "2027-01-02T16:41:24.136052+00:00"
+  },
+  {
+    "id": "20270102-sammel-1800-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270102-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2027-01-02T17:09:36+00:00",
+    "titel": "الصيباري يعود إلى بايرن مطلع فبراير، أوكسير يتصدر سباق ضم أبو خلال، هيتلي ضمن قائمة الوداد أمام بركان، جلال جيد يقود ديربي الرباط، الوداد يتدرب بالسعيدية، قمصان يتحدث عن هدف بنجديدة",
+    "quelle_url": "https://www.elbotola.com/article/2027-01-02-13-11-59.html",
+    "feed_ids": [
+      "20270102-1745-1-fb-feed",
+      "20270102-1545-1-fb-feed",
+      "20270102-1336-1-fb-feed",
+      "20270102-1336-2-fb-feed",
+      "20270102-1745-2-fb-feed",
+      "20270102-1545-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20270102-sammel-1800-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270102-sammel-1800-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2027-01-02T17:09:36+00:00",
+    "titel": "الصيباري يعود إلى بايرن مطلع فبراير، أوكسير يتصدر سباق ضم أبو خلال، هيتلي ضمن قائمة الوداد أمام بركان، جلال جيد يقود ديربي الرباط، الوداد يتدرب بالسعيدية، قمصان يتحدث عن هدف بنجديدة",
+    "quelle_url": "https://www.elbotola.com/article/2027-01-02-13-11-59.html",
+    "feed_ids": [
+      "20270102-1745-1-fb-feed",
+      "20270102-1545-1-fb-feed",
+      "20270102-1336-1-fb-feed",
+      "20270102-1336-2-fb-feed",
+      "20270102-1745-2-fb-feed",
+      "20270102-1545-2-fb-feed"
+    ]
   }
 ]
