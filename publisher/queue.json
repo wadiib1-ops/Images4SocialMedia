@@ -45949,5 +45949,43 @@
     "quelle_url": "https://www.elbotola.com/article/2027-01-01-23-32-852.html",
     "meta_id": "18136101661894660",
     "published_at": "2027-01-02T10:41:23.684949+00:00"
+  },
+  {
+    "id": "20270102-sammel-1200-fb-reel",
+    "platform": "facebook",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270102-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2027-01-02T11:03:46+00:00",
+    "titel": "بوعدي يقنع إدارة مانشستر سيتي، بنجلون يقترب من تدريب الجيش الملكي، بنعطية يكشف كواليس رحيله عن مارسيليا، أياكس يسعى لتمديد عقد وزان، أندية أوروبية تتابع خليفي، فرتوت يتحدث عن تجربته الإيطالية",
+    "quelle_url": "https://www.elbotola.com/article/2027-01-01-21-35-329.html",
+    "feed_ids": [
+      "20270102-0939-1-fb-feed",
+      "20270102-1140-1-fb-feed",
+      "20270102-1140-2-fb-feed",
+      "20270102-0939-2-fb-feed",
+      "20270102-0742-1-fb-feed",
+      "20270102-0742-2-fb-feed"
+    ]
+  },
+  {
+    "id": "20270102-sammel-1200-ig-reel",
+    "platform": "instagram",
+    "type": "reel",
+    "video_url": "https://raw.githubusercontent.com/wadiib1-ops/Images4SocialMedia/video-out/20270102-sammel-1200-reel.mp4",
+    "caption": "",
+    "status": "now",
+    "publish_at": "2027-01-02T11:03:46+00:00",
+    "titel": "بوعدي يقنع إدارة مانشستر سيتي، بنجلون يقترب من تدريب الجيش الملكي، بنعطية يكشف كواليس رحيله عن مارسيليا، أياكس يسعى لتمديد عقد وزان، أندية أوروبية تتابع خليفي، فرتوت يتحدث عن تجربته الإيطالية",
+    "quelle_url": "https://www.elbotola.com/article/2027-01-01-21-35-329.html",
+    "feed_ids": [
+      "20270102-0939-1-fb-feed",
+      "20270102-1140-1-fb-feed",
+      "20270102-1140-2-fb-feed",
+      "20270102-0939-2-fb-feed",
+      "20270102-0742-1-fb-feed",
+      "20270102-0742-2-fb-feed"
+    ]
   }
 ]
